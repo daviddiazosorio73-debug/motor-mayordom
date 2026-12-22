@@ -1,0 +1,37 @@
+name: Diagnóstico de canal
+
+on:
+  workflow_dispatch:
+    inputs:
+      canales:
+        description: "Claves de canal separadas por espacio"
+        default: "escuela-sabatica-es escola-sabatina-pt"
+
+permissions:
+  contents: write
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth-oauthlib
+      - name: Diagnóstico
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_CLIENT_ID_B: ${{ secrets.GOOGLE_CLIENT_ID_B }}
+          GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
+          REFRESH_TOKEN_ES_SABATICA: ${{ secrets.REFRESH_TOKEN_ES_SABATICA }}
+          REFRESH_TOKEN_PT_SABATINA: ${{ secrets.REFRESH_TOKEN_PT_SABATINA }}
+          REFRESH_TOKEN_MAYORDOM: ${{ secrets.REFRESH_TOKEN_MAYORDOM }}
+          REFRESH_TOKEN_CRYPTULINE: ${{ secrets.REFRESH_TOKEN_CRYPTULINE }}
+        run: python scripts/diagnostico_canal.py ${{ inputs.canales }}
+      - name: Guardar
+        run: |
+          git config user.name "canales-bot"
+          git config user.email "canales-bot@users.noreply.github.com"
+          git add diag
+          git diff --cached --quiet || git commit -m "Diagnóstico de canal"
+          git pull --rebase -q && git push -q || true

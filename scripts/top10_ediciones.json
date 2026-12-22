@@ -1,0 +1,276 @@
+{
+ "_nota": "Ediciones del Top 10 semanal. orden = orden de la 'vuelta al mundo' (la playlist termina en la Mundial). Corte (orden del Fundador, 27-nov-2026): sábado 23:59 hora LOCAL de cada continente ('tz'); ventana de 7 días. Cascada: cada edición se arma apenas pasa su corte (top10_semana.py --auto, cada hora sáb-dom UTC) y se publica al terminar su producción. Mundial: los 3 primeros de cada lista de cada continente, al tener las 5 continentales. lang = idioma de la narración; locs = títulos/descripciones traducidos. 'publicar_utc' ya no se usa (publicación al terminar).",
+ "cascada_desde": "2026-12-05",
+ "hashtag_canal": "Top10RS",
+ "ediciones": [
+  {
+   "id": "oceania",
+   "orden": 1,
+   "lang": "en",
+   "locs": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10Oceania",
+   "nombre": {
+    "es": "Oceanía",
+    "en": "Oceania",
+    "pt": "Oceania",
+    "fr": "Océanie"
+   },
+   "regiones": [
+    "AU",
+    "NZ",
+    "PG"
+   ],
+   "busqueda": [
+    "AU",
+    "NZ"
+   ],
+   "tz": "Australia/Sydney"
+  },
+  {
+   "id": "asia",
+   "orden": 2,
+   "lang": "en",
+   "locs": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10Asia",
+   "nombre": {
+    "es": "Asia",
+    "en": "Asia",
+    "pt": "Ásia",
+    "fr": "Asie"
+   },
+   "regiones": [
+    "IN",
+    "ID",
+    "JP",
+    "KR",
+    "PH",
+    "VN",
+    "TH",
+    "MY",
+    "SG",
+    "PK",
+    "BD",
+    "LK",
+    "NP",
+    "TW",
+    "HK",
+    "SA",
+    "AE",
+    "IL",
+    "JO",
+    "KW",
+    "QA",
+    "OM",
+    "BH",
+    "IQ",
+    "LB",
+    "KZ",
+    "AZ",
+    "GE",
+    "YE"
+   ],
+   "busqueda": [
+    "IN",
+    "ID",
+    "JP"
+   ],
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "id": "africa",
+   "orden": 3,
+   "lang": "en",
+   "locs": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10Africa",
+   "nombre": {
+    "es": "África",
+    "en": "Africa",
+    "pt": "África",
+    "fr": "Afrique"
+   },
+   "regiones": [
+    "NG",
+    "EG",
+    "ZA",
+    "KE",
+    "MA",
+    "DZ",
+    "GH",
+    "TN",
+    "TZ",
+    "UG",
+    "SN",
+    "LY",
+    "ZW"
+   ],
+   "busqueda": [
+    "NG",
+    "EG",
+    "ZA"
+   ],
+   "tz": "Africa/Cairo"
+  },
+  {
+   "id": "europa",
+   "orden": 4,
+   "lang": "en",
+   "locs": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10Europe",
+   "nombre": {
+    "es": "Europa",
+    "en": "Europe",
+    "pt": "Europa",
+    "fr": "Europe"
+   },
+   "regiones": [
+    "GB",
+    "DE",
+    "FR",
+    "ES",
+    "IT",
+    "PL",
+    "NL",
+    "PT",
+    "RO",
+    "UA",
+    "TR",
+    "SE",
+    "BE",
+    "CZ",
+    "GR",
+    "HU",
+    "AT",
+    "CH",
+    "DK",
+    "FI",
+    "NO",
+    "IE",
+    "SK",
+    "BG",
+    "HR",
+    "RS",
+    "SI",
+    "LT",
+    "LV",
+    "EE",
+    "LU",
+    "RU"
+   ],
+   "busqueda": [
+    "GB",
+    "DE",
+    "FR"
+   ],
+   "tz": "Europe/Paris"
+  },
+  {
+   "id": "america",
+   "orden": 5,
+   "lang": "es",
+   "locs": [
+    "en",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10America",
+   "nombre": {
+    "es": "América",
+    "en": "the Americas",
+    "pt": "América",
+    "fr": "Amérique"
+   },
+   "regiones": [
+    "US",
+    "MX",
+    "BR",
+    "CO",
+    "AR",
+    "PE",
+    "CL",
+    "CA",
+    "EC",
+    "VE",
+    "GT",
+    "DO",
+    "BO",
+    "HN",
+    "PY",
+    "SV",
+    "NI",
+    "CR",
+    "PA",
+    "UY",
+    "PR",
+    "JM"
+   ],
+   "busqueda": [
+    "MX",
+    "BR",
+    "US"
+   ],
+   "titulo": {
+    "en": "Americas"
+   },
+   "tz": "America/Lima"
+  },
+  {
+   "id": "mundial",
+   "orden": 6,
+   "lang": "en",
+   "locs": [
+    "es",
+    "pt",
+    "fr"
+   ],
+   "publicar_utc": "06:00",
+   "hashtag": "Top10World",
+   "nombre": {
+    "es": "el mundo",
+    "en": "the World",
+    "pt": "o mundo",
+    "fr": "le monde"
+   },
+   "regiones": "todas",
+   "busqueda": [],
+   "titulo": {
+    "es": "Mundial",
+    "en": "World",
+    "pt": "Mundial",
+    "fr": "Monde"
+   },
+   "tz": "America/Lima"
+  }
+ ],
+ "anuncio": {
+  "hasta_semana": "2026-W44",
+  "es": "Y una noticia: desde la semana cuarenta y cinco sumamos TikTok. Los diez videos más virales de TikTok de la semana, también aquí. No te lo pierdas.",
+  "en": "And some news: starting week forty-five we add TikTok. The ten most viral TikTok videos of the week, right here too. Don't miss it.",
+  "desc": {
+   "es": "🆕 Desde la semana 45: ¡los 10 TikTok más virales de la semana!",
+   "en": "🆕 Starting week 45: the 10 most viral TikToks of the week!",
+   "pt": "🆕 A partir da semana 45: os 10 TikToks mais virais da semana!",
+   "fr": "🆕 Dès la semaine 45 : les 10 TikToks les plus viraux de la semaine !"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "Si no diezmas, ¿le robas a Dios?",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/wUWxE9o2xXA",
+  "miniatura": {
+    "linea1": "¿LE ROBAS A DIOS?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Si no diezmas, ¿le robas a Dios? 😳 #shorts",
+    "resumen": "Si no das el diezmo, ¿le robas a Dios? Malaquías 3:8 y «Consejos sobre mayordomía cristiana» (cap. 17, «El mensaje de Malaquías») responden que el diezmo es de Dios; la pregunta es de quién es lo que tienes.",
+    "preguntas": [
+      "¿Es robarle a Dios no dar el diezmo?",
+      "¿Qué dice Malaquías 3:8?",
+      "¿Qué dice Elena G. de White sobre Malaquías y el diezmo?",
+      "¿El diezmo sigue vigente para el cristiano?"
+    ],
+    "descripcion": "Si no das el diezmo, ¿le robas a Dios? Malaquías 3:8 y «Consejos sobre mayordomía cristiana» (cap. 17, «El mensaje de Malaquías») responden que el diezmo es de Dios; la pregunta es de quién es lo que tienes. (Malaquías 3:8-10, paráfrasis RVR1960 · Elena G. de White, Consejos sobre mayordomía cristiana, cap. 17, resumido)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "diezmo",
+      "Malaquías 3:8",
+      "robar a Dios",
+      "mayordomía cristiana",
+      "consejos sobre mayordomía cristiana",
+      "Elena de White",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "diezmo",
+      "shorts"
+    ],
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Si no das el diezmo, ¿le estás robando a Dios?",
+      "texto_pantalla": "¿LE ROBAS A DIOS?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hand hesitating over offering envelope dark"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "La pregunta no la inventamos: la hace Dios mismo en Malaquías tres, ocho. ¿Robará el hombre a Dios? Y cuando el pueblo pregunta en qué, la respuesta es directa: en los diezmos y las ofrendas. Elena G. de White dedica un capítulo entero de Consejos sobre mayordomía cristiana, el diecisiete, a este mensaje de Malaquías, y su idea central es sencilla: el diezmo no es un regalo que le hacemos a Dios, es algo que ya le pertenece. Por eso el versículo diez no termina en amenaza, sino en invitación: traed los diezmos al alfolí, y probadme. Entonces, ¿le robas a Dios? Solo si crees que lo que tienes es tuyo.",
+      "texto_pantalla": "El diezmo ya es de Dios",
+      "referencia": "Malaquías 3:8-10 (paráfrasis RVR1960) · Elena G. de White, Consejos sobre mayordomía cristiana, cap. 17",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "old wooden storehouse grain sunlight"
+      }
+    }
+  ]
+}

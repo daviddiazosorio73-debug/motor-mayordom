@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "Los magos hicieron esto ANTES de abrir sus tesoros 🎁⭐",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Antes del regalo",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Los magos hicieron esto ANTES de abrir sus tesoros 🎁⭐ #shorts",
+    "resumen": "Mateo 2:11 narra que los magos primero se postraron y adoraron al niño, y después, «abriendo sus tesoros», le ofrecieron oro, incienso y mirra.",
+    "preguntas": [
+      "¿Qué regalos le dieron los magos a Jesús?",
+      "¿Qué dice Mateo 2:11?",
+      "¿Qué significan los regalos de los magos?"
+    ],
+    "descripcion": "Mateo 2:11 narra que los magos primero se postraron y adoraron al niño, y después, «abriendo sus tesoros», le ofrecieron oro, incienso y mirra. (Mateo 2:11, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Navidad",
+      "magos de oriente",
+      "Mateo 2:11"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T12:00:00Z",
+    "lista_id": null
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Los magos trajeron oro, incienso y mirra. Pero antes hicieron otra cosa.",
+      "texto_pantalla": "Antes del regalo",
+      "emocion": "gancho",
+      "visual": {
+        "query": "gold frankincense myrrh treasure chests star"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Mateo dos, once. Al entrar en la casa, vieron al niño con su madre María, y postrándose, lo adoraron, y abriendo sus tesoros, le ofrecieron presentes: oro, incienso y mirra. Primero se postraron. Después abrieron sus tesoros. La ofrenda fue la consecuencia de la adoración, no su reemplazo. Y no llevaron lo que les sobraba: llevaron tesoros, después de un viaje largo y costoso. Cuando reconoces quién es Jesús, lo mejor que tienes te parece poco para él. Feliz Navidad. Hoy, a las seis de la tarde, un sermón especial: Cristo amó a la iglesia.",
+      "texto_pantalla": "Antes del regalo",
+      "referencia": "Mateo 2:11",
+      "emocion": "calido",
+      "visual": {
+        "query": "humble manger straw stable night star"
+      }
+    }
+  ]
+}

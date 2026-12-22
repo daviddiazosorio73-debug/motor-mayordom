@@ -1,0 +1,70 @@
+{
+  "_ayuda": "Un canal por entrada. 'secreto' = nombre del secreto de GitHub con el refresh token de ese canal. 'tts' = piper (offline) o edge (Microsoft, gratis). 'voz' = voz de edge-tts o carpeta de modelo piper. 'prioridad' = orden de subida cuando la cuota diaria de YouTube no alcanza (1 = primero); lo que sale en las próximas 12 h siempre va primero, por hora.",
+  "mayordom": {
+    "nombre": "MayorDom · Mayordomía Bíblica",
+    "youtube_id": "UCxGgMCMbyiCvRo_T-haI_Ug",
+    "secreto": "REFRESH_TOKEN_MAYORDOM",
+    "tts": "piper",
+    "voz": "vits-piper-es_MX-claude-high",
+    "skill": "mayordom-youtube",
+    "activo": true,
+    "nicho": [
+      "mayordomía cristiana",
+      "diezmo",
+      "ofrendas iglesia",
+      "finanzas cristianas",
+      "Elena G. de White"
+    ],
+    "listas": {
+      "sermon": "Consejos sobre Mayordomía Cristiana · Sermones",
+      "analisis": "Análisis: aportes y correcciones · Mayordomía Bíblica",
+      "short": "Shorts · Mayordomía Bíblica"
+    },
+    "listas_desc": {
+      "Consejos sobre Mayordomía Cristiana · Sermones": "Sermones capítulo por capítulo del libro Consejos sobre mayordomía cristiana, de Elena G. de White, con aplicación a la vida diaria.",
+      "Análisis: aportes y correcciones · Mayordomía Bíblica": "Análisis de temas y videos de otros autores sobre mayordomía: aportes que enriquecen y correcciones a la luz de la Biblia.",
+      "Shorts · Mayordomía Bíblica": "Ideas cortas de mayordomía bíblica para cada día."
+    },
+    "meta": {
+      "secreto": "META_PAGE_TOKEN_MAYORDOM",
+      "tipos": [
+        "short"
+      ],
+      "extra": [
+        {
+          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "secreto": "META_PAGE_TOKEN_MAYORDOM",
+          "pagina": "947670215326110",
+          "nombre": "Iglesia Adventista San Luis (solo Facebook)"
+        },
+        {
+          "clave": "CLUB_JOSUE",
+          "secreto": "META_PAGE_TOKEN_MAYORDOM",
+          "pagina": "595880837242385",
+          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
+        }
+      ],
+      "pagina": "1330374070168916"
+    },
+    "prioridad": 3,
+    "ventana_horas": 72
+  },
+  "_idiomas_extra": {
+    "nota": "Orden del Fundador 23-nov-2026: todos los videos y Shorts con idiomas extra desde el audio (texto narrado). traducir.py → seo.localizaciones + pistas audio_<idioma>.m4a/subtítulos en la release «audios-extra» (YouTube Studio → Idiomas; la API no sube pistas). Doblaje automático de YouTube (ES→EN/PT/AR) se activa en Studio. Un canal puede fijar su propia lista con \"idiomas_extra\".",
+    "idiomas": [
+      "en",
+      "pt",
+      "ar",
+      "zh",
+      "ko"
+    ],
+    "voces": {
+      "en": "en-US-AndrewNeural",
+      "pt": "pt-BR-AntonioNeural",
+      "ar": "ar-SA-HamedNeural",
+      "zh": "zh-CN-YunxiNeural",
+      "ko": "ko-KR-InJoonNeural",
+      "es": "es-MX-JorgeNeural"
+    }
+  }
+}

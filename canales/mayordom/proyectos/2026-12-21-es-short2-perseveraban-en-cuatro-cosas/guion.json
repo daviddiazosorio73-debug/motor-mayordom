@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "La primera iglesia hacía 4 cosas… y crecía cada día 📈",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "4 cosas",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La primera iglesia hacía 4 cosas… y crecía cada día 📈 #shorts",
+    "resumen": "Según Hechos 2:42-47, la primera iglesia perseveraba en la doctrina de los apóstoles, la comunión, el partimiento del pan y las oraciones, y el Señor añadía cada día a los que habían de ser salvos.",
+    "preguntas": [
+      "¿Qué dice Hechos 2:42?",
+      "¿Qué hacía la primera iglesia cristiana?",
+      "¿Por qué creció la iglesia primitiva?"
+    ],
+    "descripcion": "Según Hechos 2:42-47, la primera iglesia perseveraba en la doctrina de los apóstoles, la comunión, el partimiento del pan y las oraciones, y el Señor añadía cada día a los que habían de ser salvos. (Hechos 2:42-47, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Hechos 2:42",
+      "iglesia primitiva",
+      "comunión"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The first church did 4 things… and grew every day 📈 #shorts",
+        "description": "According to Acts 2:42–47, the early church devoted themselves to the apostles' teaching, to fellowship, to the breaking of bread and to prayer, and the Lord added to their number daily those who were being saved. (Acts 2:42–47, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "A primeira igreja fazia 4 coisas… e crescia a cada dia 📈 #shorts",
+        "description": "De acordo com Atos 2:42-47, a primeira igreja perseverava na doutrina dos apóstolos, na comunhão, no partir do pão e nas orações, e o Senhor acrescentava todos os dias aqueles que deveriam ser salvos. (Atos 2:42-47, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كانت الكنيسة الأولى تفعل 4 أشياء... وكانت تنمو كل يوم 📈 #shorts",
+        "description": "وفقًا لأعمال الرسل 2: 42-47، كانت الكنيسة الأولى تثابر على تعليم الرسل والشركة وكسر الخبز والصلاة، وكان الرب يضيف كل يوم إلى الكنيسة الذين ينالون الخلاص. (أعمال الرسل 2: 42-47، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "初代教会做了 4 件事……并且每天都在成长 📈 #shorts",
+        "description": "根据《使徒行传》2:42-47，初代教会专心于使徒的教训、团契、擘饼和祷告，主天天将得救的人加给他们。（使徒行传 2:42-47，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "초대 교회는 4가지 일을 했고… 날마다 성장했습니다 📈 #shorts",
+        "description": "사도행전 2:42-47에 따르면, 초대 교회는 사도들의 가르침과 교제, 떡을 떼는 것과 기도하는 일에 전념하였고, 주님께서는 구원을 받을 사람들을 날마다 더하게 하셨습니다. (사도행전 2:42-47, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "La iglesia que más creció en la historia hacía solo cuatro cosas. ¿Cuáles?",
+      "texto_pantalla": "4 cosas",
+      "emocion": "gancho",
+      "visual": {
+        "query": "early christians sharing bread house candle"
+      },
+      "texto_en": "The church that grew the most in history did only four things. What were they?",
+      "texto_pt": "A igreja que mais cresceu na história fazia apenas quatro coisas. Quais?",
+      "texto_ar": "الكنيسة التي شهدت أكبر نمو في التاريخ لم تفعل سوى أربعة أشياء. ما هي؟",
+      "texto_zh": "历史上发展最快的教会只做了四件事。是哪四件事？",
+      "texto_ko": "역사상 가장 크게 부흥한 교회는 단 네 가지 일만 했습니다. 어떤 일일까요?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Hechos dos, cuarenta y dos. Perseveraban en la doctrina de los apóstoles, en la comunión unos con otros, en el partimiento del pan y en las oraciones. Enseñanza, comunión, mesa compartida y oración. Y la palabra clave es perseveraban: no era un entusiasmo pasajero, era una costumbre firme. Lucas añade que comían juntos con alegría y sencillez de corazón, y que el Señor añadía cada día a la iglesia los que habían de ser salvos. Primero, una iglesia unida y alegre. Después, el crecimiento. ¿Cuál de las cuatro te falta a ti?",
+      "texto_pantalla": "4 cosas",
+      "referencia": "Hechos 2:42-47",
+      "emocion": "calido",
+      "visual": {
+        "query": "friends praying together table bread"
+      },
+      "texto_en": "Acts 2:42. They devoted themselves to the apostles’ teaching and to fellowship, to the breaking of bread and to prayer. Teaching, fellowship, shared meals, and prayer. And the key word is devoted: it was not a passing enthusiasm, it was a steadfast habit. Luke adds that they ate together with gladness and singleness of heart, and that the Lord added to the church daily those who were being saved. First, a united and joyful church. Then, growth. Which of the four are you missing?",
+      "texto_pt": "Atos dois, quarenta e dois. Eles perseveravam na doutrina dos apóstolos, na comunhão uns com os outros, no partir do pão e nas orações. Ensinamento, comunhão, mesa compartilhada e oração. E a palavra-chave é perseveravam: não era um entusiasmo passageiro, era um hábito firme. Lucas acrescenta que comiam juntos com alegria e simplicidade de coração, e que o Senhor acrescentava diariamente à Igreja aqueles que deveriam ser salvos. Primeiro, uma igreja unida e alegre. Depois, o crescimento. Qual das quatro está faltando para você?",
+      "texto_ar": "أعمال الرسل، الإصحاح الثاني، الآية الثانية والأربعون. كانوا يثابرون على تعاليم الرسل، وعلى الشركة مع بعضهم البعض، وعلى كسر الخبز وعلى الصلوات. التعليم، والشركة، والمائدة المشتركة والصلاة. والكلمة المفتاحية هي كانوا يواظبون: لم تكن حماسة عابرة، بل كانت عادة راسخة. ويضيف لوقا أنهم كانوا يأكلون معًا بفرح وببساطة قلب، وأن الرب كان يضيف إلى الكنيسة كل يوم الذين كانوا سينالون الخلاص. أولاً، كنيسة متحدة ومبهجة. بعد ذلك، النمو. أي من هذه الأربعة ينقصك؟",
+      "texto_zh": "《使徒行传》第二章第四十二节。他们专心领受使徒的教训，彼此交谊，擘饼，祈祷。教导、团契、共餐和祷告。关键词是“恒心”：这不是一种短暂的热情，而是一种坚定的习惯。路加补充说，他们欢欢喜喜地、存着诚实的心用饭，主将得救的人天天加给教会。 首先，一个团结和欢乐的教会。然后是增长。这四项中，你缺少哪一项？",
+      "texto_ko": "사도행전 2장 42절. 그들은 사도들의 가르침을 따르고 서로 친교를 나누며 빵을 떼고 기도하는 데 전념하였습니다. 가르침, 친교, 함께하는 식탁, 기도. 그리고 핵심 단어는 계속하였다입니다. 일시적인 열정이 아니라 확고한 습관이었습니다. 누가는 그들이 기뻐하며 순전한 마음으로 함께 음식을 먹었고, 주님께서 구원받을 사람들을 날마다 교회에 더하셨다고 덧붙입니다. 첫째, 단합되고 기쁨이 넘치는 교회. 그다음은 성장입니다. 이 네 가지 중 어떤 것이 부족하신가요?"
+    }
+  ]
+}

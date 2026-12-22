@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "¿Espectador o miembro? Lo que veremos esta semana 🔥",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Espectador o miembro?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Espectador o miembro? Lo que veremos esta semana 🔥 #shorts",
+    "resumen": "Esta semana MayorDom estudia el capítulo 8 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Una sincera vinculación con la iglesia»: el cuerpo de Cristo, Bernabé y Ananías, y el amor de Cristo por su iglesia.",
+    "preguntas": [
+      "¿Qué dice el capítulo 8 de Consejos sobre mayordomía cristiana?",
+      "¿Qué es una sincera vinculación con la iglesia?",
+      "¿Por qué pertenecer a la iglesia?"
+    ],
+    "descripcion": "Esta semana MayorDom estudia el capítulo 8 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Una sincera vinculación con la iglesia»: el cuerpo de Cristo, Bernabé y Ananías, y el amor de Cristo por su iglesia. (1 Corintios 12:27 · Hechos 4:36-37 · Efesios 5:25, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "consejos sobre mayordomía cristiana",
+      "Elena de White",
+      "iglesia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Vas a la iglesia como espectador o como miembro? Esta semana lo descubrimos.",
+      "texto_pantalla": "¿Espectador o miembro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "empty stadium seats spectators one person"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Esta semana comenzamos el capítulo ocho de Consejos sobre mayordomía cristiana, de Elena G. de White: Una sincera vinculación con la iglesia. Antes de hablar de lo que damos, el libro habla de a quién pertenecemos, porque nadie sostiene con alegría algo que siente ajeno. El lunes veremos por qué en el cuerpo de Cristo no hay espectadores. El miércoles, dos hombres que hicieron casi lo mismo, y uno terminó muerto ese día. Y el viernes, día de Navidad, el amor de Cristo por su iglesia. Todo a las seis de la tarde, hora de Lima. ¿Te unes?",
+      "texto_pantalla": "¿Espectador o miembro?",
+      "referencia": "1 Corintios 12:27 · Hechos 4:36-37 · Efesios 5:25",
+      "emocion": "calido",
+      "visual": {
+        "query": "open old book on wooden desk lamp"
+      }
+    }
+  ]
+}

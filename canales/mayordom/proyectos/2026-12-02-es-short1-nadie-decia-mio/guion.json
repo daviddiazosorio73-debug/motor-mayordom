@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-02",
+  "tema": "Una iglesia donde nadie decía: esto es mío 🤝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Qué les pasó?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Una iglesia donde nadie decía: esto es mío 🤝 #shorts",
+    "resumen": "Hechos 4:32-34 describe a la primera iglesia de Jerusalén: de un corazón y un alma, nadie llamaba suyo lo que poseía y no había necesitados entre ellos.",
+    "preguntas": [
+      "¿Qué dice Hechos 4:32?",
+      "¿La iglesia primitiva tenía todo en común por obligación?",
+      "¿Cómo era la generosidad de los primeros cristianos?"
+    ],
+    "descripcion": "Ninguno decía ser suyo propio nada de lo que poseía, y no había necesitados. Hoy 18:00 (Lima), segundo sermón: Consejos sobre mayordomía cristiana, capítulo 5: Donde Cristo mora hay liberalidad. (Hechos 4:32-34, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "generosidad cristiana",
+      "Hechos 4",
+      "iglesia primitiva",
+      "Pentecostés"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-02T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A church where no one said: This is mine 🤝 #shorts",
+        "description": "No one claimed that any of their possessions was their own, and there were no needy persons among them. Today at 6:00 p.m. (Lima), second sermon: Counsels on Stewardship, chapter 5: Where Christ dwells, there is generosity. (Acts 4:32–34, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma igreja onde ninguém dizia: \"Isso é meu\" 🤝 #shorts",
+        "description": "Ninguém dizia que nada do que possuía era seu, e não havia necessitados. Hoje, às 18h (Lima), segundo sermão: Conselhos sobre a mordomia cristã, capítulo 5: Onde Cristo habita, há generosidade. (Atos 4:32-34, paráfrase da versão RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كنيسة لم يقل فيها أحد: هذا ملكي 🤝 #shorts",
+        "description": "لم يدّعِ أحد أن أي شيء من ممتلكاته كان ملكًا له، ولم يكن هناك محتاجون. اليوم الساعة 18:00 (ليما)، العظة الثانية: نصائح حول الإشراف المسيحي، الفصل 5: حيث يسكن المسيح، هناك الكرم. (أعمال الرسل 4: 32-34، شرح RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一个没有人说“这是我的”的教会🤝 #shorts",
+        "description": "没有人说自己所拥有的任何东西是自己的，也没有人有匮乏。今天 18:00（利马），第二篇讲道：《论基督徒管家职分》第 5 章：基督所居之处必有慷慨。（使徒行传 4:32-34，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "아무도 '이것은 내 것이다'라고 말하지 않는 교회 🤝 #shorts",
+        "description": "그들 중 누구도 자신이 소유한 것을 자기 것이라고 하지 않았고, 가난한 사람이 없었습니다. 오늘 18:00(리마), 두 번째 설교: 기독교 청지기직에 대한 조언, 제5장: 그리스도께서 계신 곳에는 관대함이 있습니다. (사도행전 4:32-34, RVR1960 번역체) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hubo una iglesia donde nadie decía de lo que tenía: esto es mío. No era una ley. Era otra cosa.",
+      "texto_pantalla": "¿Qué les pasó?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "long wooden table shared bread"
+      },
+      "texto_en": "There was a church where no one said of what they had: This is mine. It wasn't a law. It was something else.",
+      "texto_pt": "Havia uma igreja onde ninguém dizia sobre o que tinha: \"Isto é meu\". Não era uma lei. Era outra coisa.",
+      "texto_ar": "كانت هناك كنيسة لم يكن أحد فيها يقول عن ما يمتلكه: هذا ملكي. لم يكن قانونًا. كان شيئًا آخر.",
+      "texto_zh": "曾有一座教堂，在那里没有人会说自己拥有的东西：“这是我的。” 这不是一条法律，而是别的东西。",
+      "texto_ko": "어떤 교회에서는 아무도 자신이 가진 것에 대해 '이것은 내 것이다'라고 말하지 않았습니다. 그것은 법이 아니었습니다. 다른 것이었습니다."
+    },
+    {
+      "id": "mensaje",
+      "texto": "Hechos cuatro, treinta y dos, describe a los primeros creyentes de Jerusalén: la multitud era de un corazón y un alma, y ninguno decía ser suyo propio nada de lo que poseía, sino que tenían todas las cosas en común. Y el versículo treinta y cuatro añade que no había entre ellos ningún necesitado. Nadie los obligó: acababan de recibir el Espíritu Santo, y Cristo vivía en ellos. Esa es la idea del capítulo cinco que estudiamos esta semana: Donde Cristo mora hay liberalidad. Hoy, a las seis de la tarde, el segundo sermón.",
+      "texto_pantalla": "¿Qué les pasó?",
+      "referencia": "Hechos 4:32-34",
+      "emocion": "calido",
+      "visual": {
+        "query": "ancient city stone streets morning"
+      },
+      "texto_en": "Acts 4:32 describes the early believers in Jerusalem: The community of believers was of one heart and mind, and no one claimed that any of his possessions was his own, but they had everything in common. And verse thirty-four adds that there was no needy person among them. No one forced them: they had just received the Holy Spirit, and Christ lived in them. That is the idea of chapter five that we studied this week: Where Christ dwells, there is generosity. Today, at six o'clock in the evening, the second sermon.",
+      "texto_pt": "Atos 4:32 descreve os primeiros crentes em Jerusalém: a multidão era de um só coração e uma só alma, e ninguém dizia que nada do que possuía era seu, mas tinham todas as coisas em comum. E o versículo trinta e quatro acrescenta que não havia nenhum necessitado entre eles. Ninguém os obrigou: eles tinham acabado de receber o Espírito Santo, e Cristo vivia neles. Essa é a ideia do capítulo cinco que estudamos esta semana: onde Cristo habita, há generosidade. Hoje, às seis da tarde, o segundo sermão.",
+      "texto_ar": "يصف سفر أعمال الرسل الأصحاح الرابع، الآية الثانية والثلاثون، المؤمنين الأوائل في أورشليم: كان الجماعة المؤمنين قلبًا واحدًا ونفسًا واحدة، ولم يكن أحد منهم يقول إن شيئًا من أمواله له، بل كان كل شيء مشتركًا بينهم. وتضيف الآية الرابعة والثلاثون أنه لم يكن بينهم أي محتاج. لم يجبرهم أحد: لقد كانوا للتو قد نالوا الروح القدس، وكان المسيح يعيش فيهم. هذه هي فكرة الفصل الخامس الذي درسناه هذا الأسبوع: حيث يسكن المسيح، هناك كرم. اليوم، الساعة السادسة مساءً، العظة الثانية.",
+      "texto_zh": "《使徒行传》第四章第三十二节描述了耶路撒冷最早的信徒：那一大群信徒只有一个心志和意念，没有人说自己所拥有的任何东西是自己的，而是凡物公用。第34节还补充说，他们中间没有一个有缺乏的。没有人强迫他们：他们刚刚领受了圣灵，基督活在他们心中。 这就是我们本周学习的第五章的主旨：基督所居之处，必有慷慨。今天下午六点，将进行第二场布道。",
+      "texto_ko": "사도행전 4장 32절은 예루살렘의 초기 신자들을 이렇게 묘사합니다. \"믿는 무리가 한 마음과 한 뜻이 되어 모든 물건을 서로 통용하고 아무도 자기의 것을 자기 것이라 하지 아니하고 모든 것을 서로 통용하더라.\" 그리고 34절은 그들 중에 궁핍한 사람이 없었다고 덧붙입니다. 아무도 그들을 강요하지 않았습니다. 그들은 방금 성령을 받았고 그리스도께서 그들 안에 사셨습니다. 이번 주에 공부한 5장의 요지는 다음과 같습니다. 그리스도께서 계신 곳에는 관대함이 있습니다. 오늘 오후 6시에 두 번째 설교가 있습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,9 @@
+voces/
+**/audio/
+**/imagenes/
+**/tmp/
+**/salida/
+__pycache__/
+canales/tecnologia/videos/gen/
+voz_lab/
+crm/

@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-29",
+  "tema": "Dios no necesita tu dinero. Entonces, ¿por qué pide que des? 🤔",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Por qué dar?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dios no necesita tu dinero. Entonces, ¿por qué pide que des? 🤔 #shorts",
+    "resumen": "Según el Salmo 50:10-12, Dios es dueño del mundo y no depende de nuestras ofrendas; el análisis del martes 1 de diciembre explica entonces por qué la Biblia invita a dar.",
+    "preguntas": [
+      "¿Dios necesita nuestro dinero?",
+      "¿Qué dice el Salmo 50:12?",
+      "¿Para qué ofrendar si Dios es dueño de todo?"
+    ],
+    "descripcion": "Dios no necesita tu dinero: es dueño del mundo y su plenitud. Entonces, ¿para qué dar? Análisis el martes a las 18:00 (Lima). (Salmo 50:10-12, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "generosidad cristiana",
+      "Salmo 50",
+      "ofrendas",
+      "Dios no necesita tu dinero"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-29T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God doesn't need your money. So why does He ask you to give? 🤔 #shorts",
+        "description": "God doesn't need your money: He owns the world and everything in it. So, why give? Analysis on Tuesday at 6:00 p.m. (Lima). (Psalm 50:10–12, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Deus não precisa do seu dinheiro. Então, por que Ele pede que você dê? 🤔 #shorts",
+        "description": "Deus não precisa do seu dinheiro: Ele é o Senhor do mundo e de tudo o que nele há. Então, por que doar? Análise na terça-feira às 18h (Lima). (Salmo 50:10-12, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الله ليس بحاجة إلى أموالك. إذن، لماذا يطلب منك أن تعطي؟ 🤔 #shorts",
+        "description": "الله لا يحتاج إلى أموالك: فهو مالك العالم وما فيه. إذن، لماذا نعطي؟ التحليل يوم الثلاثاء الساعة 18:00 (بتوقيت ليما). (مزمور 50: 10-12، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝不需要你的钱。那么，祂为什么要求您奉献呢？🤔 #shorts",
+        "description": "上帝不需要你的钱：祂是世界及其一切的主宰。那么，为什么要奉献呢？分析时间：周二 18:00（利马时间）。（诗篇 50:10-12，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께는 여러분의 돈이 필요하지 않습니다. 그렇다면 왜 하나님께서는 우리가 드리는 것을 요구하실까요? 🤔 #shorts",
+        "description": "하나님께는 여러분의 돈이 필요하지 않습니다. 하나님께서는 세상과 그 모든 것을 소유하고 계십니다. 그렇다면 왜 헌금을 해야 할까요? 분석: 화요일 오후 6시(리마). (시편 50:10-12, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dios no necesita tu dinero. Lo dice él mismo en la Biblia. Entonces, ¿por qué nos pide que demos?",
+      "texto_pantalla": "¿Por qué dar?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "gold coins scattered on old wooden table"
+      },
+      "texto_en": "God doesn't need your money. He says so himself in the Bible. So why does He ask us to give?",
+      "texto_pt": "Deus não precisa do seu dinheiro. Ele mesmo diz isso na Bíblia. Então, por que Ele nos pede para dar?",
+      "texto_ar": "الله لا يحتاج إلى أموالك. هو نفسه يقول ذلك في الكتاب المقدس. إذن، لماذا يطلب منا أن نعطي؟",
+      "texto_zh": "上帝不需要你的钱。祂自己在圣经中这样说过。那么，祂为什么要求我们奉献呢？",
+      "texto_ko": "하나님께는 여러분의 돈이 필요하지 않습니다. 하나님께서 성경에서 직접 말씀하십니다. 그렇다면 왜 하나님께서는 우리에게 헌금을 하라고 하실까요?"
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el Salmo cincuenta, Dios dice que suyos son todos los animales del bosque y los millares de animales en los collados. Y añade: si yo tuviera hambre, no te lo diría a ti, porque mío es el mundo y su plenitud. Dios no depende de nadie. Pero entonces, ¿para qué la ofrenda? La respuesta tiene que ver contigo más que con él. El martes, a las seis de la tarde, analizamos con la Biblia la frase Dios no necesita tu dinero: lo que tiene de verdad y lo que se nos escapa. Suscríbete y activa la campana.",
+      "texto_pantalla": "¿Por qué dar?",
+      "referencia": "Salmo 50:10-12",
+      "emocion": "calido",
+      "visual": {
+        "query": "cattle grazing on green hills morning"
+      },
+      "texto_en": "In Psalm fifty, God says that all the animals of the forest and the thousands of animals on the hills are His. And he adds: If I were hungry, I would not tell you, for the world is mine, and all that is in it. God does not depend on anyone. But then, what is the offering for? The answer has more to do with you than with Him. On Tuesday, at six in the evening, we'll use the Bible to analyze the phrase \"God doesn't need your money\": what's true about it and what we're missing. Subscribe and turn on notifications.",
+      "texto_pt": "No Salmo cinquenta, Deus diz que todos os animais da floresta e os milhares de animais nas colinas lhe pertencem. E acrescenta: Se eu tivesse fome, não te diria a ti, porque meu é o mundo e tudo o que nele existe. Deus não depende de ninguém. Mas então, para que serve a oferta? A resposta tem mais a ver com você do que com Ele. Na terça-feira, às seis da tarde, analisamos com a Bíblia a frase \"Deus não precisa do seu dinheiro\": o que há de verdade nela e o que nos escapa. Inscreva-se e ative o sininho.",
+      "texto_ar": "في المزمور الخمسين، يقول الله إن جميع حيوانات الغابة وآلاف الحيوانات في التلال هي له. ويضيف: لو كنت جائعًا، لما أخبرتك، لأن العالم وما فيه ملكي. الله لا يعتمد على أحد. ولكن إذن، ما فائدة القربان؟ الجواب يتعلق بك أكثر مما يتعلق به. يوم الثلاثاء، في الساعة السادسة مساءً، نحلل مع الكتاب المقدس العبارة \"الله لا يحتاج إلى أموالك\": ما هو حقيقي فيها وما يفوتنا. اشترك وفعل الجرس.",
+      "texto_zh": "在第五十篇诗篇中，上帝说，森林中的所有动物和山丘上的成千上万的动物都属于祂。祂又说：我若饿了，也不用告述你，因为世界和其中所充满的都属乎我。上帝不依赖任何人。那么，献祭是为了什么呢？答案与你有关，而非与祂有关。 周二下午六点，我们将根据圣经分析“上帝不需要你的钱”这句话：它包含了哪些真理，以及我们忽略了哪些内容。订阅并开启提醒铃。",
+      "texto_ko": "시편 50편에서 하느님께서는 숲의 모든 짐승과 언덕의 수많은 짐승이 당신의 것이라고 말씀하십니다. 그리고 이렇게 덧붙이십니다. 내가 주려할지라도 네게 이르지 아니하리니 세계와 그 가운데 충만한 것이 내 것임이로다. 하나님은 누구에게도 의존하지 않으십니다. 그렇다면 제사는 왜 드리는 걸까요? 그 답은 그분보다는 여러분과 더 관련이 있습니다. 화요일 오후 6시에 우리는 성경을 통해 '하나님께는 여러분의 돈이 필요하지 않다'는 문구를 살펴봅니다. 이 문구에 담긴 진리와 우리가 놓치고 있는 부분이 무엇인지 알아보겠습니다. 구독하고 알림을 켜세요."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

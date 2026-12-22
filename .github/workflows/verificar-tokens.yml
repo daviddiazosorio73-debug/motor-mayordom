@@ -1,0 +1,37 @@
+name: Verificar tokens de YouTube
+
+on:
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
+  workflow_dispatch: {}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth-oauthlib
+      - name: Cada token abre su canal y tiene Analytics
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          REFRESH_TOKEN_MAYORDOM: ${{ secrets.REFRESH_TOKEN_MAYORDOM }}
+          REFRESH_TOKEN_ES_SABATICA: ${{ secrets.REFRESH_TOKEN_ES_SABATICA }}
+          REFRESH_TOKEN_PT_SABATINA: ${{ secrets.REFRESH_TOKEN_PT_SABATINA }}
+          REFRESH_TOKEN_TOP10: ${{ secrets.REFRESH_TOKEN_TOP10 }}
+          REFRESH_TOKEN_CRYPTULINE: ${{ secrets.REFRESH_TOKEN_CRYPTULINE }}
+          REFRESH_TOKEN_NUTRICION: ${{ secrets.REFRESH_TOKEN_NUTRICION }}
+          REFRESH_TOKEN_SPRI: ${{ secrets.REFRESH_TOKEN_SPRI }}
+          GOOGLE_CLIENT_ID_B: ${{ secrets.GOOGLE_CLIENT_ID_B }}
+          GOOGLE_CLIENT_SECRET_B: ${{ secrets.GOOGLE_CLIENT_SECRET_B }}
+          REFRESH_TOKEN_DADIOS7: ${{ secrets.REFRESH_TOKEN_DADIOS7 }}
+          REFRESH_TOKEN_PARACHIQUE: ${{ secrets.REFRESH_TOKEN_PARACHIQUE }}
+          REFRESH_TOKEN_IMEX: ${{ secrets.REFRESH_TOKEN_IMEX }}
+          REFRESH_TOKEN_BLUEOCEAN: ${{ secrets.REFRESH_TOKEN_BLUEOCEAN }}
+          REFRESH_TOKEN_METAVIRTUALIZER: ${{ secrets.REFRESH_TOKEN_METAVIRTUALIZER }}
+          REFRESH_TOKEN_TURKRYPT: ${{ secrets.REFRESH_TOKEN_TURKRYPT }}
+          REFRESH_TOKEN_BRYCTO: ${{ secrets.REFRESH_TOKEN_BRYCTO }}
+          REFRESH_TOKEN_PENTAGONO: ${{ secrets.REFRESH_TOKEN_PENTAGONO }}
+          REFRESH_TOKEN_INICMES: ${{ secrets.REFRESH_TOKEN_INICMES }}
+          REFRESH_TOKEN_INMODAD: ${{ secrets.REFRESH_TOKEN_INMODAD }}
+        run: python scripts/verificar_tokens.py

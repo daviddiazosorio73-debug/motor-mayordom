@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "La iglesia más problemática de la Biblia… y cómo la llamó Pablo 😮",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Iglesia de Dios?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La iglesia más problemática de la Biblia… y cómo la llamó Pablo 😮 #shorts",
+    "resumen": "Pablo llamó «iglesia de Dios» a la iglesia de Corinto (1 Corintios 1:2), aunque tenía divisiones y graves problemas que él mismo corrigió (1 Corintios 1:10-12).",
+    "preguntas": [
+      "¿Qué problemas tenía la iglesia de Corinto?",
+      "¿Qué dice 1 Corintios 1:2?",
+      "¿Debo dejar mi iglesia si tiene problemas?"
+    ],
+    "descripcion": "Pablo llamó «iglesia de Dios» a la iglesia de Corinto (1 Corintios 1:2), aunque tenía divisiones y graves problemas que él mismo corrigió (1 Corintios 1:10-12). (1 Corintios 1:2, 10-12, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "iglesia de Corinto",
+      "1 Corintios 1",
+      "iglesia imperfecta"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The most problematic church in the Bible… and what Paul called it 😮 #shorts",
+        "description": "Paul called the church in Corinth the \"church of God\" (1 Corinthians 1:2), even though it had divisions and serious problems that he himself corrected (1 Corinthians 1:10–12). (1 Corinthians 1:2, 10–12, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "A igreja mais problemática da Bíblia… e como Paulo a chamou 😮 #shorts",
+        "description": "Paulo chamou a igreja de Corinto de \"igreja de Deus\" (1 Coríntios 1:2), embora ela tivesse divisões e problemas graves que ele mesmo corrigiu (1 Coríntios 1:10-12). (1 Coríntios 1:2, 10-12, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الكنيسة الأكثر إشكالية في الكتاب المقدس... وماذا سماها بولس الرسول 😮 #shorts",
+        "description": "أطلق بولس على كنيسة كورنثوس اسم \"كنيسة الله\" (1 كورنثوس 1: 2)، على الرغم من أنها كانت تعاني من انقسامات ومشاكل خطيرة قام هو نفسه بتصحيحها (1 كورنثوس 1: 10-12). (1 كورنثوس 1: 2، 10-12، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "圣经中最棘手的教会……以及保罗对它的称呼 😮 #shorts",
+        "description": "保罗将哥林多教会称为“神的教会”（哥林多前书 1:2），尽管该教会存在分歧和严重的问题，但他自己纠正了这些问题（哥林多前书 1:10-12）。（哥林多前书 1:2、10-12，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성경에서 가장 문제가 많은 교회... 그리고 바울이 그 교회를 뭐라고 불렀는지 😮 #shorts",
+        "description": "바울은 고린도 교회를 \"하나님의 교회\"라고 불렀습니다(고린도전서 1:2). 비록 그 교회는 분열과 심각한 문제들이 있었지만 바울이 직접 바로잡았습니다(고린도전서 1:10-12). (고린도전서 1:2, 10-12, RVR1960 번역) MayorDom · 성경적 청지기직에 가입하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Divisiones, pleitos y escándalos. ¿Cómo llamó Pablo a esa iglesia?",
+      "texto_pantalla": "¿Iglesia de Dios?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient corinth ruins columns sunset"
+      },
+      "texto_en": "Divisions, lawsuits, and scandals. What did Paul call that church?",
+      "texto_pt": "Divisões, disputas e escândalos. Como Paulo chamou essa igreja?",
+      "texto_ar": "الانقسامات والخلافات والفضائح. ماذا أطلق بولس على تلك الكنيسة؟",
+      "texto_zh": "分裂、争端和丑闻。保罗如何称呼那座教会？",
+      "texto_ko": "분열, 소송, 스캔들. 바울은 그 교회를 뭐라고 불렀습니까?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Corinto. Unos decían yo soy de Pablo, otros yo de Apolos, otros yo de Cefas. Había pleitos entre hermanos en los tribunales, desorden en la cena del Señor y pecados graves. Quizás la iglesia más problemática del Nuevo Testamento. Y Pablo empieza su carta así: a la iglesia de Dios que está en Corinto, a los santificados en Cristo Jesús. La corrige con firmeza en toda la carta, pero no le dice a nadie: sal de ahí y busca a Dios solo. Les dice: arreglen lo que está mal, porque ustedes son el cuerpo de Cristo. A una iglesia imperfecta no se la abandona: se la ayuda a sanar desde adentro.",
+      "texto_pantalla": "¿Iglesia de Dios?",
+      "referencia": "1 Corintios 1:2, 10-12",
+      "emocion": "calido",
+      "visual": {
+        "query": "repairing broken pottery gold hands"
+      },
+      "texto_en": "Corinth. Some said, \"I belong to Paul,\" others, \"I belong to Apollos,\" and still others, \"I belong to Cephas.\" There were lawsuits between brothers in the courts, disorder at the Lord's Supper, and serious sins. Perhaps the most problematic church in the New Testament. And Paul begins his letter like this: To the church of God that is in Corinth, to those sanctified in Christ Jesus. He firmly corrects them throughout the letter, but he doesn't tell anyone: \"Get out of there and seek God alone.\" He tells them: Fix what is wrong, because you are the body of Christ. An imperfect church is not abandoned: it is helped to heal from within.",
+      "texto_pt": "Corinto. Alguns diziam: \"Eu sou de Paulo\", outros: \"Eu sou de Apolo\", outros: \"Eu sou de Cefas\". Havia disputas entre irmãos nos tribunais, desordem na Ceia do Senhor e pecados graves. Talvez a igreja mais problemática do Novo Testamento. E Paulo começa sua carta assim: à igreja de Deus que está em Corinto, aos santificados em Cristo Jesus. Ele a corrige com firmeza ao longo de toda a carta, mas não diz a ninguém: saia daí e busque a Deus sozinho. Ele lhes diz: corrijam o que está errado, porque vocês são o corpo de Cristo. Uma Igreja imperfeita não é abandonada: ela é ajudada a se curar por dentro.",
+      "texto_ar": "كورنثوس. كان البعض يقولون أنا من بولس، والبعض الآخر أنا من أبلوس، والبعض الآخر أنا من كفا. كانت هناك نزاعات بين الإخوة في المحاكم، وفوضى في العشاء الرباني وخطايا جسيمة. ربما كانت الكنيسة الأكثر إشكالية في العهد الجديد. ويبدأ بولس رسالته هكذا: إلى كنيسة الله التي في كورنثوس، إلى المقدسين في يسوع المسيح. يصححها بحزم في الرسالة بأكملها، لكنه لا يقول لأحد: اخرج من هناك وابحث عن الله بمفردك. يقول لهم: أصلحوا ما هو خاطئ، لأنكم جسد المسيح. لا يتم التخلي عن كنيسة غير كاملة: بل يتم مساعدتها على الشفاء من الداخل.",
+      "texto_zh": "哥林多。有人说我属保罗，有人说我属亚波罗，还有人说我属矶法。弟兄们在法庭上争讼，主的晚餐混乱不堪，还有严重的罪行。这可能是新约中问题最严重的教会。保罗的信是这样开头的：致哥林多神的教会，就是那些在基督耶稣里成圣的人。他在整封信中都坚定地纠正教会，但没有对任何人说：离开那里，独自寻求上帝。 他对他们说：改正错误，因为你们是基督的身体。我们不会抛弃一个不完美的教会：我们会帮助它从内部得到治愈。",
+      "texto_ko": "고린도. 어떤 이들은 나는 바울의 편이라고 하고, 어떤 이들은 나는 아볼로의 편이라고 하고, 또 어떤 이들은 나는 게바의 편이라고 했습니다. 형제들 사이에 법정 소송이 있었고, 주의 만찬에서 무질서가 있었으며, 중대한 죄가 있었습니다. 아마도 신약성경에서 가장 문제가 많은 교회였을 것입니다. 그리고 바울은 그의 서신을 이렇게 시작합니다. 고린도에 있는 하나님의 교회, 곧 그리스도 예수 안에서 거룩해진 자들에게. 바울은 서신 전체에 걸쳐 단호하게 고린도 교회를 바로잡지만, 누구에게도 \"그곳을 떠나 혼자서 하나님을 찾으라\"고 말하지 않습니다. 그분은 그들에게 말씀하십니다. 여러분은 그리스도의 몸이므로 잘못된 것을 바로잡으십시오. 불완전한 교회를 버리지 않습니다. 안에서부터 치유되도록 돕습니다."
+    }
+  ]
+}

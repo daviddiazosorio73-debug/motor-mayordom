@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-06",
+  "tema": "El sermón que casi nadie quiere escuchar 🤐",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Por qué callan?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El sermón que casi nadie quiere escuchar 🤐 #shorts",
+    "resumen": "Esta semana MayorDom estudia el capítulo 6 de Consejos sobre mayordomía cristiana (Elena G. de White): «La predicación de sermones prácticos». Lunes, miércoles y viernes a las 18:00 (Lima).",
+    "preguntas": [
+      "¿De qué trata el capítulo 6 de Consejos sobre mayordomía cristiana?",
+      "¿Por qué predicar sobre el dinero?",
+      "¿Qué es un sermón práctico?"
+    ],
+    "descripcion": "Esta semana MayorDom estudia el capítulo 6 de Consejos sobre mayordomía cristiana (Elena G. de White): «La predicación de sermones prácticos». Lunes, miércoles y viernes a las 18:00 (Lima). (Lucas 12:15 · Hechos 20:27, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "predicación",
+      "sermones prácticos",
+      "consejos sobre mayordomía cristiana",
+      "Elena de White"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-06T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The sermon that almost no one wants to hear 🤐 #shorts",
+        "description": "This week, MayorDom is studying Chapter 6 of Counsels on Stewardship (Ellen G. White): \"The Preaching of Practical Sermons.\" Mondays, Wednesdays, and Fridays at 6:00 p.m. (Lima). (Luke 12:15 · Acts 20:27, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O sermão que quase ninguém quer ouvir 🤐 #shorts",
+        "description": "Esta semana, o MayorDom estuda o capítulo 6 de Conselhos sobre Mordomia Cristã (Ellen G. White): \"A pregação de sermões práticos\". Segundas, quartas e sextas-feiras às 18h (Lima). (Lucas 12:15 · Atos 20:27, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الخطبة التي لا يكاد أحد يرغب في سماعها 🤐 #shorts",
+        "description": "هذا الأسبوع، يدرس مايوردوم الفصل السادس من كتاب \"نصائح حول الإشراف المسيحي\" (إلينا ج. وايت): \"الوعظ بالخطب العملية\". الإثنين والأربعاء والجمعة الساعة 18:00 (بتوقيت ليما). (لوقا 12: 15 · أعمال الرسل 20: 27، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "几乎没有人愿意听的布道 🤐 #shorts",
+        "description": "本周，管家之道将学习《基督徒管家之道忠告》（怀爱伦）的第 6 章：“宣讲实用性布道”。周一、周三和周五下午 6 点（利马时间）。（路加福音 12:15 · 使徒行传 20:27，RVR1960 译本意译）订阅“管家”· 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "거의 아무도 듣고 싶어 하지 않는 설교 🤐 #shorts",
+        "description": "이번 주 메이저돔에서는 기독교 청지기직에 대한 조언(엘레나 G. 화이트)의 6장 \"실용적인 설교 전하기\"를 공부합니다. 월요일, 수요일, 금요일 오후 6시(리마). (누가복음 12:15 · 사도행전 20:27, RVR1960 성경 구절 재해석) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hay un sermón que hace que la gente mire el reloj. ¿Sabes cuál es?",
+      "texto_pantalla": "¿Por qué callan?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "person checking watch in church pew"
+      },
+      "texto_en": "There's a sermon that makes people look at their watches. Do you know which one it is?",
+      "texto_pt": "Há um sermão que faz as pessoas olharem para o relógio. Você sabe qual é?",
+      "texto_ar": "هناك خطبة تجعل الناس ينظرون إلى الساعة. هل تعرف ما هي؟",
+      "texto_zh": "有一种讲道会让人们看表。您知道是什么吗？",
+      "texto_ko": "사람들이 시계를 보게 만드는 설교가 있습니다. 어떤 설교인지 아십니까?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "El sermón sobre el dinero. Apenas empieza, alguien piensa: ya van a pedir otra vez. Pero Jesús habló de bienes, tesoros y avaricia una y otra vez. Dijo: cuídense de toda avaricia, porque la vida no consiste en la abundancia de lo que uno posee. Y Pablo dijo que no se guardó nada útil: anunció todo el consejo de Dios. Esta semana estudiamos el capítulo seis de Consejos sobre mayordomía cristiana: La predicación de sermones prácticos. ¿Hace falta hablar de dinero en la iglesia? ¿Cómo hacerlo sin manipular? El lunes a las seis de la tarde, hora de Lima, empezamos. Te espero.",
+      "texto_pantalla": "¿Por qué callan?",
+      "referencia": "Lucas 12:15 · Hechos 20:27",
+      "emocion": "calido",
+      "visual": {
+        "query": "open book on pulpit soft light"
+      },
+      "texto_en": "The sermon on money. As soon as it begins, someone thinks: They're going to ask for money again. But Jesus spoke of possessions, treasures, and greed over and over again. He said: \"Guard against every kind of greed. Life is not about having a lot of things.\" And Paul said that he did not hold back anything useful: he proclaimed the whole counsel of God. This week, we studied chapter six of Counsels on Stewardship: The Preaching of Practical Sermons. Is it necessary to talk about money in the church? How can we do it without manipulating? We'll start on Monday at 6:00 p.m., Lima time. I'll be waiting for you.",
+      "texto_pt": "O sermão sobre o dinheiro. Assim que começa, alguém pensa: já vão pedir de novo. Mas Jesus falou sobre bens, tesouros e ganância repetidas vezes. Ele disse: Acautelai-vos de toda a avareza; porque a vida de alguém não consiste na abundância dos bens que possui. E Paulo disse que não reteve nada de útil: ele anunciou todo o conselho de Deus. Esta semana estudamos o capítulo seis de Conselhos sobre a mordomia cristã: A pregação de sermões práticos. É necessário falar sobre dinheiro na igreja? Como fazer isso sem manipular? Na segunda-feira, às seis da tarde, horário de Lima, começamos. Espero por você.",
+      "texto_ar": "الوعظ عن المال. بمجرد أن تبدأ، يفكر أحدهم: سيطلبون مرة أخرى. لكن يسوع تحدث عن الثروات والكنوز والجشع مرارًا وتكرارًا. قال: احترسوا من كل طمع، لأن حياة الإنسان ليست في كثرة ما يمتلكه. وقال بولس إنه لم يبقِ أي شيء مفيد لنفسه: فقد أعلن كل مشورة الله. هذا الأسبوع ندرس الفصل السادس من كتاب \"نصائح حول الإشراف المسيحي\": الوعظ بخطب عملية. هل من الضروري التحدث عن المال في الكنيسة؟ كيف نفعل ذلك دون تلاعب؟ سنبدأ يوم الاثنين الساعة السادسة مساءً بتوقيت ليما. في انتظارك.",
+      "texto_zh": "关于金钱的布道。刚开始，就有人想：他们又要募捐了。但耶稣一次又一次地谈到财富、财宝和贪婪。他说：你们要谨慎，自守，免去一切的贪心；因为人的生命，不在乎家道丰富。保罗说，他没有隐瞒任何有益的事：他传达了神的全部旨意。本周我们学习《基督徒管家职责的忠告》的第六章：宣讲实用性讲道。 有必要在教会里谈论金钱吗？如何在不操纵的情况下做到这一点？我们将在周一下午六点（利马时间）开始。期待与您相见。",
+      "texto_ko": "돈에 대한 설교. 설교가 시작되자마자 누군가는 생각합니다. 또 돈을 요구하겠구나. 그러나 예수님께서는 재산, 보물, 탐욕에 대해 끊임없이 말씀하셨습니다. 그분은 말씀하셨습니다. 모든 탐욕을 경계하십시오. 사람의 생명은 그 소유의 넉넉함에 있지 않습니다. 그리고 바울은 유용한 것을 하나도 남기지 않았다고 말했습니다. 그는 하나님의 모든 뜻을 전했습니다. 이번 주에는 기독교 청지기 직분에 대한 조언의 6장, 실용적인 설교를 공부합니다. 교회에서 돈에 대해 이야기할 필요가 있을까요? 조작하지 않고 어떻게 할 수 있을까요? 월요일 오후 6시(리마 시간)에 시작합니다. 기다리고 있겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

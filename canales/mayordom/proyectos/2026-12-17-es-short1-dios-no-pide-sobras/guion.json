@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-17",
+  "tema": "Dios nunca pidió las sobras. Pidió esto 🌾",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "No las sobras",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dios nunca pidió las sobras. Pidió esto 🌾 #shorts",
+    "resumen": "Proverbios 3:9 dice: «Honra a Jehová con tus bienes, y con las primicias de todos tus frutos». Las primicias eran lo primero de la cosecha, no lo que sobraba.",
+    "preguntas": [
+      "¿Qué son las primicias en la Biblia?",
+      "¿Qué dice Proverbios 3:9?",
+      "¿Debo ofrendar lo que me sobra?"
+    ],
+    "descripcion": "Proverbios 3:9 dice: «Honra a Jehová con tus bienes, y con las primicias de todos tus frutos». Las primicias eran lo primero de la cosecha, no lo que sobraba. (Proverbios 3:9, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Proverbios 3:9",
+      "primicias",
+      "ofrenda"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-17T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "God never asked for leftovers. He asked for this 🌾 #shorts",
+        "description": "Proverbs 3:9 says, \"Honor the Lord with your possessions and with the firstfruits of all your produce.\" The firstfruits were the first of the harvest, not what was left over. (Proverbs 3:9, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Deus nunca pediu as sobras. Ele pediu isto 🌾 #shorts",
+        "description": "Provérbios 3:9 diz: \"Honra ao Senhor com os teus bens e com as primícias de todos os teus ganhos\". As primícias eram o primeiro da colheita, não o que sobrava. (Provérbios 3:9, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لم يطلب الله أبدًا البقايا. لقد طلب هذا 🌾 #shorts",
+        "description": "يقول سفر الأمثال 3: 9: \"أكرم الرب من أموالك ومن باكورة كل غلتك\". كانت البواكير أول ما يُحصَد من المحصول، وليس ما تبقى منه. (أمثال 3: 9، تفسير RVR1960) اشترك في مايور دوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝从来没有要求过剩的食物。他要求的是这个🌾 #shorts",
+        "description": "箴言 3:9 说：“你要以财物和一切初熟的土产尊崇耶和华。” 初熟之物是收成的第一批果实，而不是剩余的部分。（箴言 3:9，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 결코 남은 것을 요구하지 않으셨습니다. 하나님께서는 이것을 요구하셨습니다 🌾 #shorts",
+        "description": "잠언 3장 9절은 이렇게 말씀합니다. \"네 재물과 네 소득의 모든 처음 열매로 여호와를 공경하라.\" 첫 열매는 남은 것이 아니라 수확물 중 가장 먼저 거둔 것이었습니다. (잠언 3:9, RVR1960 패러프레이징) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Cuando me sobre, voy a dar. ¿Te suena? Mira lo que dice Proverbios.",
+      "texto_pantalla": "No las sobras",
+      "emocion": "gancho",
+      "visual": {
+        "query": "first harvest wheat sheaf golden field"
+      },
+      "texto_en": "When I have extra, I will give. Does that sound familiar? Look at what Proverbs says.",
+      "texto_pt": "Quando eu tiver sobrando, vou dar. Isso soa familiar para você? Veja o que diz Provérbios.",
+      "texto_ar": "عندما يكون لدي فائض، سأعطي. هل يبدو هذا مألوفًا لك؟ انظر ما يقوله سفر الأمثال.",
+      "texto_zh": "当我有余力时，我会施予。听起来熟悉吗？看看《箴言》是怎么说的。",
+      "texto_ko": "남으면 나눠주겠습니다. 들어본 적 있으신가요? 잠언에 뭐라고 쓰여 있는지 보세요."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Proverbios tres, nueve: honra al Señor con tus bienes y con las primicias de todos tus frutos. En Israel, las primicias eran lo primero de la cosecha. Antes de comer, antes de vender, antes de guardar, se apartaba lo primero para Dios. No era lo que sobraba al final de la temporada. Era lo primero, como señal de confianza. Cuando decimos daré cuando me sobre, sin darnos cuenta ponemos a Dios al final de la fila. Y muchas veces, lo que sobra nunca llega. No importa cuánto ganes. Lo que importa es el orden. Hoy, a las seis de la tarde, analizamos esta frase completa.",
+      "texto_pantalla": "No las sobras",
+      "referencia": "Proverbios 3:9",
+      "emocion": "calido",
+      "visual": {
+        "query": "farmer hands holding first fruits"
+      },
+      "texto_en": "Proverbs 3:9: Honor the Lord with your wealth and with the firstfruits of all your produce. In Israel, the firstfruits were the first of the harvest. Before eating, before selling, before storing, the firstfruits were set aside for God. It wasn't what was left over at the end of the season. It was the first, as a sign of trust. When we say we'll give when we have extra, without realizing it, we put God at the end of the line. And many times, what's left over never arrives. It doesn't matter how much you earn. What matters is order. Today, at six in the evening, we'll analyze this entire sentence.",
+      "texto_pt": "Provérbios 3:9: Honra ao Senhor com os teus bens e com as primícias de todos os teus frutos. Em Israel, as primícias eram o primeiro fruto da colheita. Antes de comer, antes de vender, antes de guardar, o primeiro era separado para Deus. Não era o que sobrava no final da safra. Era o primeiro, como um sinal de confiança. Quando dizemos que daremos quando tivermos sobras, sem perceber, colocamos Deus no final da fila. E, muitas vezes, o que sobra nunca chega. Não importa quanto você ganhe. O que importa é a organização. Hoje, às seis da tarde, analisamos esta frase completa.",
+      "texto_ar": "سفر الأمثال ثلاثة، تسعة: أكرم الرب من أموالك ومن باكورة كل غلتك. في إسرائيل، كانت البكور هي أول ما يُحصَد من المحاصيل. قبل الأكل، وقبل البيع، وقبل التخزين، كان يتم تخصيص البكور لله. لم يكن ما تبقى في نهاية الموسم. كانت الأولى، كعلامة على الثقة. عندما نقول سأعطي عندما يكون لدي فائض، فإننا دون أن ندرك ذلك نضع الله في نهاية الصف. وفي كثير من الأحيان، ما يتبقى لا يأتي أبدًا. لا يهم كم تكسب. ما يهم هو التنظيم. اليوم، في الساعة السادسة مساءً، سنحلل هذه الجملة كاملة.",
+      "texto_zh": "箴言三章九节：你要以财物和一切初熟的土产尊崇耶和华。在以色列，初熟的果子是收获的第一批果实。在食用、出售、储存之前，人们会先将头生之物献给上帝。这不是指季节结束时剩下的东西。这是第一批收成，是信心的象征。当我们说“等我有余力时再奉献”时，我们不知不觉就把神放在了最后一位。 很多时候，多余的钱永远不会来。无论您赚多少钱。重要的是有条理。今天下午六点，我们将分析这句话的完整含义。",
+      "texto_ko": "잠언 3장 9절: 네 재물과 네 소득의 모든 처음 익은 열매로 여호와를 공경하라. 이스라엘에서 첫 열매는 수확물의 첫 번째 것이었습니다. 먹기 전, 팔기 전, 저장하기 전에 첫 열매를 하나님께 드렸습니다. 그것은 계절이 끝날 때 남은 것이 아니었습니다. 신뢰의 표시로 첫 열매를 바쳤습니다. 우리가 남는 것이 있을 때 드리겠다고 말할 때, 우리는 깨닫지 못한 채 하나님을 줄의 맨 뒤에 세우는 것입니다. 그리고 많은 경우, 남는 돈은 결코 생기지 않습니다. 수입이 얼마이든 상관없습니다. 중요한 것은 질서입니다. 오늘 오후 6시에 이 문장 전체를 분석해 보겠습니다."
+    }
+  ]
+}

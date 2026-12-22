@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-11-30",
+  "tema": "El samaritano pagó dos denarios… y prometió más 🩹",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Qué hizo con su dinero?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El samaritano pagó dos denarios… y prometió más 🩹 #shorts",
+    "resumen": "En Lucas 10:33-37 el samaritano cuida al herido, paga dos denarios al mesonero y promete cubrir lo que falte; Jesús concluye: ve y haz tú lo mismo.",
+    "preguntas": [
+      "¿Cuánto pagó el buen samaritano al mesonero?",
+      "¿Qué enseña la parábola del buen samaritano sobre el dinero?",
+      "¿Quién es mi prójimo según Jesús?"
+    ],
+    "descripcion": "El buen samaritano dejó dos denarios y prometió pagar lo que faltara. La generosidad que nace de Cristo pregunta qué necesita el otro. (Lucas 10:33-37, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "generosidad cristiana",
+      "buen samaritano",
+      "Lucas 10",
+      "compasión"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-11-30T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The Samaritan paid two denarii… and promised more 🩹 #shorts",
+        "description": "The Good Samaritan left two denarii and promised to pay whatever else was needed. The generosity that comes from Christ asks what the other person needs. (Luke 10:33–37, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O samaritano pagou dois denários... e prometeu mais 🩹 #shorts",
+        "description": "O bom samaritano deixou dois denários e prometeu pagar o que faltasse. A generosidade que nasce de Cristo pergunta do que o outro precisa. (Lucas 10:33-37, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "دفع السامري دينارين... ووعد بالمزيد 🩹 #shorts",
+        "description": "ترك السامري الصالح دينارين ووعد بدفع ما ينقص. الكرم النابع من المسيح يسأل عما يحتاجه الآخر. (لوقا 10: 33-37، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "撒玛利亚人付了两块银币……并承诺还会再付 🩹 #shorts",
+        "description": "好心的撒玛利亚人留下了两个银币，并承诺支付差额。源于基督的慷慨会询问对方需要什么。（路加福音 10:33-37，RVR1960 意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "사마리아인은 데나리온 두 닢을 지불하고... 더 많은 돈을 약속했습니다 🩹 #shorts",
+        "description": "착한 사마리아인은 데나리온 두 닢을 남기고 부족한 금액은 나중에 지불하겠다고 약속했습니다. 그리스도 안에서 나오는 관대함은 다른 사람에게 무엇이 필요한지 묻습니다. (누가복음 10:33-37, RVR1960 패러프레이징) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 된 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "El buen samaritano no solo vendó heridas. Antes de irse, hizo algo con su dinero que casi nadie recuerda.",
+      "texto_pantalla": "¿Qué hizo con su dinero?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "old roadside inn lantern at night"
+      },
+      "texto_en": "The Good Samaritan didn't just bandage wounds. Before leaving, he did something with his money that almost no one remembers.",
+      "texto_pt": "O bom samaritano não apenas enfaixou feridas. Antes de partir, fez algo com seu dinheiro que quase ninguém se lembra.",
+      "texto_ar": "لم يكتفِ السامري الصالح بضمّ الجروح. قبل أن يغادر، فعل شيئًا بأمواله لا يكاد يتذكره أحد.",
+      "texto_zh": "好心的撒玛利亚人不仅包扎了伤口。在离开之前，他用自己的钱做了一件事，几乎没有人记得。",
+      "texto_ko": "착한 사마리아인은 상처를 붕대로 감아준 것만이 아닙니다. 그는 떠나기 전에 자신의 돈으로 거의 아무도 기억하지 못하는 일을 했습니다."
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Lucas diez, después de curar al herido y llevarlo a un mesón, al día siguiente sacó dos denarios, se los dio al mesonero y le dijo: cuídamelo, y todo lo que gastes de más, yo te lo pagaré cuando regrese. Su compasión no se quedó en un sentimiento. Le costó tiempo, aceite, vino, su cabalgadura y su dinero. Y no puso límite. Jesús terminó la historia con una frase corta: ve, y haz tú lo mismo. La generosidad que nace de Cristo no pregunta cuánto es lo mínimo. Pregunta qué necesita el otro.",
+      "texto_pantalla": "¿Qué hizo con su dinero?",
+      "referencia": "Lucas 10:33-37",
+      "emocion": "calido",
+      "visual": {
+        "query": "bandage first aid hands helping"
+      },
+      "texto_en": "In Luke 10, after healing the wounded man and taking him to an inn, the next day he took out two denarii, gave them to the innkeeper, and said to him, \"Take care of him, and whatever more you spend, I will repay you when I return.\" His compassion did not remain merely a feeling. It cost him time, oil, wine, his mount, and his money. And he set no limit. Jesus ended the story with a short sentence: Go and do likewise. The generosity that comes from Christ does not ask what the minimum is. It asks what the other person needs.",
+      "texto_pt": "Em Lucas 10, depois de curar o homem ferido e levá-lo a uma hospedaria, no dia seguinte, ele tirou dois denários, deu-os ao hospedeiro e disse-lhe: Cuide dele, e tudo o que gastar a mais, eu lhe pagarei quando voltar. Sua compaixão não se limitou a um sentimento. Custou-lhe tempo, azeite, vinho, sua montaria e seu dinheiro. E não colocou limites. Jesus terminou a história com uma frase curta: vá e faça o mesmo. A generosidade que nasce de Cristo não pergunta qual é o mínimo. Pergunta do que o outro precisa.",
+      "texto_ar": "في إنجيل لوقا الإصحاح العاشر، بعد أن عالج الجريح وأحضره إلى نُزُل، أخرج في اليوم التالي دينارين وأعطاهما لصاحب النُزُل وقال له: اعتنِ به، وكل ما تنفقه زيادةً عن ذلك، فسأدفعه لك عندما أعود. لم تكن رحمته مجرد شعور. كلفه ذلك وقتًا وزيتًا ونبيذًا ودابته وماله. ولم يضع حدًا. أنهى يسوع القصة بعبارة قصيرة: اذهب وافعل أنت أيضًا الشيء نفسه. الكرم الذي ينبع من المسيح لا يسأل عن الحد الأدنى. بل تسأل عما يحتاجه الآخر.",
+      "texto_zh": "在《路加福音》第十章中，他治好了受伤的人，把他带到一家客栈。第二天，他拿出两个银币交给客栈老板，对他说：“请你照顾他，你多花的钱，我回来时都会还给你。” 他的怜悯之心不仅仅停留在情感层面。他付出了时间、橄榄油、葡萄酒、他的坐骑和他的钱。而且他没有设定上限。耶稣用一句简短的话结束了这个故事：你去照样行吧。 源于基督的慷慨不会问最少的限度是多少。而是关心对方需要什么。",
+      "texto_ko": "누가복음 10장에서는 부상자를 치료하고 여관으로 데려간 후, 다음 날 두 데나리온을 꺼내 여관 주인에게 주며 말합니다. \"이 사람을 돌봐 주십시오. 그리고 더 드는 비용이 있으면 제가 돌아올 때 갚겠습니다.\" 그분의 자비는 감정에 그치지 않았습니다. 그에게는 시간, 기름, 포도주, 그의 타고 온 짐승과 돈이 들었습니다. 그리고 한계를 두지 않았습니다. 예수님께서는 짧은 한 문장으로 이야기를 마치셨습니다. 가서 너도 그렇게 하여라. 그리스도 안에서 나오는 관대함은 최소한이 얼마인지 묻지 않습니다. 상대방에게 무엇이 필요한지 묻습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

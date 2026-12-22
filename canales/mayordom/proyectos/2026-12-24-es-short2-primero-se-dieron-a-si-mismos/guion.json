@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "Eran pobres, dieron más de lo que podían… y este fue el secreto 🎁",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "El orden correcto",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Eran pobres, dieron más de lo que podían… y este fue el secreto 🎁 #shorts",
+    "resumen": "Según 2 Corintios 8:1-5, las iglesias pobres de Macedonia dieron con gozo más allá de sus fuerzas porque «a sí mismos se dieron primeramente al Señor».",
+    "preguntas": [
+      "¿Qué dice 2 Corintios 8:5?",
+      "¿Qué hicieron las iglesias de Macedonia?",
+      "¿Cómo dar aunque sea pobre?"
+    ],
+    "descripcion": "Según 2 Corintios 8:1-5, las iglesias pobres de Macedonia dieron con gozo más allá de sus fuerzas porque «a sí mismos se dieron primeramente al Señor». (2 Corintios 8:1-5, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "2 Corintios 8",
+      "iglesias de Macedonia",
+      "ofrenda"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Unas iglesias muy pobres dieron más allá de sus fuerzas. ¿Cuál fue su secreto?",
+      "texto_pantalla": "El orden correcto",
+      "emocion": "gancho",
+      "visual": {
+        "query": "poor village believers giving joyfully"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segunda de Corintios ocho. Las iglesias de Macedonia estaban en profunda pobreza y en grandes pruebas, pero dieron con abundante gozo, más allá de sus fuerzas, y hasta rogaron poder participar. Y Pablo revela el secreto en el versículo cinco: a sí mismos se dieron primeramente al Señor, y luego a nosotros. Primero se dieron ellos. Después dieron su dinero. Ese es el orden bíblico. Cuando te entregas a Dios, la ofrenda viene detrás con naturalidad. Cuando intentas dar dinero en lugar de darte a ti, la ofrenda se vuelve un sustituto. En esta Nochebuena, ¿qué le das primero a Dios?",
+      "texto_pantalla": "El orden correcto",
+      "referencia": "2 Corintios 8:1-5",
+      "emocion": "calido",
+      "visual": {
+        "query": "christmas eve candle and open bible"
+      }
+    }
+  ]
+}

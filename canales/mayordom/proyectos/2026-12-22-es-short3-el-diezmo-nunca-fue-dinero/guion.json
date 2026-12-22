@@ -1,0 +1,80 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-22",
+  "tema": "¿El diezmo nunca fue dinero?",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/3P0RuemWdII",
+  "miniatura": {
+    "linea1": "¿DIEZMO SIN DINERO?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿El diezmo nunca fue dinero? 🤔 Lo que dice la ley de Moisés #shorts",
+    "resumen": "¿El diezmo nunca fue dinero? En Israel se diezmaba sobre todo de cosechas y ganado, pero la misma ley permitía convertirlo en dinero: Deuteronomio 14:24-26 manda venderlo y llevar el dinero si el camino era largo, y Levítico 27:31 permite rescatarlo pagando su precio más un quinto.",
+    "preguntas": [
+      "¿El diezmo en la Biblia era solo de comida?",
+      "¿Se podía dar el diezmo en dinero en el Antiguo Testamento?",
+      "¿Qué dice Deuteronomio 14:25 sobre el diezmo?",
+      "¿Qué significa rescatar el diezmo en Levítico 27?"
+    ],
+    "descripcion": "¿El diezmo nunca fue dinero? En Israel se diezmaba sobre todo de cosechas y ganado, pero la misma ley permitía convertirlo en dinero: Deuteronomio 14:24-26 manda venderlo y llevar el dinero si el camino era largo, y Levítico 27:31 permite rescatarlo pagando su precio más un quinto. (Génesis 14:20 · Levítico 27:30-31 · Deuteronomio 14:24-26, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "diezmo",
+      "diezmo en dinero",
+      "Deuteronomio 14",
+      "Levítico 27",
+      "mayordomía cristiana",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "diezmo",
+      "shorts"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dicen que el diezmo nunca fue dinero, que solo era comida. ¿Es verdad?",
+      "texto_pantalla": "¿EL DIEZMO NUNCA FUE DINERO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient coins and wheat sheaf on rustic table"
+      },
+      "texto_en": "They say that tithing was never money, that it was only food. Is that true?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Es cierto que en Israel se diezmaba sobre todo de lo que daba la tierra y el ganado, porque era un pueblo de agricultores. Pero la misma ley de Moisés previó el dinero. En Deuteronomio catorce, si el lugar que Dios escogió quedaba lejos, el israelita vendía su diezmo, guardaba el dinero en su mano y lo llevaba allá. Y en Levítico veintisiete, quien quería rescatar algo del diezmo pagaba su precio y le añadía la quinta parte. Mucho antes, Abram dio el diezmo de todo, no solo de comida. El principio nunca fue el tipo de moneda, sino reconocer que todo viene de Dios. Entonces, ¿el diezmo nunca fue dinero? La Biblia misma muestra que sí podía serlo: lo que importa es devolverle a Dios lo que es suyo.",
+      "texto_pantalla": "Todo viene de Dios",
+      "referencia": "Génesis 14:20 · Levítico 27:30-31 · Deuteronomio 14:24-26 (paráfrasis RVR1960)",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "farmer hands holding harvest grain golden light"
+      }
+    }
+  ]
+}

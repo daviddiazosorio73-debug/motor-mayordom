@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-04",
+  "tema": "Una mujer le hizo un cuarto al profeta… y Dios respondió 🛏️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Qué hizo?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Una mujer le hizo un cuarto al profeta… y Dios respondió 🛏️ #shorts",
+    "resumen": "En 2 Reyes 4:8-10 la mujer sunamita prepara un aposento con cama, mesa, silla y candelero para el profeta Eliseo; su hospitalidad abre una historia de fe.",
+    "preguntas": [
+      "¿Quién era la mujer sunamita?",
+      "¿Qué hizo la sunamita por Eliseo?",
+      "¿Qué enseña la Biblia sobre la hospitalidad?"
+    ],
+    "descripcion": "La sunamita preparó un cuarto con cama, mesa, silla y candelero para Eliseo. Hoy 18:00 (Lima): una casa donde Cristo mora. (2 Reyes 4:8-10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "generosidad cristiana",
+      "mujer sunamita",
+      "Eliseo",
+      "hospitalidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-04T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A woman made a room for the prophet… and God answered 🛏️ #shorts",
+        "description": "The Shunammite woman prepared a room with a bed, a table, a chair, and a lampstand for Elisha. Today at 6:00 p.m. (Lima): A house where Christ dwells. (2 Kings 4:8–10, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma mulher preparou um quarto para o profeta… e Deus respondeu 🛏️ #shorts",
+        "description": "A sunamita preparou um quarto com cama, mesa, cadeira e candelabro para Eliseu. Hoje, às 18h (Lima): uma casa onde Cristo mora. (2 Reis 4:8-10, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "امرأة أعدت غرفة للنبي... والله استجاب لها 🛏️ #shorts",
+        "description": "أعدت المرأة الشونمية غرفة فيها سرير وطاولة وكرسي ومنارة لإليشع. اليوم الساعة 18:00 (ليما): بيت يسكن فيه المسيح. (سفر الملوك الثاني 4: 8-10، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一位女士为先知准备了一间房间……上帝回应了她🛏️ #shorts",
+        "description": "书念妇人为以利沙准备了一间有床、桌子、椅子和烛台的房间。今天 18:00（利马）：基督居住的家。（列王纪下 4:8-10，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 여인이 선지자를 위해 방을 마련해 주자… 하나님께서 응답하셨습니다 🛏️ #shorts",
+        "description": "수넴 여인은 엘리사를 위해 침대, 식탁, 의자, 촛대를 갖춘 방을 준비했습니다. 오늘 18:00(리마): 그리스도께서 거하시는 집. (열왕기하 4:8-10, RVR1960 패러프레이즈) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Una mujer de Sunem vio pasar varias veces a un hombre de Dios. Y decidió hacer algo con su casa.",
+      "texto_pantalla": "¿Qué hizo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "small room with bed lamp table chair"
+      },
+      "texto_en": "A woman from Shunem saw a man of God pass by several times. And she decided to do something with her house.",
+      "texto_pt": "Uma mulher de Suném viu um homem de Deus passar várias vezes. E decidiu fazer algo com sua casa.",
+      "texto_ar": "رأت امرأة من شونم رجلًا من رجال الله يمر عدة مرات. وقررت أن تفعل شيئًا بخصوص بيتها.",
+      "texto_zh": "书念城的一个妇人几次看到一位神人经过。于是她决定对自己的家做些什么。",
+      "texto_ko": "수넴의 한 여인이 하나님의 사람을 여러 번 지나가는 것을 보았습니다. 그리고 그녀는 자신의 집을 어떻게든 해야겠다고 결심했습니다."
+    },
+    {
+      "id": "mensaje",
+      "texto": "Segunda de Reyes cuatro. Ella invitaba al profeta Eliseo a comer cada vez que pasaba. Luego le dijo a su marido: hagamos un pequeño aposento, y pongamos allí cama, mesa, silla y candelero, para que cuando venga, se quede en él. No esperó que le pidieran nada. Vio una necesidad y abrió su casa. Más adelante, Dios le dio un hijo, y cuando el niño murió, se lo devolvió con vida. La hospitalidad fue el comienzo de una historia de fe. Hoy, a las seis de la tarde, cerramos el capítulo cinco: una casa donde Cristo mora.",
+      "texto_pantalla": "¿Qué hizo?",
+      "referencia": "2 Reyes 4:8-10",
+      "emocion": "calido",
+      "visual": {
+        "query": "oil lamp glowing on wooden table"
+      },
+      "texto_en": "Second Book of Kings, chapter four. She would invite the prophet Elisha to eat whenever he passed by. Then she said to her husband, \"Let us make a small room on the roof and put there for him a bed, a table, a chair and a lamp, so that whenever he comes to us, he can go in there.\" She didn't wait to be asked for anything. She saw a need and opened her home. Later, God gave her a son, and when the child died, He brought him back to life. Hospitality was the beginning of a story of faith. Today, at six in the evening, we close Chapter Five: A House Where Christ Dwells.",
+      "texto_pt": "Segundo Livro dos Reis, capítulo quatro. Ela convidava o profeta Eliseu para comer sempre que ele passava. Então ela disse ao marido: \"Vamos fazer um pequeno quarto e colocar lá uma cama, uma mesa, uma cadeira e um candelabro, para que, quando ele vier, possa ficar lá.\" Ela não esperou que lhe pedissem nada. Ela viu uma necessidade e abriu sua casa. Mais tarde, Deus lhe deu um filho, e quando o menino morreu, Ele o devolveu à vida. A hospitalidade foi o início de uma história de fé. Hoje, às seis da tarde, encerramos o capítulo cinco: uma casa onde Cristo habita.",
+      "texto_ar": "سفر الملوك الثاني الأصحاح الرابع. كانت تدعو النبي أليشع لتناول الطعام كلما مر بها. ثم قالت لزوجها: لنبني غرفة صغيرة، ونضع فيها سريرًا وطاولة وكرسيًا ومصباحًا، حتى عندما يأتي، يقيم فيها. لم تنتظر أن يطلبوا منها أي شيء. رأت حاجةً وفتحت بيتها. في وقت لاحق، وهبها الله ابنًا، وعندما مات الطفل، أعاده إليها حيًا. كانت الضيافة بداية قصة إيمان. اليوم، في الساعة السادسة مساءً، نختتم الفصل الخامس: بيت يسكن فيه المسيح.",
+      "texto_zh": "列王纪下第四章。每次先知以利沙路过时，她都会邀请他来吃饭。后来她对丈夫说：“让我们建造一间小房间，在里面放一张床、一张桌子、一把椅子和一盏灯，这样他来的时候就可以住在那里。” 她没有等着别人向她提出要求。她看到了需要，于是敞开了自己的家门。后来，上帝赐给她一个儿子，当孩子夭折时，上帝又使他复活。好客之道是一段信心故事的开端。 今天下午六点，我们将结束第五章：基督居住的家。",
+      "texto_ko": "열왕기하 4장. 그 여인은 엘리사 선지자가 지나갈 때마다 식사를 대접했습니다. 그런 다음 그녀는 남편에게 말했습니다. \"작은 방을 만들고 거기에 침대, 식탁, 의자, 촛대를 놓아 그분이 오시면 그곳에 머무르게 합시다.\" 그녀는 아무것도 부탁받기를 기다리지 않았습니다. 그녀는 필요를 보고 자신의 집을 열었습니다. 나중에 하나님께서 그에게 아들을 주셨고, 그 아이가 죽었을 때 하나님께서 그 아이를 다시 살려 주셨습니다. 환대는 믿음의 이야기의 시작이었습니다. 오늘 오후 6시에 우리는 5장, 그리스도께서 거하시는 집을 마치겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

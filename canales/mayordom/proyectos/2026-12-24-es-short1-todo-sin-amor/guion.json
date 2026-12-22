@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-24",
+  "tema": "Dio todos sus bienes a los pobres… y de nada le sirvió 💔",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿De nada sirve?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dio todos sus bienes a los pobres… y de nada le sirvió 💔 #shorts",
+    "resumen": "En 1 Corintios 13:3 Pablo afirma que repartir todos los bienes a los pobres sin amor «de nada me sirve»: el valor de lo que damos depende del corazón con que lo damos.",
+    "preguntas": [
+      "¿Qué dice 1 Corintios 13:3?",
+      "¿Sirve dar sin amor?",
+      "¿Qué busca Dios en una ofrenda?"
+    ],
+    "descripcion": "En 1 Corintios 13:3 Pablo afirma que repartir todos los bienes a los pobres sin amor «de nada me sirve»: el valor de lo que damos depende del corazón con que lo damos. (1 Corintios 13:3, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "1 Corintios 13",
+      "dar sin amor",
+      "diezmo"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-24T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Puedes darlo todo y que no sirva de nada? La Biblia dice que sí.",
+      "texto_pantalla": "¿De nada sirve?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "pile of coins cold blue light empty"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Primera de Corintios trece. Pablo escribe: y si repartiese todos mis bienes para dar de comer a los pobres, y si entregase mi cuerpo para ser quemado, y no tengo amor, de nada me sirve. No habla del diez por ciento. Habla de darlo todo. Y aun así, sin amor, no vale nada. Dios no necesita tu dinero; es dueño de todo. Lo que busca, a través de tu ofrenda, es tu corazón. Por eso la frase ya di mi diezmo, con eso cumplo, se queda corta. El amor no se cumple: se vive. Hoy, a las seis de la tarde, el análisis completo.",
+      "texto_pantalla": "¿De nada sirve?",
+      "referencia": "1 Corintios 13:3",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "warm hands giving bread with love"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "tema": "Pablo no los llamó donantes. Los llamó socios 🤝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Socios, no donantes",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Pablo no los llamó donantes. Los llamó socios 🤝 #shorts",
+    "resumen": "En Filipenses 1:3-5 Pablo da gracias por la «comunión en el evangelio» de los filipenses desde el primer día: participaban de su misión con oración y ofrendas (Filipenses 4:15-16).",
+    "preguntas": [
+      "¿Qué significa comunión en el evangelio?",
+      "¿Qué dice Filipenses 1:5?",
+      "¿Por qué Pablo agradeció a los filipenses?"
+    ],
+    "descripcion": "En Filipenses 1:3-5 Pablo da gracias por la «comunión en el evangelio» de los filipenses desde el primer día: participaban de su misión con oración y ofrendas (Filipenses 4:15-16). (Filipenses 1:3-5 · Filipenses 4:15-16, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Filipenses 1:5",
+      "socios del evangelio",
+      "misión"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-18T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Pablo didn't call them donors. He called them partners 🤝 #shorts",
+        "description": "In Philippians 1:3-5, Paul gives thanks for the Philippians' \"fellowship in the gospel\" from the first day: they participated in his mission with prayer and offerings (Philippians 4:15-16). (Philippians 1:3-5 · Philippians 4:15-16, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Pablo não os chamou de doadores. Ele os chamou de parceiros 🤝 #shorts",
+        "description": "Em Filipenses 1:3-5, Paulo agradece pela \"comunhão no evangelho\" dos filipenses desde o primeiro dia: eles participavam de sua missão com orações e ofertas (Filipenses 4:15-16). (Filipenses 1:3-5 · Filipenses 4:15-16, paráfrase RVR1960) Assine o MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لم يطلق عليهم بابلو اسم المتبرعين. لقد أطلق عليهم اسم شركاء 🤝 #shorts",
+        "description": "في رسالة بولس الرسول إلى أهل فيلبي 1: 3-5، يشكر بولس الرسول أهل فيلبي على \"شركة الإنجيل\" منذ اليوم الأول: فقد شاركوا في رسالته بالصلاة والقرابين (رسالة بولس الرسول إلى أهل فيلبي 4: 15-16). (فيلبي 1: 3-5 · فيلبي 4: 15-16، تفسير RVR1960) اشترك في مايور دوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "保罗没有称他们为捐赠者。他称他们为合作伙伴🤝 #shorts",
+        "description": "在腓立比书 1:3-5 中，保罗感谢腓立比人从第一天起就“在福音上同心合意”：他们以祷告和奉献参与他的使命（腓立比书 4:15-16）。（腓立比书 1:3-5 · 腓立比书 4:15-16，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "파블로 님은 이분들을 기부자라고 부르지 않았습니다. 그분들을 파트너라고 불렀습니다 🤝 #shorts",
+        "description": "빌립보서 1장 3~5절에서 바울은 첫날부터 빌립보인들의 \"복음 안에서의 교제\"에 대해 감사드립니다. 그들은 기도와 헌금으로 그의 사역에 참여했습니다(빌립보서 4:15~16). (빌립보서 1:3-5 · 빌립보서 4:15-16, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 내레이션. #쇼츠"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Una iglesia que no viajaba con Pablo tuvo parte en todo lo que él predicó.",
+      "texto_pantalla": "Socios, no donantes",
+      "emocion": "gancho",
+      "visual": {
+        "query": "team hands joined together warm light"
+      },
+      "texto_en": "A church that did not travel with Paul shared in everything he preached.",
+      "texto_pt": "Uma igreja que não viajou com Paulo participou de tudo o que ele pregou.",
+      "texto_ar": "شاركت كنيسة لم تكن تسافر مع بولس في كل ما كان يبشّر به.",
+      "texto_zh": "有一间教会没有与保罗同行，但却参与了他所传讲的一切。",
+      "texto_ko": "바울과 함께 여행하지 않은 교회도 그가 전한 모든 일에 참여했습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Filipenses uno. Pablo, preso, escribe a la iglesia de Filipos y les dice que da gracias a Dios cada vez que se acuerda de ellos, por su comunión en el evangelio desde el primer día hasta ahora. Comunión significa tener parte, participar. Ellos no viajaban con Pablo, pero lo sostenían con oración y con ofrendas, una y otra vez. Por eso tenían parte en todo lo que él lograba. Cuando sostienes la obra de Dios, no pagas un servicio. Te conviertes en socio de la misión. Hoy, a las seis de la tarde, cerramos el capítulo siete con este sermón.",
+      "texto_pantalla": "Socios, no donantes",
+      "referencia": "Filipenses 1:3-5 · Filipenses 4:15-16",
+      "emocion": "calido",
+      "visual": {
+        "query": "old letter and quill candle light"
+      },
+      "texto_en": "Philippians 1. Paul, a prisoner, writes to the church in Philippi and tells them that he thanks God every time he remembers them, for their fellowship in the gospel from the first day until now. Fellowship means having a share, participating. They did not travel with Paul, but they supported him with prayer and with offerings, again and again. That's why they had a share in everything he accomplished. When you support God's work, you are not paying for a service. You become a partner in the mission. Today, at six o'clock in the evening, we close chapter seven with this sermon.",
+      "texto_pt": "Filipenses 1. Paulo, preso, escreve à igreja de Filipos e lhes diz que dá graças a Deus cada vez que se lembra deles, por sua comunhão no evangelho desde o primeiro dia até agora. Comunhão significa ter parte, participar. Eles não viajavam com Paulo, mas o sustentavam com orações e ofertas, repetidas vezes. Por isso, eles participavam de tudo o que ele conseguia. Quando você apoia a obra de Deus, não está pagando por um serviço. Você se torna um parceiro da missão. Hoje, às seis da tarde, encerraremos o capítulo sete com este sermão.",
+      "texto_ar": "رسالة بولس الرسول إلى أهل فيلبي الإصحاح الأول. بولس الرسول، وهو سجين، يكتب إلى كنيسة فيلبي ويخبرهم أنه يشكر الله في كل مرة يتذكرهم فيها، على مشاركتهم في الإنجيل منذ اليوم الأول وحتى الآن. تعني الشركة المشاركة، المساهمة. لم يكونوا يسافرون مع بولس، لكنهم كانوا يدعمونه بالصلاة والقرابين، مرارًا وتكرارًا. لهذا السبب كان لهم نصيب في كل ما أنجزه. عندما تدعم عمل الله، فأنت لا تدفع مقابل خدمة. ستصبح شريكًا في الرسالة. اليوم، في الساعة السادسة مساءً، نختتم الفصل السابع بهذه العظة.",
+      "texto_zh": "腓立比书第一章。被囚的保罗写信给腓立比教会，告诉他们，每当他想起他们，就为他们从第一天直到如今在福音上所作的通功感谢神。“交通”的意思是参与、有份。他们没有与保罗同行，但他们一次又一次地用祷告和奉献来支持他。因此，他们分享了他所取得的一切成就。当你支持神的工作时，你并不是在为一项服务付费。 您将成为传教事业的合作伙伴。今天下午六点，我们将以这篇讲道结束第七章。",
+      "texto_ko": "빌립보서 1장. 감옥에 갇힌 바울은 빌립보 교회에 편지를 써서, 첫날부터 지금까지 복음을 전하는 일에 함께해 준 그들을 생각할 때마다 하나님께 감사드린다고 말합니다. 교제란 함께하고 참여하는 것을 의미합니다. 그들은 바울과 함께 여행하지는 않았지만 끊임없이 기도와 헌금으로 그를 후원했습니다. 그래서 그들은 그가 성취한 모든 일에 참여했습니다. 하나님의 사역을 지지할 때 여러분은 서비스를 대가로 지불하는 것이 아닙니다. 여러분은 선교의 동역자가 됩니다. 오늘 오후 6시에 이 설교로 7장을 마무리합니다."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-15",
+  "tema": "¿Quién dijo «mejor dáselo a los pobres»? No es quien imaginas 😳",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Quién lo dijo?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Quién dijo «mejor dáselo a los pobres»? No es quien imaginas 😳 #shorts",
+    "resumen": "En Juan 12:4-6, Judas Iscariote criticó el perfume de María diciendo que se debió vender y dar a los pobres; el evangelio aclara que lo dijo porque era ladrón y sustraía de la bolsa.",
+    "preguntas": [
+      "¿Quién criticó el perfume de María?",
+      "¿Qué dice Juan 12:4-6?",
+      "¿Judas se preocupaba por los pobres?"
+    ],
+    "descripcion": "En Juan 12:4-6, Judas Iscariote criticó el perfume de María diciendo que se debió vender y dar a los pobres; el evangelio aclara que lo dijo porque era ladrón y sustraía de la bolsa. (Juan 12:3-6, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Juan 12",
+      "Judas",
+      "perfume de nardo"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-15T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Who said, \"You'd better give it to the poor\"? It's not who you think 😳 #shorts",
+        "description": "In John 12:4-6, Judas Iscariot criticized Mary's perfume, saying that it should have been sold and the money given to the poor; the Gospel clarifies that he said this because he was a thief and stole from the money bag. (John 12:3–6, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Quem disse \"é melhor dar aos pobres\"? Não é quem você imagina 😳 #shorts",
+        "description": "Em João 12:4-6, Judas Iscariotes criticou o perfume de Maria, dizendo que deveria ter sido vendido e o dinheiro dado aos pobres; o evangelho esclarece que ele disse isso porque era ladrão e roubava da bolsa. (João 12:3-6, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "من قال \"من الأفضل أن تعطيه للفقراء\"؟ إنه ليس من تتخيل 😳 #shorts",
+        "description": "في إنجيل يوحنا 12: 4-6، انتقد يهوذا الإسخريوطي عطر مريم قائلًا إنه كان يجب بيعه وإعطاء ثمنه للفقراء؛ ويوضح الإنجيل أنه قال ذلك لأنه كان لصًا وكان يسرق من الكيس. (يوحنا 12: 3-6، شرح RVR1960) اشترك في مايور دوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "谁说过“最好把它给穷人”？不是你想象的那个人 😳 #shorts",
+        "description": "在《约翰福音》12:4-6中，加略人犹大批评马利亚的香膏，说应该卖掉，把钱分给穷人；福音书明确指出，他之所以这么说，是因为他是个贼，从钱囊里偷钱。（约翰福音 12:3-6，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "\"차라리 가난한 사람들에게 주어라\"라고 말한 사람은 누구일까요? 여러분이 생각하시는 분이 아닙니다 😳 #shorts",
+        "description": "요한복음 12장 4~6절에서 가룟 유다는 마리아의 향유를 비판하며 그것을 팔아 가난한 자들에게 주어야 한다고 말했습니다. 복음서는 그가 도둑질을 하고 돈궤에서 훔쳤기 때문에 그렇게 말했다고 명확히 밝힙니다. (요한복음 12:3-6, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Mejor se hubiera vendido y dado a los pobres. ¿Sabes quién dijo esa frase?",
+      "texto_pantalla": "¿Quién lo dijo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "alabaster jar perfume close up"
+      },
+      "texto_en": "It would have been better to sell it and give the money to the poor. Do you know who said that?",
+      "texto_pt": "Teria sido melhor vendê-lo e dar o dinheiro aos pobres. Você sabe quem disse essa frase?",
+      "texto_ar": "كان من الأفضل بيعه وإعطاء ثمنه للفقراء. هل تعرف من قال هذه العبارة؟",
+      "texto_zh": "这香膏可以卖了周济穷人。你知道这句话是谁说的吗？",
+      "texto_ko": "차라리 그것을 팔아서 가난한 사람들에게 주었으면 좋았을 것입니다. 이 말을 한 사람이 누구인지 아시나요?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Juan doce. En Betania, María unge los pies de Jesús con un perfume de nardo de mucho precio. Y un discípulo protesta: ¿por qué no se vendió por trescientos denarios y se dio a los pobres? Lo dijo Judas Iscariote. Y Juan agrega: no lo dijo porque se preocupara por los pobres, sino porque era ladrón, y teniendo la bolsa, sustraía de lo que se echaba en ella. Ojo: ayudar a los pobres es bíblico y necesario. Pero el argumento de los pobres también puede esconder otra cosa. Solo tú y Dios saben qué hay en tu corazón. Hoy, a las seis de la tarde, analizamos este dilema completo.",
+      "texto_pantalla": "¿Quién lo dijo?",
+      "referencia": "Juan 12:3-6",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "dark silhouette holding money bag"
+      },
+      "texto_en": "John 12. In Bethany, Mary anoints Jesus’ feet with expensive nard perfume. And one of the disciples objects: “Why wasn't this ointment sold for three hundred denarii and the money given to the poor?” It was Judas Iscariot who said this. And John adds: He did not say this because he cared about the poor, but because he was a thief; as he had charge of the common purse, he would help himself to what was put into it. Note: Helping the poor is biblical and necessary. But the argument of the poor can also hide something else. Only you and God know what's in your heart. Today, at 6:00 p.m., we will analyze this entire dilemma.",
+      "texto_pt": "João 12. Em Betânia, Maria unge os pés de Jesus com um perfume de nardo muito caro. E um discípulo protesta: por que não foi vendido por trezentos denários e dado aos pobres? Foi Judas Iscariotes quem disse isso. E João acrescenta: Ele não disse isso porque se importava com os pobres, mas porque era ladrão e, tendo a bolsa, subtraía do que era colocado nela. Atenção: ajudar os pobres é bíblico e necessário. Mas o argumento dos pobres também pode esconder outra coisa. Só você e Deus sabem o que há em seu coração. Hoje, às seis da tarde, analisamos esse dilema por completo.",
+      "texto_ar": "إنجيل يوحنا الإصحاح الثاني عشر. في بيت عنيا، تدهن مريم قدمي يسوع بعطر من ناردين ثمين جدًا. واحتج أحد التلاميذ: لماذا لم يُباع بثلاثمائة دينار وتُعطى للفقراء؟ قال ذلك يهوذا الإسخريوطي. ويضيف يوحنا: لم يقل ذلك لأنه كان يهتم بالفقراء، بل لأنه كان لصًا، وكان لديه الصندوق، وكان يسرق مما يوضع فيه. انتبه: مساعدة الفقراء أمر وارد في الكتاب المقدس وضروري. لكن حجة الفقراء قد تخفي شيئًا آخر أيضًا. أنت والله فقط من يعلمان ما في قلبك. اليوم، في الساعة السادسة مساءً، سنحلل هذه المعضلة بأكملها.",
+      "texto_zh": "约翰福音第十二章。在伯大尼，玛利亚用极贵的哪哒香膏膏耶稣的脚。一位门徒提出异议：为什么不把它卖掉，得三百第纳尔，分给穷人呢？这是加略人犹大说的。约翰补充道：他这样说，并不是因为他关心穷人，而是因为他是小偷，他拿着钱袋，从里面偷取所放进去的钱。请注意：帮助穷人是符合圣经教义的，也是必要的。 但穷人的论点也可能隐藏着其他东西。只有您和上帝知道您心中所想。今天下午六点，我们将全面分析这一困境。",
+      "texto_ko": "요한복음 12장. 베다니에서 마리아가 값비싼 나드 향유로 예수님의 발에 기름을 붓습니다. 그러자 한 제자가 항의합니다. 왜 이 향유를 삼백 데나리온에 팔아 가난한 이들에게 주지 않았습니까? 가룟 유다가 그렇게 말했습니다. 그리고 요한은 덧붙입니다. 그가 가난한 자들을 염려해서 그렇게 말한 것이 아니라, 자기가 도둑이요 또 전대를 맡고 있어서 그 속에 넣는 돈을 훔쳤기 때문이라고. 주의: 가난한 사람들을 돕는 것은 성경적이며 필수적입니다. 그러나 가난한 사람들의 논리에는 다른 것이 숨겨져 있을 수도 있습니다. 당신의 마음에 무엇이 있는지 당신과 하나님만이 아십니다. 오늘 오후 6시에 이 딜레마 전체를 분석해 보겠습니다."
+    }
+  ]
+}

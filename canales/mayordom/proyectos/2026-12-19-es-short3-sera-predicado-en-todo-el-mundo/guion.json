@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-19",
+  "tema": "Jesús dijo qué tiene que pasar antes del fin. Tú puedes ser parte 🌍",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Antes del fin",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Jesús dijo qué tiene que pasar antes del fin. Tú puedes ser parte 🌍 #shorts",
+    "resumen": "Jesús dijo: «Y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin» (Mateo 24:14). Sostener la obra de Dios es participar en esa misión.",
+    "preguntas": [
+      "¿Qué dice Mateo 24:14?",
+      "¿Qué tiene que pasar antes del fin según Jesús?",
+      "¿Cómo puedo participar en la misión?"
+    ],
+    "descripcion": "Jesús dijo: «Y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin» (Mateo 24:14). Sostener la obra de Dios es participar en esa misión. (Mateo 24:14, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Mateo 24:14",
+      "misión",
+      "evangelio a todo el mundo"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Jesús dio una señal que no depende de guerras ni terremotos. Depende de nosotros.",
+      "texto_pantalla": "Antes del fin",
+      "emocion": "gancho",
+      "visual": {
+        "query": "world map night lights from space"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Mateo veinticuatro, catorce. Jesús dijo: y será predicado este evangelio del reino en todo el mundo, para testimonio a todas las naciones; y entonces vendrá el fin. Esa predicación necesita personas que vayan y personas que envíen. Necesita traducciones, escuelas, radios, misioneros y templos. Y Dios decidió que su pueblo coopere con todo eso, con oración, con trabajo y con ofrendas. Esta semana aprendimos que sostener la obra de Dios no es pagar una cuota: es ser parte de la misión más grande de la historia. El lunes empezamos el capítulo ocho. ¿Te quedas?",
+      "texto_pantalla": "Antes del fin",
+      "referencia": "Mateo 24:14",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "people of many nations reading bible together"
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-25",
+  "tema": "El versículo de Navidad que casi nadie lee en Navidad 🌟",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Se hizo pobre",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El versículo de Navidad que casi nadie lee en Navidad 🌟 #shorts",
+    "resumen": "2 Corintios 8:9 resume la Navidad: Jesucristo «por amor a vosotros se hizo pobre, siendo rico», y Pablo lo usa como fundamento de la generosidad cristiana.",
+    "preguntas": [
+      "¿Qué dice 2 Corintios 8:9?",
+      "¿Qué significa que Cristo se hizo pobre siendo rico?",
+      "¿Cuál es el sentido bíblico de la Navidad?"
+    ],
+    "descripcion": "2 Corintios 8:9 resume la Navidad: Jesucristo «por amor a vosotros se hizo pobre, siendo rico», y Pablo lo usa como fundamento de la generosidad cristiana. (2 Corintios 8:9, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Navidad",
+      "2 Corintios 8:9",
+      "Jesús se hizo pobre"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-25T18:00:00Z",
+    "lista_id": null
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hay un versículo que explica la Navidad mejor que ninguno. Y está en un capítulo sobre ofrendas.",
+      "texto_pantalla": "Se hizo pobre",
+      "emocion": "gancho",
+      "visual": {
+        "query": "golden light descending into dark stable"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segunda de Corintios ocho, nueve: porque ya conocéis la gracia de nuestro Señor Jesucristo, que por amor a vosotros se hizo pobre, siendo rico, para que vosotros con su pobreza fueseis enriquecidos. Pablo lo escribe para animar a una iglesia a ofrendar. El pesebre es la mayor ofrenda de la historia: el dueño de todo naciendo donde no había lugar para él. No damos para ganar el favor de Dios. Damos porque él dio primero, y se dio a sí mismo. Esa es la Navidad. Y esa es la raíz de toda la mayordomía cristiana.",
+      "texto_pantalla": "Se hizo pobre",
+      "referencia": "2 Corintios 8:9",
+      "emocion": "calido",
+      "visual": {
+        "query": "christmas candles window night peaceful"
+      }
+    }
+  ]
+}

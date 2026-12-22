@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Capítulo 8 en 60 segundos: ¿cómo pertenecer de verdad a la iglesia? ⏱️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Capítulo 8 en 60",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Capítulo 8 en 60 segundos: ¿cómo pertenecer de verdad a la iglesia? ⏱️ #shorts",
+    "resumen": "Resumen del capítulo 8 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Una sincera vinculación con la iglesia», a la luz de la Biblia: el cuerpo de Cristo (1 Corintios 12), Bernabé y Ananías (Hechos 4-5) y el amor de Cristo por su iglesia (Efesios 5:25).",
+    "preguntas": [
+      "¿Qué enseña el capítulo 8 de Consejos sobre mayordomía cristiana?",
+      "¿Cómo pertenecer sinceramente a la iglesia?",
+      "¿Qué significa que la iglesia es el cuerpo de Cristo?"
+    ],
+    "descripcion": "Resumen del capítulo 8 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Una sincera vinculación con la iglesia», a la luz de la Biblia: el cuerpo de Cristo (1 Corintios 12), Bernabé y Ananías (Hechos 4-5) y el amor de Cristo por su iglesia (Efesios 5:25). (1 Corintios 12:21 · Hechos 4:36-37 · Hechos 5:4 · Efesios 5:25, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "consejos sobre mayordomía cristiana",
+      "Elena de White",
+      "resumen"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T18:00:00Z",
+    "lista_id": null
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Capítulo ocho de Consejos sobre mayordomía cristiana, en sesenta segundos.",
+      "texto_pantalla": "Capítulo 8 en 60",
+      "emocion": "gancho",
+      "visual": {
+        "query": "open old book on wooden desk lamp"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Título: Una sincera vinculación con la iglesia. Uno: la iglesia es un cuerpo, y el ojo no puede decirle a la mano no te necesito. En el cuerpo no hay espectadores. Dos: Bernabé dio sin aparentar; Ananías fingió dar todo. Nadie lo obligó: su pecado fue la mentira, no la cantidad. Tres: Cristo amó a la iglesia y se entregó por ella; por eso la amamos nosotros también. Y una frase para llevarte: nadie sostiene con alegría lo que siente ajeno. El lunes, a las seis de la tarde, hora de Lima, comenzamos el capítulo nueve: La voz de la consagración.",
+      "texto_pantalla": "Capítulo 8 en 60",
+      "referencia": "1 Corintios 12:21 · Hechos 4:36-37 · Hechos 5:4 · Efesios 5:25",
+      "emocion": "calido",
+      "visual": {
+        "query": "people embracing reconciliation warm light"
+      }
+    }
+  ]
+}

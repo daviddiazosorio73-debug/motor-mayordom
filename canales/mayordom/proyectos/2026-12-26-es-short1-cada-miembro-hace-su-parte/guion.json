@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-26",
+  "tema": "Tu iglesia no crece por el pastor. Crece por esto 🌱",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Quién la hace crecer?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Tu iglesia no crece por el pastor. Crece por esto 🌱 #shorts",
+    "resumen": "Efesios 4:16 enseña que la iglesia crece «según la actividad propia de cada miembro», y 1 Pedro 4:10 pide que cada uno use su don para servir a otros como buen administrador de la gracia de Dios.",
+    "preguntas": [
+      "¿Qué dice Efesios 4:16?",
+      "¿Cómo crece la iglesia según la Biblia?",
+      "¿Qué significa ser administrador de la gracia de Dios?"
+    ],
+    "descripcion": "Efesios 4:16 enseña que la iglesia crece «según la actividad propia de cada miembro», y 1 Pedro 4:10 pide que cada uno use su don para servir a otros como buen administrador de la gracia de Dios. (Efesios 4:16 · 1 Pedro 4:10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Efesios 4:16",
+      "dones espirituales",
+      "crecimiento de la iglesia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-26T12:00:00Z",
+    "lista_id": null
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿De quién depende que tu iglesia crezca? No del pastor.",
+      "texto_pantalla": "¿Quién la hace crecer?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "team rowing boat together sunrise"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Efesios cuatro, dieciséis. Todo el cuerpo, bien concertado y unido entre sí por todas las coyunturas que se ayudan mutuamente, según la actividad propia de cada miembro, recibe su crecimiento para ir edificándose en amor. Según la actividad propia de cada miembro. El cuerpo no crece porque una persona trabaje mucho, sino porque cada parte hace lo suyo. Y primera de Pedro cuatro dice que cada uno, según el don que ha recibido, lo ministre a los otros, como buenos administradores de la gracia de Dios. Tu don también es parte de tu mayordomía. ¿Qué parte te toca a ti?",
+      "texto_pantalla": "¿Quién la hace crecer?",
+      "referencia": "Efesios 4:16 · 1 Pedro 4:10",
+      "emocion": "calido",
+      "visual": {
+        "query": "young plant growing in soil sunlight"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-20",
+  "tema": "«No te necesito»: la frase que Pablo prohibió en la iglesia 👁️✋",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿No te necesito?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "«No te necesito»: la frase que Pablo prohibió en la iglesia 👁️✋ #shorts",
+    "resumen": "En 1 Corintios 12:21-22 Pablo enseña que ningún miembro de la iglesia puede decirle a otro «no te necesito», y que los miembros que parecen más débiles son los más necesarios.",
+    "preguntas": [
+      "¿Qué dice 1 Corintios 12:21?",
+      "¿La iglesia me necesita?",
+      "¿Qué significa que la iglesia es un cuerpo?"
+    ],
+    "descripcion": "En 1 Corintios 12:21-22 Pablo enseña que ningún miembro de la iglesia puede decirle a otro «no te necesito», y que los miembros que parecen más débiles son los más necesarios. (1 Corintios 12:21-22, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "1 Corintios 12",
+      "cuerpo de Cristo",
+      "iglesia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-20T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Alguna vez sentiste que tu iglesia no te necesita? Pablo dice lo contrario.",
+      "texto_pantalla": "¿No te necesito?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "close up human eye and open hand"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Primera de Corintios doce. Pablo compara a la iglesia con un cuerpo y dice que ni el ojo puede decir a la mano: no te necesito, ni la cabeza a los pies: no tengo necesidad de vosotros. Y añade que los miembros que parecen más débiles son los más necesarios. El corazón no se ve y los riñones no se lucen, pero sin ellos no vives. En la iglesia pasa igual. Tal vez no predicas ni cantas, pero si faltas, el cuerpo se resiente. Dios te colocó donde estás a propósito. No eres un espectador: eres un miembro que el cuerpo necesita.",
+      "texto_pantalla": "¿No te necesito?",
+      "referencia": "1 Corintios 12:21-22",
+      "emocion": "calido",
+      "visual": {
+        "query": "human hands many different people joined circle"
+      }
+    }
+  ]
+}

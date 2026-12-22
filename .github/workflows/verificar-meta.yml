@@ -1,0 +1,24 @@
+name: Verificar llaves de Meta
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Cada llave abre su Página e Instagram (sin publicar)
+        env:
+          META_PAGE_TOKEN_MAYORDOM: ${{ secrets.META_PAGE_TOKEN_MAYORDOM }}
+          META_PAGE_TOKEN_TOP10: ${{ secrets.META_PAGE_TOKEN_TOP10 }}
+          META_PAGE_TOKEN_ES_SABATICA: ${{ secrets.META_PAGE_TOKEN_ES_SABATICA }}
+          META_PAGE_TOKEN_PT_SABATINA: ${{ secrets.META_PAGE_TOKEN_PT_SABATINA }}
+          META_PAGE_TOKEN_CRYPTULINE: ${{ secrets.META_PAGE_TOKEN_CRYPTULINE }}
+          META_PAGE_TOKEN_NUTRICION: ${{ secrets.META_PAGE_TOKEN_NUTRICION }}
+          META_PAGE_TOKEN_SPRI: ${{ secrets.META_PAGE_TOKEN_SPRI }}
+          META_PAGE_TOKEN_TECNOLOGIA: ${{ secrets.META_PAGE_TOKEN_TECNOLOGIA }}
+          META_PAGINA_TECNOLOGIA: "Tecno Log"
+        run: python scripts/meta.py verificar

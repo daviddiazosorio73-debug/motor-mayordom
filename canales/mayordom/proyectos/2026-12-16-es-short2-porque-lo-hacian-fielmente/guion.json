@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "tema": "No les pedían cuentas. ¿Por qué? Por esta razón 👷",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Sin rendir cuentas?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "No les pedían cuentas. ¿Por qué? Por esta razón 👷 #shorts",
+    "resumen": "2 Reyes 12:15 dice que no se tomaba cuenta a los encargados de pagar la obra del templo «porque lo hacían ellos fielmente».",
+    "preguntas": [
+      "¿Qué dice 2 Reyes 12:15?",
+      "¿Qué es la fidelidad en la administración?",
+      "¿Cómo debe ser un tesorero de iglesia?"
+    ],
+    "descripcion": "2 Reyes 12:15 dice que no se tomaba cuenta a los encargados de pagar la obra del templo «porque lo hacían ellos fielmente». (2 Reyes 12:15 · Lucas 16:10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "2 Reyes 12:15",
+      "fidelidad",
+      "tesorero de iglesia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They weren't held accountable. Why? For this reason 👷 #shorts",
+        "description": "2 Kings 12:15 says that no account was kept of the men who were paid to do work on the temple \"because they were trustworthy.\" (2 Kings 12:15 · Luke 16:10, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Não pediam explicações a elas. Por quê? Por este motivo 👷 #shorts",
+        "description": "2 Reis 12:15 diz que não se prestava contas aos encarregados de pagar pela obra do templo \"porque eles agiam com fidelidade\". (2 Reis 12:15 · Lucas 16:10, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لم يكونوا مطالبين بتقديم حساباتهم. لماذا؟ لهذا السبب 👷 #shorts",
+        "description": "يقول سفر الملوك الثاني 12: 15 إنه لم يتم محاسبة المسؤولين عن دفع تكاليف أعمال الهيكل \"لأنهم كانوا يعملون بأمانة\". (2 ملوك 12: 15 · لوقا 16: 10، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他们不用对任何人负责。为什么？原因如下 👷 #shorts",
+        "description": "《列王纪下》12:15 说，负责支付圣殿工程款项的人不受审查，“因为他们做事忠心”。（列王纪下 12:15 · 路加福音 16:10，RVR1960 译本意译）订阅“管家”· 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그들에게 책임을 묻지 않았습니다. 왜일까요? 바로 이런 이유 때문입니다. 👷 #shorts",
+        "description": "열왕기하 12장 15절은 성전 공사 비용을 지불할 책임이 있는 사람들을 \"그들이 충실하게 일했기 때문에\" 감사하지 않았다고 말합니다. (열왕기하 12:15 · 누가복음 16:10, RVR1960 성경 구절 재해석) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 된 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hay un versículo que todo tesorero de iglesia debería tener en su escritorio.",
+      "texto_pantalla": "¿Sin rendir cuentas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ledger book and pen on wooden desk"
+      },
+      "texto_en": "There is one verse that every church treasurer should have on their desk.",
+      "texto_pt": "Há um versículo que todo tesoureiro de igreja deveria ter em sua mesa.",
+      "texto_ar": "هناك آية يجب أن يحتفظ بها كل أمين صندوق كنيسة على مكتبه.",
+      "texto_zh": "有一节经文，每个教会的司库都应该放在自己的办公桌上。",
+      "texto_ko": "모든 교회 재무 담당자가 책상에 두어야 할 성경 구절이 있습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segundo de Reyes doce, versículo quince. Hablando de los hombres que recibían el dinero del templo para pagar a los obreros, dice: no se tomaba cuenta a los hombres en cuyas manos el dinero era entregado, porque lo hacían ellos fielmente. Al principio de la historia había descontrol. Al final había tanta fidelidad que no hacía falta vigilar. Los sistemas ayudan, como el cofre y los dos que contaban. Pero nada reemplaza un corazón honrado. Si administras algo en tu iglesia, aunque sea poco, eres parte de la obra de Dios. Jesús dijo: el que es fiel en lo muy poco, también en lo más es fiel.",
+      "texto_pantalla": "¿Sin rendir cuentas?",
+      "referencia": "2 Reyes 12:15 · Lucas 16:10",
+      "emocion": "calido",
+      "visual": {
+        "query": "craftsman repairing stone wall carefully"
+      },
+      "texto_en": "2 Kings 12, verse 15. Speaking of the men who received the temple money to pay the workers, it says: No reckoning was required of the men into whose hand the money was delivered to be paid out to those who did the work, for they dealt faithfully. At the beginning of the story, there was a lack of control. In the end, there was so much faithfulness that there was no need for oversight. Systems help, like the chest and the two who counted. But nothing replaces an honest heart. If you manage something in your church, even if it is little, you are part of God's work. Jesus said: Whoever can be trusted with very little can also be trusted with much.",
+      "texto_pt": "Segundo Livro dos Reis, capítulo doze, versículo quinze. Falando dos homens que recebiam o dinheiro do templo para pagar aos operários, diz: Não se prestava contas aos homens em cujas mãos se entregava o dinheiro, porque eles agiam com fidelidade. No início da história, havia falta de controle. No final, havia tanta fidelidade que não havia necessidade de vigiar. Os sistemas ajudam, como o cofre e os dois que contavam. Mas nada substitui um coração honesto. Se você administra algo em sua igreja, mesmo que seja pouco, você faz parte da obra de Deus. Jesus disse: \"Quem é fiel no pouco, também é fiel no muito.\"",
+      "texto_ar": "سفر الملوك الثاني، الإصحاح الثاني عشر، الآية الخامسة عشرة. بالحديث عن الرجال الذين كانوا يتلقون أموال الهيكل لدفع أجور العمال، يقول: لم يكن يتم محاسبة الرجال الذين كانوا يتسلمون الأموال، لأنهم كانوا يؤدون عملهم بأمانة. في بداية القصة، كان هناك فوضى. في النهاية، كان هناك قدر كبير من الأمانة لدرجة أنه لم تكن هناك حاجة للمراقبة. الأنظمة تساعد، مثل الصندوق والشخصين اللذين كانا يعدّان المال. لكن لا شيء يحل محل القلب النزيه. إذا كنت تدير شيئًا في كنيستك، حتى لو كان قليلًا، فأنت جزء من عمل الله. قال يسوع: \"من يكون أمينًا في القليل، يكون أمينًا أيضًا في الكثير\".",
+      "texto_zh": "列王纪下第十二章第十五节。说到那些领取圣殿的钱来支付工人的工钱的人，经文说：没有人查问交给他们经管的银子，因为他们做事忠心。故事的开头是混乱无序。最后，人们的忠诚度如此之高，以至于无需监督。系统会有所帮助，比如捐款箱和负责清点的人。但任何东西都无法替代一颗诚实的心。 如果你在教会中管理一些事务，即使只是一点点，你也参与了上帝的工作。耶稣说：“人在最小的事上忠心，在大事上也忠心。”",
+      "texto_ko": "열왕기하 12장 15절. 일꾼들에게 임금을 주려고 성전의 돈을 받은 사람들에 대해 이렇게 말합니다. 돈을 맡은 사람들은 성실하게 일했기 때문에 그들에게 돈을 어떻게 썼는지 묻지 않았습니다. 이 이야기의 시작에는 통제 불능 상태가 있었습니다. 결국에는 감시할 필요가 없을 정도로 충실했습니다. 궤와 돈을 세는 두 사람처럼 시스템이 도움이 됩니다. 하지만 정직한 마음을 대신할 수 있는 것은 없습니다. 비록 작을지라도 교회에서 무언가를 관리하신다면, 여러분은 하나님의 사역의 일부입니다. 예수님께서 말씀하시기를, 지극히 작은 일에 충성된 자는 큰 일에도 충성되느니라."
+    }
+  ]
+}

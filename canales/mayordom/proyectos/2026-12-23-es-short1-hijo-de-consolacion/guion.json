@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "No lo llamaron «el rico». Lo llamaron «hijo de consolación» 🤝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Hijo de consolación",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "No lo llamaron «el rico». Lo llamaron «hijo de consolación» 🤝 #shorts",
+    "resumen": "Bernabé, cuyo nombre significa «Hijo de consolación», vendió una heredad y entregó el precio a los apóstoles (Hechos 4:36-37); luego recibió a Saulo y animó a la iglesia de Antioquía (Hechos 9:27; 11:23-24).",
+    "preguntas": [
+      "¿Quién fue Bernabé en la Biblia?",
+      "¿Qué significa el nombre Bernabé?",
+      "¿Qué hizo Bernabé por Pablo?"
+    ],
+    "descripcion": "Bernabé, cuyo nombre significa «Hijo de consolación», vendió una heredad y entregó el precio a los apóstoles (Hechos 4:36-37); luego recibió a Saulo y animó a la iglesia de Antioquía (Hechos 9:27; 11:23-24). (Hechos 4:36-37 · Hechos 9:27 · Hechos 11:23-24, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Bernabé",
+      "hijo de consolación",
+      "Hechos 4"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Vendió un campo para su iglesia, pero no lo recordaron por su dinero.",
+      "texto_pantalla": "Hijo de consolación",
+      "emocion": "gancho",
+      "visual": {
+        "query": "field farmland golden hour"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Hechos cuatro. José, un levita de Chipre, vendió una heredad, trajo el precio y lo puso a los pies de los apóstoles. Sin anuncios ni placas. Y los apóstoles le pusieron un sobrenombre: Bernabé, que traducido es hijo de consolación. No el generoso, no el rico: el que consuela y anima. Más tarde fue él quien recibió a Saulo cuando todos le tenían miedo, y quien animó a la iglesia de Antioquía. Su ofrenda no fue un gesto aislado; era su manera de vivir. Lo que haces con tu dinero muestra lo que ya pasó en tu corazón. Hoy, a las seis, el sermón completo.",
+      "texto_pantalla": "Hijo de consolación",
+      "referencia": "Hechos 4:36-37 · Hechos 9:27 · Hechos 11:23-24",
+      "emocion": "calido",
+      "visual": {
+        "query": "friend comforting friend hand on shoulder"
+      }
+    }
+  ]
+}

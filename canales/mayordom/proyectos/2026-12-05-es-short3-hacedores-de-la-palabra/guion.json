@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-05",
+  "tema": "¿Escuchas sermones o los vives? Lo que empieza el lunes 📖",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Oidor o hacedor?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Escuchas sermones o los vives? Lo que empieza el lunes 📖 #shorts",
+    "resumen": "Santiago 1:22-24 pide ser hacedores de la palabra y no solo oidores; el lunes 7 de diciembre empieza el capítulo 6 de Consejos sobre mayordomía cristiana, «La predicación de sermones prácticos».",
+    "preguntas": [
+      "¿Qué significa ser hacedor de la palabra?",
+      "¿Qué dice Santiago 1:22?",
+      "¿De qué trata el capítulo 6 de Consejos sobre mayordomía cristiana?"
+    ],
+    "descripcion": "Sean hacedores de la palabra, y no solo oidores. El lunes 18:00 (Lima): capítulo 6 de Consejos sobre mayordomía cristiana, «La predicación de sermones prácticos». (Santiago 1:22-24, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "generosidad cristiana",
+      "Santiago 1:22",
+      "Elena de White",
+      "hacedores de la palabra"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-06T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Do you listen to sermons or live them? What starts on Monday 📖 #shorts",
+        "description": "Be doers of the word, and not hearers only. Monday 6:00 p.m. (Lima): Chapter 6 of Counsels on Stewardship, \"The Preaching of Practical Sermons.\" (James 1:22–24, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Você ouve sermões ou os vive? O que começa na segunda-feira 📖 #shorts",
+        "description": "Sejam praticantes da palavra, e não apenas ouvintes. Segunda-feira, 18h (Lima): Capítulo 6 de Conselhos sobre Mordomia Cristã, \"A pregação de sermões práticos\". (Tiago 1:22-24, paráfrase da versão RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "هل تستمع إلى الخطب أم تعيشها؟ ما يبدأ يوم الإثنين 📖 #shorts",
+        "description": "كونوا عاملين بالكلمة، وليس فقط سامعين لها. الاثنين الساعة 18:00 (ليما): الفصل السادس من كتاب \"نصائح حول الإشراف المسيحي\"، \"الوعظ بالخطب العملية\". (يعقوب 1: 22-24، تفسير RVR1960) اشترك في مايور دوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "您是听道还是践行道？周一开始的内容📖 #shorts",
+        "description": "你们要行道，不要单单听道。周一 18:00（利马）：《基督徒管家职责的忠告》第 6 章“实用性布道的宣讲”。（雅各书 1:22-24，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "설교를 듣기만 하십니까, 아니면 실천하십니까? 월요일에 시작되는 것 📖 #shorts",
+        "description": "말씀을 행하는 자가 되십시오. 듣기만 하는 자가 되지 마십시오. 월요일 오후 6시(리마): 기독교 청지기직에 관한 조언 제6장, \"실용적인 설교 전하기\". (야고보서 1:22-24, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 들려주는 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Puedes escuchar cien sermones sobre generosidad y no cambiar nada. Santiago tiene un nombre para eso.",
+      "texto_pantalla": "¿Oidor o hacedor?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "mirror reflection in dim room"
+      },
+      "texto_en": "You can listen to a hundred sermons on generosity and not change a thing. James has a name for that.",
+      "texto_pt": "Você pode ouvir cem sermões sobre generosidade e não mudar nada. Tiago tem um nome para isso.",
+      "texto_ar": "يمكنك الاستماع إلى مائة خطبة عن الكرم ولا يتغير شيء. لدى يعقوب اسم لذلك.",
+      "texto_zh": "你可以听一百次关于慷慨的布道，但什么都不会改变。雅各书对此有一个说法。",
+      "texto_ko": "관대함에 대한 설교를 백 번 들어도 아무것도 변하지 않을 수 있습니다. 야고보서는 이에 대해 이렇게 말합니다."
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Santiago uno, del veintidós al veinticuatro, dice: sean hacedores de la palabra, y no tan solamente oidores, engañándose a sí mismos. Quien solo oye es como alguien que mira su rostro en un espejo, se va, y enseguida olvida cómo era. Un sermón que no baja a la vida diaria se olvida igual. Por eso el lunes, a las seis de la tarde, empezamos el capítulo seis de Consejos sobre mayordomía cristiana, de Elena de White: La predicación de sermones prácticos. Suscríbete y activa la campana.",
+      "texto_pantalla": "¿Oidor o hacedor?",
+      "referencia": "Santiago 1:22-24",
+      "emocion": "calido",
+      "visual": {
+        "query": "hands at work carpentry wood"
+      },
+      "texto_en": "In James 1:22–24, it says: Be doers of the word, and not merely hearers who deceive themselves. Anyone who listens to the word but does not do what it says is like someone who looks at his face in a mirror and, after looking at himself, goes away and immediately forgets what he looks like. A sermon that does not make its way into daily life is forgotten in the same way. That's why on Monday, at 6:00 p.m., we'll begin chapter six of Counsels on Stewardship by Ellen G. White: The Preaching of Practical Sermons. Subscribe and turn on notifications.",
+      "texto_pt": "Em Tiago 1, do versículo 22 ao 24, diz: Sejam praticantes da palavra, e não apenas ouvintes, enganando-se a si mesmos. Quem apenas ouve é como alguém que olha para o seu rosto no espelho, sai e logo se esquece de como era. Um sermão que não se reflete na vida cotidiana é esquecido da mesma forma. Por isso, na segunda-feira, às seis da tarde, começamos o capítulo seis de Conselhos sobre mordomia cristã, de Ellen G. White: A pregação de sermões práticos. Inscreva-se e ative o sininho.",
+      "texto_ar": "في رسالة يعقوب الإصحاح الأول، من الآية الثانية والعشرين إلى الآية الرابعة والعشرين، يقول: \"كونوا عاملين بالكلمة، لا سامعين فقط، فتخدعون أنفسكم\". من يسمع فقط فهو مثل شخص ينظر إلى وجهه في المرآة، ثم يذهب، وينسى على الفور كيف كان شكله. وكذلك تُنسى العظة التي لا تنزل إلى الحياة اليومية. لهذا السبب، يوم الاثنين، الساعة السادسة مساءً، سنبدأ الفصل السادس من كتاب \"نصائح حول الإشراف المسيحي\"، تأليف إلين جي وايت: \"إلقاء خطب عملية\". اشترك وفعل الجرس.",
+      "texto_zh": "雅各书第一章二十二至二十四节说：你们要行道，不要单单听道，自己欺哄自己。只听不行的，就像人对着镜子看自己天然的脸，看了就走，随即 மறந்து他的相貌如何。同样，如果一篇讲道没有深入到日常生活之中，也会被遗忘。 因此，周一下午六点，我们将开始学习怀爱伦所著《基督徒管家职分忠告》的第六章：宣讲实用性讲道。订阅并开启提醒铃。",
+      "texto_ko": "야고보서 1장 22~24절에 이렇게 말씀하십니다. \"말씀을 행하는 자가 되십시오. 듣기만 하고 속지 마십시오.\" 말씀을 듣기만 하는 사람은 거울에 자기 얼굴을 비춰 보고는 떠나서 곧바로 자기 모습이 어떠했는지 잊어버리는 사람과 같습니다. 일상생활에 적용되지 않는 설교도 마찬가지로 잊혀집니다. 그래서 월요일 오후 6시에 엘렌 화이트의 '기독교 청지기직에 대한 권면'의 6장, '실용적인 설교 전하기'를 시작합니다. 구독하고 알림을 설정하세요."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

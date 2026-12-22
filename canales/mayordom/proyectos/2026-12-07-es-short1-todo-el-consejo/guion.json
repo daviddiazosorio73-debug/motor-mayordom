@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-07",
+  "tema": "Pablo no se guardó nada… ni siquiera este tema 🗣️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Todo el consejo",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Pablo no se guardó nada… ni siquiera este tema 🗣️ #shorts",
+    "resumen": "En Hechos 20:20, 27 y 33-35, Pablo dice a los ancianos de Éfeso que no se guardó nada útil, que anunció todo el consejo de Dios, que no codició el dinero de nadie y que más bienaventurado es dar que recibir.",
+    "preguntas": [
+      "¿Qué significa todo el consejo de Dios?",
+      "¿Qué dijo Pablo a los ancianos de Éfeso?",
+      "¿Dónde dice más bienaventurado es dar que recibir?"
+    ],
+    "descripcion": "En Hechos 20:20, 27 y 33-35, Pablo dice a los ancianos de Éfeso que no se guardó nada útil, que anunció todo el consejo de Dios, que no codició el dinero de nadie y que más bienaventurado es dar que recibir. (Hechos 20:20, 27, 33-35, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "predicación",
+      "sermones prácticos",
+      "Hechos 20",
+      "apóstol Pablo"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-07T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Pablo held nothing back… not even this topic 🗣️ #shorts",
+        "description": "In Acts 20:20, 27, and 33–35, Paul tells the elders of Ephesus that he did not hold back anything useful, that he proclaimed the whole counsel of God, that he did not covet anyone's money, and that it is more blessed to give than to receive. (Acts 20:20, 27, 33–35, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Pablo não escondeu nada… nem mesmo esse assunto 🗣️ #shorts",
+        "description": "Em Atos 20:20, 27 e 33-35, Paulo diz aos anciãos de Éfeso que não se furtou de lhes anunciar coisa alguma que lhes fosse útil, que anunciou todo o conselho de Deus, que não cobiçou o dinheiro de ninguém e que é mais bem-aventurado dar do que receber. (Atos 20:20, 27, 33-35, paráfrase da versão RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لم يخفِ بولس أي شيء... ولا حتى هذا الموضوع 🗣️ #shorts",
+        "description": "في سفر أعمال الرسل 20: 20 و27 و33-35، يقول بولس لشيوخ أفسس إنه لم يحجب عنهم شيئًا نافعًا، وأنه أعلن لهم كل مشورة الله، وأنه لم يطمع في مال أحد، وأن العطاء أفضل من الأخذ. (أعمال الرسل 20: 20، 27، 33-35، شرح RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "保罗什么都没隐瞒……连这个话题也没隐瞒🗣️ #shorts",
+        "description": "在《使徒行传》20:20、27 和 33-35 中，保罗告诉以弗所的长老们，他没有隐瞒任何有益的事，他传讲了神的全部旨意，他没有贪图任何人的钱财，并且施比受更有福。（使徒行传 20:20、27、33-35，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "파블로님은 아무것도 숨기지 않았습니다... 이 주제조차도요 🗣️ #shorts",
+        "description": "사도행전 20장 20절, 27절 및 33~35절에서 바울은 에베소의 장로들에게 유익한 것을 하나도 감추지 않았고, 하나님의 모든 뜻을 전했으며, 누구의 돈도 탐내지 않았고, 받는 것보다 주는 것이 더 복되다고 말합니다. (사도행전 20:20, 27, 33-35, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Pablo se despidió de una iglesia con una frase que muchos predicadores hoy no podrían decir.",
+      "texto_pantalla": "Todo el consejo",
+      "emocion": "gancho",
+      "visual": {
+        "query": "farewell embrace at harbor dawn"
+      },
+      "texto_en": "Paul said goodbye to a church with a phrase that many preachers today would not be able to say.",
+      "texto_pt": "Paulo se despediu de uma igreja com uma frase que muitos pregadores hoje não poderiam dizer.",
+      "texto_ar": "ودّع بولس كنيسة بعبارة لا يستطيع العديد من الواعظين اليوم قولها.",
+      "texto_zh": "保罗用一句许多传道人如今无法说出口的话与一个教会告别。",
+      "texto_ko": "바울은 오늘날 많은 설교자들이 말할 수 없는 한 문장으로 교회에 작별 인사를 했습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Hechos veinte. Pablo se despide de los ancianos de Éfeso y les dice: no me guardé nada que les fuera útil. Les anuncié todo el consejo de Dios. Todo. Y eso incluye cómo usar el dinero. Pero escucha lo que dice después: no codicié la plata ni el oro ni la ropa de nadie; estas manos trabajaron para mis necesidades. Y les recuerda las palabras de Jesús: más bienaventurado es dar que recibir. Pablo podía hablar del dinero porque nunca lo buscó para sí. Hoy a las seis de la tarde, hora de Lima, empieza el capítulo seis: ¿por qué predicar sobre el dinero?",
+      "texto_pantalla": "Todo el consejo",
+      "referencia": "Hechos 20:20, 27, 33-35",
+      "emocion": "calido",
+      "visual": {
+        "query": "old ship harbor ancient port"
+      },
+      "texto_en": "Acts 20. Paul says goodbye to the elders of Ephesus and tells them: I did not hold back from announcing to you anything that would be helpful. I proclaimed to you the whole counsel of God. Everything. And that includes how to use money. But listen to what he says next: I coveted no one's silver or gold or apparel. You yourselves know that these hands ministered to my necessities. And he reminds them of Jesus' words: It is more blessed to give than to receive. Paul could talk about money because he never sought it for himself. Today at 6:00 p.m. Lima time, Chapter Six begins: Why preach about money?",
+      "texto_pt": "Atos 20. Paulo se despede dos anciãos de Éfeso e lhes diz: \"Não deixei de vos anunciar coisa alguma que vos pudesse ser útil.\" Anunciei-lhes todo o conselho de Deus. Tudo. E isso inclui como usar o dinheiro. Mas ouça o que ele diz a seguir: não cobicei a prata, nem o ouro, nem as vestes de ninguém; estas mãos trabalharam para suprir as minhas necessidades. E lhes lembra as palavras de Jesus: há mais felicidade em dar do que em receber. Paulo podia falar sobre dinheiro porque nunca o buscou para si mesmo. Hoje, às seis horas da tarde, horário de Lima, começa o capítulo seis: Por que pregar sobre o dinheiro?",
+      "texto_ar": "أعمال الرسل الإصحاح العشرون. يودع بولس شيوخ أفسس ويقول لهم: لم أحجب عنكم شيئًا مما هو نافع لكم. أعلنت لكم كل مشورة الله. كل شيء. وهذا يشمل كيفية استخدام المال. لكن استمع إلى ما يقوله بعد ذلك: لم أشتهِ فضة أحد ولا ذهبه ولا ثيابه؛ بل عملت هاتان اليدان من أجل احتياجاتي. ويذكرهم بكلمات يسوع: \"الطوباويُّ هو العطاءُ أكثرَ من الأخذِ\". كان بإمكان بولس أن يتحدث عن المال لأنه لم يسعَ إليه أبدًا لنفسه. اليوم في الساعة السادسة مساءً، بتوقيت ليما، يبدأ الفصل السادس: لماذا يجب الوعظ عن المال؟",
+      "texto_zh": "使徒行传第二十章。保罗与以弗所的长老们告别，对他们说：“凡与你们有益的，我没有一样避讳不说的。” 我把神的旨意全盘告诉了你们。所有事情。这包括如何使用金钱。但请听听他接下来所说的话：我未曾贪图任何人的金银衣服。你们自己知道，这两只手常供给我和同人的需用。他还提醒他们耶稣的话：施比受更有福。 保罗之所以能谈论金钱，是因为他从未为自己谋求金钱。今天下午 6 点（利马时间），第六章开始：为什么要讲论金钱？",
+      "texto_ko": "사도행전 20장. 바울은 에베소의 장로들에게 작별 인사를 하며 이렇게 말합니다. \"나는 유익한 것을 무엇이든지 여러분에게 숨기지 않았습니다. 저는 하나님의 모든 뜻을 여러분에게 전했습니다. 모든 것. 여기에는 돈을 사용하는 방법도 포함됩니다. 하지만 그가 그다음에 한 말을 들어보십시오. 나는 아무에게서도 은이나 금이나 의복을 탐내지 않았습니다. 이 손으로 일하여 내게 필요한 것을 마련했습니다. 그리고 그는 그들에게 예수님의 말씀을 상기시킵니다. \"받는 것보다 주는 것이 더 복이 있다.\" 바울은 결코 자신을 위해 돈을 추구하지 않았기 때문에 돈에 대해 이야기할 수 있었습니다. 오늘 오후 6시(리마 시간)에 6장, '왜 돈에 대해 설교해야 하는가?'가 시작됩니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

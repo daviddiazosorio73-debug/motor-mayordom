@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-07",
+  "tema": "Escucharon el mismo sermón. Solo una casa quedó en pie 🏠",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Roca o arena",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Escucharon el mismo sermón. Solo una casa quedó en pie 🏠 #shorts",
+    "resumen": "En Mateo 7:24-27, Jesús compara al que oye y practica sus palabras con un hombre que edificó sobre la roca, y al que oye y no practica, con uno que edificó sobre la arena.",
+    "preguntas": [
+      "¿Qué significa edificar sobre la roca?",
+      "¿Qué enseña la parábola de los dos cimientos?",
+      "¿Qué dice Mateo 7:24-27?"
+    ],
+    "descripcion": "En Mateo 7:24-27, Jesús compara al que oye y practica sus palabras con un hombre que edificó sobre la roca, y al que oye y no practica, con uno que edificó sobre la arena. (Mateo 7:24-27, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "predicación",
+      "sermones prácticos",
+      "Mateo 7",
+      "Sermón del Monte"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-08T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They heard the same sermon. Only one house remained standing 🏠 #shorts",
+        "description": "In Matthew 7:24–27, Jesus compares the one who hears and practices His words to a man who built on rock, and the one who hears and does not practice to one who built on sand. (Matthew 7:24–27, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Eles ouviram o mesmo sermão. Apenas uma casa permaneceu de pé 🏠 #shorts",
+        "description": "Em Mateus 7:24-27, Jesus compara aquele que ouve e pratica Suas palavras a um homem que edificou sobre a rocha, e aquele que ouve e não pratica, a um homem que edificou sobre a areia. (Mateus 7:24-27, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "استمعوا إلى نفس الخطبة. لم يبقَ سوى منزل واحد قائمًا 🏠 #shorts",
+        "description": "في إنجيل متى 7: 24-27، يشبه يسوع من يسمع كلماته ويعمل بها برجل بنى بيته على الصخر، ومن يسمعها ولا يعمل بها برجل بنى بيته على الرمل. (متى 7: 24-27، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他们听到了同样的布道。只有一栋房子幸免于难 🏠 #shorts",
+        "description": "在马太福音 7:24-27 中，耶稣将听祂的话并遵行的人比作在磐石上盖房的人，将听祂的话但不遵行的人比作在沙土上盖房的人。（马太福音 7:24-27，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그들은 같은 설교를 들었습니다. 오직 한 채의 집만 남아 있었습니다 🏠 #shorts",
+        "description": "마태복음 7장 24~27절에서 예수님께서는 그분의 말씀을 듣고 실천하는 사람을 반석 위에 집을 지은 사람에 비유하시고, 말씀을 듣고도 실천하지 않는 사람을 모래 위에 집을 지은 사람에 비유하십니다. (마태복음 7:24-27, RVR1960 의역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dos hombres escucharon el mismo sermón. Uno perdió su casa.",
+      "texto_pantalla": "Roca o arena",
+      "emocion": "gancho",
+      "visual": {
+        "query": "storm waves crashing on rocky coast"
+      },
+      "texto_en": "Two men listened to the same sermon. One lost his house.",
+      "texto_pt": "Dois homens ouviram o mesmo sermão. Um deles perdeu a casa.",
+      "texto_ar": "استمع رجلان إلى نفس الخطبة. فقد أحدهما منزله.",
+      "texto_zh": "两个男人听了同一篇布道。其中一人失去了自己的家。",
+      "texto_ko": "두 사람이 같은 설교를 들었습니다. 한 사람은 집을 잃었습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Mateo siete. Jesús termina el Sermón del Monte con dos constructores. Los dos oyeron las mismas palabras. Uno las puso en práctica y construyó sobre la roca. El otro las oyó, pero no hizo nada, y construyó sobre la arena. Vino la lluvia, crecieron los ríos, soplaron los vientos. Una casa resistió. La otra cayó, y fue grande su ruina. La diferencia no fue el sermón. Fue lo que cada uno hizo después. ¿Cuántos sermones sobre generosidad, deudas o fidelidad has escuchado este año? ¿Y cuántos pusiste en práctica? Elige uno, solo uno, y hazlo esta semana.",
+      "texto_pantalla": "Roca o arena",
+      "referencia": "Mateo 7:24-27",
+      "emocion": "calido",
+      "visual": {
+        "query": "house on rock under storm clouds"
+      },
+      "texto_en": "Matthew 7. Jesus ends the Sermon on the Mount with two builders. Both heard the same words. One put them into practice and built on the rock. The other heard them, but did nothing, and built on the sand. The rain came, the rivers rose, the winds blew. One house stood firm. The other fell, and its collapse was great. The difference was not the sermon. It was what each one did afterward. How many sermons about generosity, debt, or faithfulness have you heard this year? And how many did you put into practice? Choose one, just one, and do it this week.",
+      "texto_pt": "Mateus 7. Jesus termina o Sermão da Montanha com dois construtores. Ambos ouviram as mesmas palavras. Um as colocou em prática e construiu sobre a rocha. O outro as ouviu, mas não fez nada, e construiu sobre a areia. Veio a chuva, os rios transbordaram, os ventos sopraram. Uma casa resistiu. A outra caiu, e sua ruína foi grande. A diferença não foi o sermão. Foi o que cada um fez depois. Quantos sermões sobre generosidade, dívidas ou fidelidade você ouviu este ano? E quantos você colocou em prática? Escolha um, apenas um, e faça-o esta semana.",
+      "texto_ar": "إنجيل متى الإصحاح السابع. يختتم يسوع الموعظة على الجبل بقصّة اثنين من البنائين. سمع كلاهما الكلمات نفسها. طبّق أحدهما هذه الكلمات وبنى على الصخرة. أما الآخر فقد سمعها، لكنه لم يفعل شيئًا، وبنى على الرمل. جاء المطر، ارتفع منسوب الأنهار، وهبت الرياح. صمد أحد البيتين. أما الآخر فقد سقط، وكان سقوطه عظيمًا. لم يكن الفرق في العظة. كان ما فعله كل منهما بعد ذلك. كم عدد العظات التي سمعتها هذا العام حول الكرم أو الديون أو الإخلاص؟ وكم منها طبقتها؟ اختر واحدة، واحدة فقط، وقم بها هذا الأسبوع.",
+      "texto_zh": "马太福音第七章。耶稣以两个建筑工人的故事结束了登山宝训。两人都听到了同样的话。其中一人将这些话付诸实践，把房子建在磐石上。另一个人听了，却没有照着去做，而是把房子建在沙土上。雨来了，河水上涨，风吹了起来。一栋房子屹立不倒。另一栋则倒塌了，而且倒塌得非常彻底。区别不在于讲道的内容。而是每个人之后所做的事情。 今年你听过多少次关于慷慨、债务或忠诚的布道？你又付诸实践了多少？选一个，就一个，本周就付诸实践。",
+      "texto_ko": "마태복음 7장. 예수님께서는 두 명의 건축가에 대한 이야기로 산상수훈을 마치십니다. 두 사람은 같은 말씀을 들었습니다. 한 사람은 그 말씀을 실천하고 반석 위에 집을 지었습니다. 다른 사람은 말씀을 들었지만 아무것도 하지 않고 모래 위에 집을 지었습니다. 비가 내리고, 강물이 불어나고, 바람이 불었습니다. 한 집은 견뎌냈고, 다른 집은 무너졌으며 그 무너짐이 심했습니다. 차이는 설교에 있지 않았습니다. 그 후 각자가 한 일이 달랐습니다. 올해 관대함, 빚 또는 신실함에 대한 설교를 몇 번이나 들으셨나요? 그리고 그중 몇 가지를 실천하셨나요? 하나만, 단 하나만 선택해서 이번 주에 실천해 보세요."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

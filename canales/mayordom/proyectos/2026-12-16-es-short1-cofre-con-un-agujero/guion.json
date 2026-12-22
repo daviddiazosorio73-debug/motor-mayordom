@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-16",
+  "tema": "Un cofre con un agujero en la tapa salvó el templo 🪙",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Un cofre con un agujero",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Un cofre con un agujero en la tapa salvó el templo 🪙 #shorts",
+    "resumen": "En 2 Reyes 12:9-11 el sacerdote Joiada puso un cofre con un agujero en la tapa junto al altar; el dinero se contaba y se usaba para reparar el templo.",
+    "preguntas": [
+      "¿Qué es el cofre de Joás?",
+      "¿Qué dice 2 Reyes 12:9?",
+      "¿Cómo se reparó el templo en tiempos de Joás?"
+    ],
+    "descripcion": "En 2 Reyes 12:9-11 el sacerdote Joiada puso un cofre con un agujero en la tapa junto al altar; el dinero se contaba y se usaba para reparar el templo. (2 Reyes 12:9-11 · 2 Crónicas 24:10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "cofre de Joás",
+      "2 Reyes 12",
+      "ofrendas"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-16T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A box with a hole in its cover saved the temple #shorts",
+        "description": "In 2 Kings 12: 9-11, Jehoiada priest put a box with a hole at his cover by the altar. The money was counted and used to repair the temple. (2 Kings 12: 9-11 · 2 Chronicles 24: 10, paraphrase RVR1960)\n\nSubscribe to MayorDom · Biblical Mayordomy. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "Uma caixa com um buraco na tampa salvou o templo #shorts",
+        "description": "Em 2 Reis 12: 9-11, o sacerdote Jeoiada colocou uma caixa com um buraco na sua capa junto ao altar. O dinheiro foi contado e usado para reparar o templo. (2 Reis 12: 9-11 · 2 Crônicas 24: 10, parafrase RVR1960)\n\nAssine a MayorDom · Mayordomy Bíblica. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "صندوق مع ثقب في غطاءه أنقذ المعبد #shorts",
+        "description": "في 2 كينغ 12: 9-11، وضع قس جيهوادا صندوقا مع فتحة في غطاء له من المذبح. تم عد المال واستخدم لإصلاح المعبد 2 Kings 12: 9-11 · 2 Chronicles 24: 10, paraphrase RVR1960)\n\nSubscribe to MayorDom · Biblical Mayordomy. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "封面有洞的盒子拯救了神庙 #shorts",
+        "description": "在2 Kings 12:9-11中,耶和华达神父在祭坛旁将一个有洞的盒子放在他的封面上. 钱被清点,用来修缮寺庙. (2 Kings 12: 9-11 ^ 2 Chronicles 24: 10, 译注 RVR1960).\n\n向多姆市长订阅圣经市长领地。 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "덮개에 구멍이있는 상자는 사원을 저장 #shorts",
+        "description": "2 킹스 12 : 9-11에서 Jehoiada 제사장은 아타르에 의해 그의 덮개에 구멍을 넣었습니다. 돈을 계산하고 사원을 수리하는 데 사용됩니다. (2 킹스 12 : 9-11 · 2 Chronicles 24 : 10, paraphrase RVR1960)\n\nMarketDom · Biblical Mayordomy에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Durante años el dinero entraba al templo… pero las grietas seguían ahí.",
+      "texto_pantalla": "Un cofre con un agujero",
+      "emocion": "gancho",
+      "visual": {
+        "query": "cracked ancient stone wall"
+      },
+      "texto_en": "For years money entered the temple but the cracks remained there.",
+      "texto_pt": "Durante anos o dinheiro entrou no templo, mas as rachaduras permaneceram lá.",
+      "texto_ar": "لسنوات دخل المال المعبد لكن الشقوق بقيت هناك",
+      "texto_zh": "多年来,钱进入了寺庙,但裂缝仍然在那里。",
+      "texto_ko": "몇 년 동안 사원을 입력했지만 균열이 남아 있습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segundo de Reyes doce. En tiempos del rey Joás el templo tenía grietas, y aunque entraba dinero, la reparación no avanzaba. Entonces el sacerdote Joiada tomó un cofre, le hizo un agujero en la tapa y lo puso junto al altar, a la vista de todos. Cuando se llenaba, el secretario del rey y el sumo sacerdote contaban el dinero juntos, y lo entregaban a los que dirigían la obra para pagar carpinteros, albañiles y canteros. Segundo de Crónicas dice que el pueblo se alegró y llenó el cofre. Cuando el pueblo sabe a dónde va su ofrenda, da con alegría. Hoy, a las seis, el sermón completo.",
+      "texto_pantalla": "Un cofre con un agujero",
+      "referencia": "2 Reyes 12:9-11 · 2 Crónicas 24:10",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "old wooden chest with coins slot"
+      },
+      "texto_en": "Second of Kings 12. At the time of King Joas the temple had cracks, and while money entered, the repair did not advance. Then Joiada his priest had a box and put a hole in his cover and put him by his altar, at his sight. When it was filled up, the king's secretary and high priest counted the money together and gave it to those who did the work to pay for carpenters and masons and quarries. The second of Chronicles says that the town rejoiced and filled his chest. When the people know where their offering goes, they give with joy. Today at 6: 00, the whole sermon.",
+      "texto_pt": "Segundo dos Reis 12. Na época do Rei Joas, o templo tinha rachaduras, e enquanto o dinheiro entrava, o reparo não avançava. Então Joiada, seu sacerdote, tinha uma caixa, fez um buraco na capa e o pôs junto ao altar, à vista dele. Quando estava cheio, o secretário e o sumo sacerdote do rei contavam o dinheiro e o davam aos que faziam a obra para pagar carpinteiros, pedreiros e pedreiras. O segundo de Crônicas diz que a cidade se alegrou e encheu seu peito. Quando o povo sabe para onde vai a sua oferenda, dá com alegria. Hoje às 6:00, todo o sermão.",
+      "texto_ar": "الثاني من الملوك 12 في وقت الملك (جواس) كان المعبد لديه شقوق، وبينما دخل المال، لم تتقدم التصليحات. ثم (جوادا) كان كاهنه يملك صندوقاً ويضع ثقباً في غطائه ويضعه على مذبحه عندما تم ملئها، وزير الملك والكهنة العليا عدوا المال معا وأعطاها لأولئك الذين فعلوا العمل لدفع ثمن النجارة والماسون والحجر. الثاني من \"كرونيكس\" يقول أن البلدة قد سخرت وملأت صدره عندما يعرف الناس أين يذهب عرضهم، يعطون بسعادة. اليوم في الـ6: 00، خطبة كاملة",
+      "texto_zh": "国王十二世的第二位 在若阿斯国王时期,该寺有裂缝,在入钱时,修复没有推进. 之后乔亚达的牧师拿着一个盒子,把一个洞放在他的封面上,放在他的祭坛旁,在他眼前. 填满后,国王的秘书和大祭司将这笔钱算在一起,并交给那些做工的人,以支付木匠和泥匠以及采石场的费用. \"纪事\"第二篇说,镇上欢喜,灌满了他的胸膛. 当人们知道他们的祭品去向时,他们欢乐地奉献. 今天六点整 整个布道",
+      "texto_ko": "왕의 두 번째 12. 왕 Joas의 시간에는 균열이 있었고 돈이 들어갔습니다. 수리가 전하지 않았습니다. 그때 Joiada 그의 제사장은 상자가 있었고 그의 표지에 구멍을 뚫고 그의 알타르에 의해 그를 넣어. 왕의 장관과 높은 제사장은 함께 돈을 계산하고 목성과 석공과 quarries를 지불하기 위해 일을 한 사람들에게 준. Chronicles의 두 번째는 마을 rejoiced 그의 가슴을 채웠다. 사람들은 그들의 제안이 간다는 것을 알고있을 때, 그들은 기쁨으로 줄. 오늘 6 : 00, 전체 설교."
+    }
+  ]
+}

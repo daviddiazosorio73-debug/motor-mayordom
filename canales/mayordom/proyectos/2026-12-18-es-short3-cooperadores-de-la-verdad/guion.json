@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-18",
+  "tema": "La carta más corta de Juan tiene un mensaje para tu ofrenda ✉️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Cooperadores",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La carta más corta de Juan tiene un mensaje para tu ofrenda ✉️ #shorts",
+    "resumen": "En 3 Juan 5-8 el apóstol elogia a Gayo por ayudar a los predicadores que viajaban y concluye: «debemos acoger a tales personas, para que cooperemos con la verdad».",
+    "preguntas": [
+      "¿Qué significa cooperar con la verdad?",
+      "¿Quién fue Gayo en 3 Juan?",
+      "¿Qué dice 3 Juan 8?"
+    ],
+    "descripcion": "En 3 Juan 5-8 el apóstol elogia a Gayo por ayudar a los predicadores que viajaban y concluye: «debemos acoger a tales personas, para que cooperemos con la verdad». (3 Juan 5-8, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "3 Juan",
+      "Gayo",
+      "misioneros"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-19T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "John's shorter letter has a message for your offering #shorts",
+        "description": "In 3 John 5-8, the apostle praises Gaius for helping his travelling predators and concludes: \"we have to accept them so that we can cooperate with the truth.\" (3 John 5-8, RVR1960 paraphrase)\n\nSubscribe to MayorDom · Biblical Mayordomy. Narration with synthetic voice. Shorts"
+      },
+      "pt": {
+        "title": "A carta mais curta do John tem uma mensagem para a sua oferta. #shorts",
+        "description": "Em 3 João 5-8, o apóstolo louva Gaio por ajudar seus predadores viajantes e conclui: \"temos que aceitá-los para que possamos cooperar com a verdade.\" (3 John 5-8, RVR1960 paráfrase)\n\nAssine a MayorDom · Mayordomy Bíblica. Narração com voz sintética. Calções"
+      },
+      "ar": {
+        "title": "رسالة (جون) الأقصر لها رسالة لعرضك #shorts",
+        "description": "في 3 (جون 5-8) يثني (جايوس) على مساعدته للمفترسين المسافرين ويخلص: \"يجب أن نقبلهم حتى نتعاون مع الحقيقة\" (3 John 5-8, RVR1960 paraphrase)\n\nSubscribe to MayorDom · Biblical Mayordomy. الغضب مع الصوت الاصطناعي قصيرة"
+      },
+      "zh-Hans": {
+        "title": "约翰的短信有信给你 #shorts",
+        "description": "3 John 5-8中,使徒们称赞盖乌斯帮助了旅行的掠食者,并得出结论:\"我们必须接受他们,以便我们能够与真相合作\". (3 John 5-8, RVR1960 译文).\n\n向多姆市长订阅圣经市长领地。 以合成声闻. 短裤"
+      },
+      "ko": {
+        "title": "John's Shorter Letter는 귀하의 제안에 대한 메시지가 있습니다. #shorts",
+        "description": "3 John 5-8에서, 사도들은 자신의 여행 준비를 돕기 위해 Gaius를 칭찬하고 결론 : \"우리는 우리가 진실과 협력 할 수 있도록 그들을 수용해야합니다.\" (3 존 5-8, RVR1960 파라페라아제)\n\nMarketDom · Biblical Mayordomy에 가입하십시오. 합성 목소리와 비교. 이름 *"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Tiene solo un capítulo. Y explica por qué apoyar a los que predican.",
+      "texto_pantalla": "Cooperadores",
+      "emocion": "gancho",
+      "visual": {
+        "query": "small handwritten letter old parchment"
+      },
+      "texto_en": "He's only got a chapter. And explain why they support those who preach.",
+      "texto_pt": "Ele só tem um capítulo. E explique por que apóiam os que pregam.",
+      "texto_ar": "لديه فصل فقط وشرح لماذا يدعمون من يوعظ",
+      "texto_zh": "他只有一章时间 并解释他们为什么支持那些传教的人.",
+      "texto_ko": "그는 단지 장을 가지고 있습니다. 그들이 설교하는 사람들을 지원하는 이유를 설명합니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Tercera de Juan. El apóstol escribe a un creyente llamado Gayo y lo elogia porque recibía y ayudaba a los hermanos que viajaban predicando, aunque fueran desconocidos. Le dice que hará bien en encaminarlos como es digno de su servicio a Dios, porque salieron por amor del nombre de él, sin aceptar nada de los gentiles. Y concluye: nosotros, pues, debemos acoger a tales personas, para que cooperemos con la verdad. Tal vez tú no puedas ir a predicar lejos. Pero puedes ser un Gayo: alguien que hace posible que otros vayan. Eso es cooperar con la verdad.",
+      "texto_pantalla": "Cooperadores",
+      "referencia": "3 Juan 5-8",
+      "emocion": "calido",
+      "visual": {
+        "query": "missionary walking with backpack mountain road"
+      },
+      "texto_en": "Juan's third. The apostle writes to a believer called Gaius and praises him because he was receiving and helping his brothers and sisters who were preaching, even though they were unknown. He tells him that He will do good to guide them as He is worthy of His service to God, for they came out for his name's sake, and accept nothing from the Gentiles. He concludes: we have to welcome these people so that we can cooperate with the truth. Maybe you can't go and preach far. But you can be a Gaius: someone that makes it possible for others to come. That's cooperating with the truth.",
+      "texto_pt": "O Juan é o terceiro. O apóstolo escreve a um crente chamado Gaio e o louva porque ele estava recebendo e ajudando seus irmãos e irmãs que estavam pregando, embora eles fossem desconhecidos. Ele lhe diz que Ele fará o bem para guiá-los como Ele é digno de Seu serviço a Deus, porque eles saíram por causa do seu nome, e não aceitar nada dos gentios. Conclui: temos de dar as boas-vindas a estas pessoas para podermos cooperar com a verdade. Talvez não possas ir e pregar longe. Mas você pode ser um Gaius: alguém que torna possível que outros venham. Isso é cooperar com a verdade.",
+      "texto_ar": "(جوان) الثالث المعبد يكتب إلى مؤمن يُدعى (جايوس) ويثني عليه لأنه كان يستقبل ويساعد إخوته وأخواته الذين كانوا يوعظون، حتى وإن كانوا غير معروفين. يُخبرُه بأنّه سَيَعمَلُ جيّدَ لإرشادهم بينما هو يَستحقُّ خدمتَه للربّ، لأنهم جَاءوا من أجل اسمِه، ويَقْبلُ لا شيءَ مِنْ الجيلِ. ويخلص إلى أنه يتعين علينا أن نرحب بهؤلاء الناس حتى نتمكن من التعاون مع الحقيقة. ربما لا يمكنك الذهاب والوعظ بعيدا. لكن يمكنك أن تكون (جايوس) شخص يجعل من الممكن أن يأتي الآخرون هذا متعاون مع الحقيقة",
+      "texto_zh": "胡安的第三个。 使徒给一个叫盖乌斯的信徒写信,赞美他,因为他正在接受和帮助正在传教的兄弟姐妹,尽管他们并不为人所知. 他对他们说:他必定引导他们,因为他是应当崇拜真主的,因为他们为他的名字而出来,他们绝不是顺从外邦人。 他最后说:我们必须欢迎这些人,以便我们能够与真相合作。 也许你不能去远道而来 但你可以成为一个盖乌斯人:一个能够让别人来的人. 这是在配合真相",
+      "texto_ko": "후안의 세 번째. 사도들은 가우스라는 믿음을 썼고 그 형제와 자매를 돕기 때문에 그를 찬양하고, 그들이 알 수없는 경우에도. 그는 그가 하나님 께 그의 서비스로 그들에게 인도하기 위해 좋은 것을 말해주고, 그들은 그의 이름의 술을 위해 나왔다, 그리고 불옥에서 아무것도 허용. 그는 결론 : 우리는 우리가 진실과 협력 할 수 있도록이 사람들을 환영합니다. 어쩌면 당신은 가고 멀리 설교 할 수 없습니다. 그러나 당신은 가우스가 될 수 있습니다 : 다른 사람에게 가능한 누군가가 와서. 그것은 진실과 협력이다."
+    }
+  ]
+}

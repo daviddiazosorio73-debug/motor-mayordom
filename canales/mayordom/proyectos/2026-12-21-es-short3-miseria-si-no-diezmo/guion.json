@@ -1,0 +1,80 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "¿Si no diezmo voy a vivir en miseria?",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/QDGMPolCrqU",
+  "miniatura": {
+    "linea1": "¿MISERIA SIN DIEZMO?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Si no diezmo voy a vivir en miseria? 😟 #shorts",
+    "resumen": "¿Si no diezmas vas a vivir en miseria? La Biblia no presenta el diezmo como amenaza ni como negocio: Hageo 2:8 dice que la plata y el oro son de Dios, Malaquías 3:10 lo plantea como invitación a probarlo, y 2 Corintios 9:7 dice que Dios ama al dador alegre.",
+    "preguntas": [
+      "¿Si no diezmo Dios me va a castigar con pobreza?",
+      "¿Diezmar te hace rico?",
+      "¿Qué significa «probadme» en Malaquías 3:10?",
+      "¿Cómo debe dar el cristiano según 2 Corintios 9:7?"
+    ],
+    "descripcion": "¿Si no diezmas vas a vivir en miseria? La Biblia no presenta el diezmo como amenaza ni como negocio: Hageo 2:8 dice que la plata y el oro son de Dios, Malaquías 3:10 lo plantea como invitación a probarlo, y 2 Corintios 9:7 dice que Dios ama al dador alegre. (Hageo 2:8 · Malaquías 3:10 · Filipenses 4:12 · 2 Corintios 9:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "diezmo",
+      "miseria",
+      "pobreza",
+      "Malaquías 3:10",
+      "dador alegre",
+      "mayordomía cristiana",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "diezmo",
+      "shorts"
+    ],
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Si no das el diezmo, Dios te va a dejar en la miseria?",
+      "texto_pantalla": "¿MISERIA SIN DIEZMO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "empty wallet on wooden table dim light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Mucha gente diezma por miedo, como si fuera un seguro contra la pobreza. Pero mira cómo habla Dios. En Hageo dos, ocho dice: mía es la plata, y mío es el oro. No necesita tu dinero. En Malaquías tres, diez no amenaza: invita. Probadme ahora en esto. Y Pablo, que fue fiel toda su vida, dice en Filipenses cuatro que aprendió a vivir en escasez y en abundancia. Ser fiel no te hace inmune a los tiempos difíciles, y diezmar no es un negocio para hacerte rico. Por eso dos Corintios nueve, siete dice que Dios ama al dador alegre, no al que da con miedo. Entonces, ¿si no diezmas vivirás en miseria? La verdadera miseria es no confiar en el Dueño de todo.",
+      "texto_pantalla": "Dios ama al dador alegre",
+      "referencia": "Hageo 2:8 · Malaquías 3:10 · Filipenses 4:12 · 2 Corintios 9:7 (paráfrasis RVR1960)",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "open hands holding seeds warm sunlight"
+      }
+    }
+  ]
+}

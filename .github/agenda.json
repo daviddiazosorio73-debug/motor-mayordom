@@ -1,0 +1,31 @@
+{
+ "_nota": "Horarios en UTC. latido.py lanza cada workflow a su hora y recupera los perdidos (recuperar_h, por defecto 6).",
+ "tareas": [
+  {
+   "workflow": "producir.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "recorrido.yml",
+   "cron": [
+    "41 3 * * *"
+   ]
+  },
+  {
+   "workflow": "sankys.yml",
+   "cron": [
+    "53 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "verificar-tokens.yml",
+   "cron": [
+    "20 8 * * 1"
+   ]
+  }
+ ]
+}

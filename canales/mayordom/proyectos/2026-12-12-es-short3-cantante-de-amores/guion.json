@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-12",
+  "tema": "Escuchaban al profeta como a un cantante… y no cambiaban 🎤",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Solo escuchas?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Escuchaban al profeta como a un cantante… y no cambiaban 🎤 #shorts",
+    "resumen": "En Ezequiel 33:31-32, Dios dice que el pueblo escuchaba al profeta como a un cantante de canciones de amor de linda voz: oían sus palabras, pero no las practicaban, y su corazón iba tras su ganancia.",
+    "preguntas": [
+      "¿Qué dice Ezequiel 33:32?",
+      "¿Por qué no basta con escuchar sermones?",
+      "¿Qué significa oír y no hacer?"
+    ],
+    "descripcion": "En Ezequiel 33:31-32, Dios dice que el pueblo escuchaba al profeta como a un cantante de canciones de amor de linda voz: oían sus palabras, pero no las practicaban, y su corazón iba tras su ganancia. (Ezequiel 33:31-32, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "predicación",
+      "sermones prácticos",
+      "Ezequiel 33",
+      "oír y hacer"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-13T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They listened to the prophet like a singer… and they didn't change 🎤 #shorts",
+        "description": "In Ezekiel 33:31–32, God says that the people listened to the prophet like a singer of love songs with a beautiful voice: they heard his words, but they did not put them into practice, and their hearts were set on their own gain. (Ezekiel 33:31–32, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Eles ouviam o profeta como se fosse um cantor… e não mudavam 🎤 #shorts",
+        "description": "Em Ezequiel 33:31-32, Deus diz que o povo ouvia o profeta como a um cantor de canções de amor com uma bela voz: ouviam suas palavras, mas não as praticavam, e seus corações buscavam o lucro. (Ezequiel 33:31-32, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كانوا يستمعون إلى النبي كما لو كان مغنيًا... ولم يتغيروا 🎤 #shorts",
+        "description": "في حزقيال 33: 31-32، يقول الله إن الشعب كان يستمع إلى النبي كما لو كان مغنيًا لأغاني الحب بصوت جميل: كانوا يسمعون كلماته، لكنهم لم يمارسوها، وكانت قلوبهم تسعى وراء مكاسبهم. (حزقيال 33: 31-32، شرح النسخة المنقحة من الكتاب المقدس لعام 1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他们像听歌手唱歌一样听先知说话……却不改变 🎤 #shorts",
+        "description": "在以西结书 33:31-32 中，神说，百姓听先知说话，就像听声音悦耳的爱情歌曲歌手一样：他们听了他的话，却不照着去做，他们的心只想着自己的利益。（以西结书 33:31-32，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그들은 선지자를 가수처럼 들었지만... 변하지 않았습니다 🎤 #shorts",
+        "description": "에스겔 33:31-32에서 하나님께서는 백성들이 선지자를 아름다운 목소리로 사랑 노래를 부르는 가수처럼 들었다고 말씀하십니다. 그들은 선지자의 말을 들었지만 실천하지 않았고, 그들의 마음은 이익을 추구했습니다. (에스겔 33:31-32, RVR1960 패러프레이징) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Te gustan los buenos sermones. A ellos también. Y Dios dijo algo muy duro sobre eso.",
+      "texto_pantalla": "¿Solo escuchas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "microphone on stage spotlight empty hall"
+      },
+      "texto_en": "You like good sermons. They do too. And God said something very harsh about that.",
+      "texto_pt": "Você gosta de bons sermões. Eles também gostam. E Deus disse algo muito duro sobre isso.",
+      "texto_ar": "أنت تحب الخطب الجيدة. هم أيضًا. وقال الله شيئًا قاسيًا جدًا عن ذلك.",
+      "texto_zh": "你喜欢听精彩的布道。他们也喜欢。上帝对此说了一些非常严厉的话。",
+      "texto_ko": "당신은 좋은 설교를 좋아합니다. 그들도 마찬가지입니다. 그리고 하나님께서는 그것에 대해 매우 엄한 말씀을 하셨습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Ezequiel treinta y tres. Dios le dice al profeta: vienen a ti, se sientan delante de ti como mi pueblo, oyen tus palabras, pero no las ponen por obra. Con la boca muestran mucho cariño, pero su corazón va detrás de su ganancia. Para ellos eres como un cantante de canciones de amor, de linda voz, que canta bien. Oyen, pero no hacen. Podemos disfrutar un sermón como un concierto, decir qué bonito, y volver a casa iguales. Esta semana escuchaste mucho sobre el dinero y la generosidad. ¿Qué vas a hacer distinto? El lunes empieza el capítulo siete.",
+      "texto_pantalla": "¿Solo escuchas?",
+      "referencia": "Ezequiel 33:31-32",
+      "emocion": "calido",
+      "visual": {
+        "query": "audience leaving concert hall night"
+      },
+      "texto_en": "Ezekiel thirty-three. God says to the prophet: They come to you, they sit before you as my people, they hear your words, but they do not put them into practice. With their mouths they show great affection, but their hearts are set on their own gain. To them you are like a singer of love songs, with a beautiful voice, who sings well. They hear, but they don't do. We can enjoy a sermon like a concert, say how nice it is, and go home unchanged. This week, you heard a lot about money and generosity. What are you going to do differently? Chapter Seven begins on Monday.",
+      "texto_pt": "Ezequiel trinta e três. Deus diz ao profeta: eles vêm a ti, sentam-se diante de ti como o meu povo, ouvem as tuas palavras, mas não as põem em prática. Com a boca, mostram muito carinho, mas o coração deles está atrás do seu próprio lucro. Para eles, você é como um cantor de canções de amor, com uma bela voz, que canta bem. Eles ouvem, mas não praticam. Podemos gostar de um sermão como de um concerto, dizer que é bonito e voltar para casa do mesmo jeito. Esta semana você ouviu muito sobre dinheiro e generosidade. O que você vai fazer de diferente? O capítulo sete começa na segunda-feira.",
+      "texto_ar": "حزقيال الإصحاح الثالث والثلاثون. يقول الله للنبي: يأتون إليك، ويجلسون أمامك كشعبي، ويسمعون كلماتك، ولكنهم لا يعملون بها. يظهرون الكثير من المودة بأفواههم، لكن قلوبهم تسعى وراء مكاسبهم. بالنسبة لهم، أنت مثل مغني أغاني الحب، ذي الصوت الجميل، الذي يغني جيدًا. يسمعون، لكنهم لا يفعلون. يمكننا الاستمتاع بعظة مثلما نستمتع بحفل موسيقي، ونقول كم هي جميلة، ونعود إلى المنزل كما كنا. استمعتَ هذا الأسبوع كثيرًا عن المال والكرم. ما الذي ستفعله بشكل مختلف؟ يبدأ الفصل السابع يوم الإثنين.",
+      "texto_zh": "以西结书第三十三章。上帝对先知说：他们来见你，像我的子民一样坐在你面前，听你的话，却不照着去做。他们嘴上说得很好听，但心里却只想着自己的利益。在他们看来，你就像一个演唱情歌的歌手，声音悦耳，唱得很好。他们听是听了，却不照着去做。我们可以像欣赏音乐会一样欣赏布道，说它很美，然后原样回家。 本周您听到了很多关于金钱和慷慨的论述。您将做出哪些改变？第七章将于周一开始。",
+      "texto_ko": "에스겔 33장입니다. 하나님께서 선지자에게 말씀하십니다. 그들이 당신에게 와서 내 백성처럼 당신 앞에 앉아 당신의 말을 듣지만, 그 말을 실천하지는 않습니다. 그들은 입으로는 많은 애정을 보이지만, 그들의 마음은 이익을 좇습니다. 그들에게 당신은 목소리가 아름답고 노래를 잘하는 사랑 노래 가수와 같습니다. 그들은 듣지만 실천하지 않습니다. 우리는 설교를 콘서트처럼 즐기고, 얼마나 멋진지 말하고, 변함없이 집으로 돌아갈 수 있습니다. 이번 주에는 돈과 관대함에 대해 많은 이야기를 들으셨습니다. 무엇을 다르게 하실 건가요? 월요일에 7장이 시작됩니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

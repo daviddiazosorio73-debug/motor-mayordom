@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-21",
+  "tema": "Saca una brasa del fuego… y mira lo que pasa 🔥",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "La brasa sola",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Saca una brasa del fuego… y mira lo que pasa 🔥 #shorts",
+    "resumen": "Hebreos 10:24-25 pide no dejar de congregarnos, sino animarnos unos a otros al amor y a las buenas obras: la fe aislada se enfría como una brasa fuera del fuego.",
+    "preguntas": [
+      "¿Qué dice Hebreos 10:25?",
+      "¿Por qué es importante congregarse?",
+      "¿Se puede perder la fe por no ir a la iglesia?"
+    ],
+    "descripcion": "Hebreos 10:24-25 pide no dejar de congregarnos, sino animarnos unos a otros al amor y a las buenas obras: la fe aislada se enfría como una brasa fuera del fuego. (Hebreos 10:24-25, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Hebreos 10:25",
+      "congregarse",
+      "brasa fuera del fuego"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Take an ember out of the fire… and see what happens 🔥 #shorts",
+        "description": "Hebrews 10:24–25 urges us not to forsake our assembling together, but to encourage one another to love and good works: faith in isolation grows cold like an ember outside the fire. (Hebrews 10:24–25, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Tire uma brasa do fogo... e veja o que acontece 🔥 #shorts",
+        "description": "Hebreus 10:24-25 nos pede que não deixemos de nos reunir, mas que nos encorajemos uns aos outros ao amor e às boas obras: a fé isolada esfria como uma brasa fora do fogo. (Hebreus 10:24-25, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "أخرج جمرة من النار... وانظر ماذا يحدث 🔥 #shorts",
+        "description": "تطلب رسالة العبرانيين 10: 24-25 ألا نتخلف عن اجتماعنا، بل أن نحث بعضنا بعضًا على المحبة والأعمال الصالحة: فالإيمان المنعزل يبرد مثل الجمرة خارج النار. (عبرانيين 10: 24-25، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "从火中取出一块炭……看看会发生什么 🔥 #shorts",
+        "description": "希伯来书 10:24-25 劝诫我们不要停止聚会，而是要彼此劝勉，敦促行爱心和善行：孤立的信仰会像离开火堆的余烬一样渐渐冷却。（希伯来书 10:24-25，RVR1960 意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "불에서 숯을 꺼내 보세요... 그리고 무슨 일이 일어나는지 보세요 🔥 #shorts",
+        "description": "히브리서 10:24-25은 우리가 모임을 소홀히 하지 말고 서로 사랑과 선한 일을 하도록 격려하라고 권면합니다. 고립된 믿음은 불 밖의 숯불처럼 식어 버립니다. (히브리서 10:24-25, RVR1960 의역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 된 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Saca una brasa encendida del fuego y déjala sola. ¿Cuánto dura?",
+      "texto_pantalla": "La brasa sola",
+      "emocion": "gancho",
+      "visual": {
+        "query": "glowing ember coal separated from fire"
+      },
+      "texto_en": "Take a burning ember out of the fire and leave it alone. How long does it last?",
+      "texto_pt": "Tire uma brasa acesa do fogo e deixe-a sozinha. Quanto tempo ela dura?",
+      "texto_ar": "أخرج جمرة مشتعلة من النار واتركها وشأنها. كم من الوقت ستستمر؟",
+      "texto_zh": "从火中取出一块燃烧的炭火，然后将其放在一边。它能燃烧多久？",
+      "texto_ko": "불에서 타는 숯불을 꺼내서 그대로 두세요. 얼마나 오래 가나요?"
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Unos minutos. No porque sea mala, sino porque perdió el calor de las demás. Hebreos diez dice: considerémonos unos a otros para estimularnos al amor y a las buenas obras, no dejando de congregarnos, como algunos tienen por costumbre, sino exhortándonos. Ya en el primer siglo algunos se acostumbraban a no reunirse. Y muchos no pierden la fe de golpe: primero faltan un sábado, luego otro, y un día el fuego se apagó. Congregarte no es una obligación vacía. Es la manera en que Dios mantiene encendida tu fe. Hoy, a las seis de la tarde, el sermón completo.",
+      "texto_pantalla": "La brasa sola",
+      "referencia": "Hebreos 10:24-25",
+      "emocion": "calido",
+      "visual": {
+        "query": "campfire many coals glowing together night"
+      },
+      "texto_en": "A few minutes. Not because it's bad, but because it has lost the warmth of the others. Hebrews 10 says: Let us consider how we may spur one another on toward love and good deeds. Let us not give up meeting together, as some are in the habit of doing, but let us encourage one another. Even in the first century, some people got into the habit of not gathering together. And many do not lose their faith all at once: first they miss one Sabbath, then another, and one day the fire goes out. Gathering together is not an empty obligation. It is the way God keeps your faith burning. Today, at six in the evening, the full sermon.",
+      "texto_pt": "Alguns minutos. Não porque seja ruim, mas porque perdeu o calor dos outros. Hebreus 10 diz: Consideremo-nos uns aos outros, para nos estimularmos ao amor e às boas obras, não deixando de nos reunir, como alguns têm por costume, mas exortando-nos uns aos outros. Já no primeiro século, alguns se acostumavam a não se reunir. E muitos não perdem a fé de uma só vez: primeiro faltam a um sábado, depois a outro, e um dia o fogo se apagou. Congregar-se não é uma obrigação vazia. É a maneira como Deus mantém sua fé acesa. Hoje, às seis da tarde, o sermão completo.",
+      "texto_ar": "بضع دقائق. ليس لأنها سيئة، ولكن لأنها فقدت دفء الآخرين. يقول سفر العبرانيين العاشر: لنهتم بعضنا ببعض، لنحث بعضنا على المحبة والأعمال الصالحة، دون أن نترك اجتماعنا، كما جرت عادة البعض، بل نحث بعضنا بعضًا. حتى في القرن الأول، اعتاد البعض على عدم الاجتماع. وكثيرون لا يفقدون إيمانهم فجأة: أولاً يتغيبون عن يوم سبت، ثم عن يوم سبت آخر، وفي يوم ما ينطفئ اللهيب. التجمع ليس واجبًا فارغًا. إنها الطريقة التي يحافظ بها الله على إيمانك متقدًا. اليوم، في الساعة السادسة مساءً، العظة الكاملة.",
+      "texto_zh": "几分钟。不是因为不好，而是因为它失去了其他人的温暖。希伯来书第十章说：我们要彼此劝勉，激发爱心，勉励行善。不可停止聚会，好像那些停止惯了的人，倒更当彼此劝勉。早在第一世纪，就有人习惯于不参加聚会。许多人并不是一下子就失去了信心：先是缺席一个安息日，然后又缺席一个，有一天火就熄灭了。 聚会并非徒有虚名的义务。这是上帝让您的信仰保持炽热的方式。今天下午六点，完整布道。",
+      "texto_ko": "몇 분 정도요. 그 음식이 맛이 없어서가 아니라 다른 음식의 온기를 잃었기 때문입니다. 히브리서 10장에는 이렇게 기록되어 있습니다. 우리가 서로 돌아보아 사랑과 선한 일을 하도록 격려하며 모이기를 폐하지 말라 이는 어떤 사람들의 습관과 같이 하지 말고 오직 서로 권면하되... 이미 1세기에도 어떤 사람들은 모이지 않는 것에 익숙해졌습니다. 그리고 많은 사람들이 갑자기 믿음을 잃는 것은 아닙니다. 먼저 한 번 안식일에 결석하고, 그다음 또 한 번 결석하고, 그러다 어느 날 불이 꺼집니다. 예배에 참석하는 것은 무의미한 의무가 아닙니다. 그것은 하나님께서 여러분의 믿음을 불붙게 하시는 방법입니다. 오늘 오후 6시에 설교 전체를 전해드립니다."
+    }
+  ]
+}

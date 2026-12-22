@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-13",
+  "tema": "El día que Moisés tuvo que decir: ya no traigan más ofrendas 😮",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Ya no traigan más?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "El día que Moisés tuvo que decir: ya no traigan más ofrendas 😮 #shorts",
+    "resumen": "En Éxodo 36:5-7 el pueblo trajo para el tabernáculo más de lo necesario y Moisés mandó que nadie trajera más ofrendas. La generosidad nació de la gratitud, no de la presión.",
+    "preguntas": [
+      "¿Por qué Moisés detuvo las ofrendas?",
+      "¿Qué dice Éxodo 36:5-7?",
+      "¿Cómo se construyó el tabernáculo?"
+    ],
+    "descripcion": "En Éxodo 36:5-7 el pueblo trajo para el tabernáculo más de lo necesario y Moisés mandó que nadie trajera más ofrendas. La generosidad nació de la gratitud, no de la presión. (Éxodo 36:5-7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "tabernáculo",
+      "Éxodo 36",
+      "ofrendas voluntarias"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-13T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The day Moses had to say: Stop bringing offerings 😮 #shorts",
+        "description": "In Exodus 36:5–7, the people brought more than was needed for the tabernacle, and Moses commanded that no one bring any more offerings. Generosity was born of gratitude, not pressure. (Exodus 36:5-7, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O dia em que Moisés teve que dizer: \"Não tragam mais ofertas\" 😮 #shorts",
+        "description": "Em Êxodo 36:5-7, o povo trouxe para o tabernáculo mais do que o necessário, e Moisés ordenou que ninguém trouxesse mais ofertas. A generosidade nasceu da gratidão, não da pressão. (Êxodo 36:5-7, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "اليوم الذي اضطر فيه موسى أن يقول: لا تحضروا المزيد من القرابين 😮 #shorts",
+        "description": "في سفر الخروج 36: 5-7، أحضر الشعب إلى المشكن أكثر مما هو ضروري وأمر موسى بعدم إحضار المزيد من القرابين. نشأ الكرم من الامتنان، وليس من الضغط. (خروج 36: 5-7، شرح RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "摩西不得不说：“不要再献祭了”的那一天😮 #shorts",
+        "description": "在《出埃及记》36:5-7中，百姓为会幕奉献的物品超过了所需，摩西下令不再接受任何奉献。慷慨源于感恩，而非压力。（出埃及记 36:5-7，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "모세가 '더 이상 제물을 가져오지 마십시오'라고 말해야 했던 날 😮 #shorts",
+        "description": "출애굽기 36:5-7에서 백성들은 성막을 위해 필요한 것보다 더 많은 것을 가져왔고, 모세는 아무도 더 이상 예물을 가져오지 말라고 명령했습니다. 관대함은 강요가 아니라 감사에서 비롯되었습니다. (출애굽기 36:5-7, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Has visto alguna vez a un líder pedir que ya no traigan más ofrendas? La Biblia lo registra.",
+      "texto_pantalla": "¿Ya no traigan más?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "overflowing baskets of gold cloth ancient camp"
+      },
+      "texto_en": "Have you ever seen a leader ask that no more offerings be brought? The Bible records it.",
+      "texto_pt": "Você já viu algum líder pedir que não tragam mais ofertas? A Bíblia registra isso.",
+      "texto_ar": "هل سبق لك أن رأيت قائدًا يطلب عدم تقديم المزيد من القرابين؟ الكتاب المقدس يسجل ذلك.",
+      "texto_zh": "您是否曾见过有哪位领袖要求信徒不再奉献？圣经有记载。",
+      "texto_ko": "지도자가 더 이상 헌물을 가져오지 말라고 요청하는 것을 본 적이 있습니까? 성경에 기록되어 있습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Éxodo treinta y seis. El pueblo de Israel construía el tabernáculo en pleno desierto. Eran esclavos recién liberados, no millonarios. Pero traían tanto oro, plata, telas y madera, que los artesanos fueron a decirle a Moisés: el pueblo trae mucho más de lo que se necesita. Entonces Moisés mandó pregonar en todo el campamento que nadie trajera más ofrendas, porque había material de sobra. No hubo rifas, ni presión, ni promesas de multiplicar el dinero. Hubo gratitud. Acababan de ver el mar abierto y el maná en el suelo. Cuando recuerdas lo que Dios hizo por ti, dar deja de ser una carga. ¿Qué milagro tuyo necesitas recordar hoy?",
+      "texto_pantalla": "¿Ya no traigan más?",
+      "referencia": "Éxodo 36:5-7",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "desert camp sunrise tents golden light"
+      },
+      "texto_en": "Exodus thirty-six. The people of Israel were building the tabernacle in the middle of the desert. They were newly freed slaves, not millionaires. But they brought so much gold, silver, cloth, and wood that the craftsmen went to tell Moses: The people are bringing much more than is needed. So Moses had a proclamation made throughout the camp that no one should bring any more offerings, because there were more than enough materials. There were no raffles, no pressure, and no promises to multiply the money. There was gratitude. They had just seen the open sea and the manna on the ground. When you remember what God has done for you, giving ceases to be a burden. What miracle of yours do you need to remember today?",
+      "texto_pt": "Êxodo, capítulo trinta e seis. O povo de Israel estava construindo o tabernáculo no meio do deserto. Eram escravos recém-libertados, não milionários. Mas eles trouxeram tanto ouro, prata, tecidos e madeira que os artesãos foram dizer a Moisés: o povo está trazendo muito mais do que o necessário. Então Moisés mandou proclamar por todo o acampamento que ninguém trouxesse mais ofertas, porque havia material de sobra. Não houve rifas, nem pressão, nem promessas de multiplicar o dinheiro. Havia gratidão. Eles tinham acabado de ver o mar aberto e o maná no chão. Quando você se lembra do que Deus fez por você, dar deixa de ser um fardo. De qual dos Seus milagres você precisa se lembrar hoje?",
+      "texto_ar": "سفر الخروج الإصحاح السادس والثلاثون. كان شعب إسرائيل يبني المشكن في قلب الصحراء. كانوا عبيدًا مُحررين حديثًا، وليسوا أثرياء. لكنهم أحضروا الكثير من الذهب والفضة والأقمشة والخشب، لدرجة أن الحرفيين ذهبوا ليخبروا موسى: الشعب يحضر أكثر بكثير مما هو مطلوب. فأمر موسى أن يُنادى في كل المحلة بألا يحضر أحد المزيد من القرابين، لأنه كان هناك فائض من المواد. لم تكن هناك يانصيب، ولا ضغط، ولا وعود بمضاعفة المال. كان هناك امتنان. لقد رأوا للتو البحر المفتوح والمنّ على الأرض. عندما تتذكر ما فعله الله من أجلك، فإن العطاء لم يعد عبئًا. ما هي المعجزة التي تحتاج إلى تذكرها اليوم؟",
+      "texto_zh": "出埃及记第三十六章。以色列人在荒漠中建造会幕。他们是刚获得自由的奴隶，不是百万富翁。但他们带来了大量的黄金、白银、布料和木材，以至于工匠们去告诉摩西说：百姓带来的东西比需要的要多得多。于是摩西吩咐人在营中宣告说：“无论男女，都不要再为圣所的用处做工了。”于是百姓就止住了，不再送东西来。 没有抽奖，没有压力，也没有让钱翻番的承诺。他们心怀感激。他们刚刚看到浩瀚的大海和地上的吗哪。当你记得神为你所做的一切时，奉献就不再是一种负担。今天，你需要铭记哪一个属于你的奇迹？",
+      "texto_ko": "출애굽기 36장. 이스라엘 백성은 광야 한가운데에서 성막을 짓고 있었습니다. 그들은 막 해방된 노예들이었지, 부자가 아니었습니다. 그러나 그들은 금, 은, 천, 나무를 너무 많이 가져와서 장인들이 모세에게 가서 말했습니다. 백성들이 필요한 것보다 훨씬 더 많이 가져옵니다. 그래서 모세는 진영 전체에 아무도 더 이상 예물을 가져오지 말라고 선포하게 했습니다. 왜냐하면 이미 재료가 충분했기 때문입니다. 경품 추첨도, 강요도, 돈을 불려 주겠다는 약속도 없었습니다. 감사가 있었습니다. 그들은 방금 갈라진 바다와 땅에 떨어진 만나를 보았습니다. 하나님께서 여러분을 위해 하신 일을 기억할 때, 드리는 것은 더 이상 부담이 되지 않습니다. 오늘 당신은 어떤 기적을 기억해야 할까요?"
+    }
+  ]
+}

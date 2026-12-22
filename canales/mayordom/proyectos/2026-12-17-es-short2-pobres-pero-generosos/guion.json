@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-17",
+  "tema": "Eran muy pobres… y rogaban que los dejaran ofrendar 😯",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Pobres y generosos",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Eran muy pobres… y rogaban que los dejaran ofrendar 😯 #shorts",
+    "resumen": "En 2 Corintios 8:1-4 Pablo cuenta que las iglesias de Macedonia, en profunda pobreza, dieron con gozo más allá de sus fuerzas y pidieron el privilegio de participar.",
+    "preguntas": [
+      "¿Quiénes eran las iglesias de Macedonia?",
+      "¿Qué dice 2 Corintios 8:2-3?",
+      "¿Se puede ser generoso siendo pobre?"
+    ],
+    "descripcion": "En 2 Corintios 8:1-4 Pablo cuenta que las iglesias de Macedonia, en profunda pobreza, dieron con gozo más allá de sus fuerzas y pidieron el privilegio de participar. (2 Corintios 8:1-4, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "2 Corintios 8",
+      "Macedonia",
+      "generosidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-17T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They were very poor… and they begged to be allowed to give offerings 😯 #shorts",
+        "description": "In 2 Corinthians 8:1–4, Paul recounts that the churches of Macedonia, despite being in deep poverty, gave joyfully beyond their means and asked for the privilege of participating. (2 Corinthians 8:1–4, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Eles eram muito pobres… e imploravam para que os deixassem ofertar 😯 #shorts",
+        "description": "Em 2 Coríntios 8:1-4, Paulo relata que as igrejas da Macedônia, em profunda pobreza, deram com alegria além de suas posses e pediram o privilégio de participar. (2 Coríntios 8:1-4, paráfrase RVR1960) Assine o MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كانوا فقراء للغاية... وكانوا يتوسلون للسماح لهم بتقديم الأضحية 😯 #shorts",
+        "description": "في رسالة بولس الرسول الثانية إلى أهل كورنثوس 8: 1-4، يروي بولس الرسول أن كنائس مقدونيا، التي كانت تعيش في فقر مدقع، قدمت بفرح ما يفوق قدرتها وطلبت شرف المشاركة. (2 كورنثوس 8: 1-4، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他们非常贫穷……并恳求允许他们奉献 😯 #shorts",
+        "description": "在哥林多后书 8:1-4 中，保罗讲述了马其顿的众教会，尽管处于极度贫困之中，却欢喜地奉献超过他们所能的，并请求获得参与的特权。（哥林多后书 8:1-4，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그들은 매우 가난했지만... 헌금을 바칠 수 있도록 허락해 달라고 간청했습니다. 😯 #shorts",
+        "description": "고린도후서 8장 1~4절에서 바울은 극심한 가난 속에서도 마케도니아 교회들이 기쁨으로 그들의 힘을 넘어 기부했으며 참여할 수 있는 특권을 간청했다고 전합니다. (고린도후서 8:1-4, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Has visto a alguien suplicar que lo dejen dar una ofrenda? Pablo sí.",
+      "texto_pantalla": "Pobres y generosos",
+      "emocion": "gancho",
+      "visual": {
+        "query": "joyful village people sharing simple meal"
+      },
+      "texto_en": "Have you ever seen someone beg to be allowed to give an offering? Paul did.",
+      "texto_pt": "Você já viu alguém implorar para que o deixem fazer uma oferta? Paulo viu.",
+      "texto_ar": "هل رأيت شخصًا يتوسل للسماح له بتقديم قربان؟ بولس رأى ذلك.",
+      "texto_zh": "您见过有人恳求别人让他奉献吗？保罗见过。",
+      "texto_ko": "헌금을 드리게 해 달라고 간청하는 사람을 보신 적이 있습니까? 바울은 보았습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segunda de Corintios ocho. Pablo cuenta que las iglesias de Macedonia pasaban por una gran prueba de tribulación y vivían en profunda pobreza. Y aun así, con abundancia de gozo, dieron con generosidad. Dice que dieron conforme a sus fuerzas, y aun más allá de sus fuerzas, y que le pedían con muchos ruegos el privilegio de participar en la ofrenda para los santos. Pablo no se lo exigió. Ellos lo pidieron. La pobreza no impide la generosidad; lo que la impide es olvidar lo que Dios nos dio. ¿Dar es para ti una carga o un privilegio?",
+      "texto_pantalla": "Pobres y generosos",
+      "referencia": "2 Corintios 8:1-4",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "hands holding small coins joyfully"
+      },
+      "texto_en": "Second Corinthians eight. Paul tells us that the churches in Macedonia were going through a great trial of tribulation and were living in deep poverty. And yet, with great joy, they gave generously. He says that they gave according to their ability, and even beyond their ability, and that they begged with many pleas for the privilege of participating in the offering for the saints. Paul did not demand it of them. They asked for it. Poverty does not prevent generosity; what prevents it is forgetting what God has given us. Is giving a burden or a privilege for you?",
+      "texto_pt": "Segunda Carta aos Coríntios, capítulo oito. Paulo conta que as igrejas da Macedônia estavam passando por uma grande provação de tribulação e viviam em profunda pobreza. E, mesmo assim, com grande alegria, deram generosamente. Ele diz que eles deram de acordo com suas forças, e até além de suas forças, e que pediram com muitos rogos o privilégio de participar da oferta para os santos. Paulo não exigiu isso deles. Eles pediram. A pobreza não impede a generosidade; o que a impede é esquecer o que Deus nos deu. Dar é um fardo ou um privilégio para você?",
+      "texto_ar": "رسالة بولس الرسول الثانية إلى أهل كورنثوس الإصحاح الثامن. يروي بولس أن كنائس مقدونيا كانت تمر بتجربة شديدة من الضيق وكانت تعيش في فقر مدقع. ومع ذلك، فقد تبرعوا بسخاء، وهم غامرون بالفرح. يقول إنهم أعطوا حسب قدرتهم، وحتى بما يتجاوز قدرتهم، وأنهم طلبوا منه بمساعٍ كثيرة شرف المشاركة في التبرع للقديسين. لم يطلب بولس ذلك منهم. بل هم الذين طلبوا ذلك. الفقر لا يمنع الكرم؛ ما يمنعه هو نسيان ما وهبنا الله إياه. هل العطاء بالنسبة لك عبء أم امتياز؟",
+      "texto_zh": "哥林多后书第八章。保罗说，马其顿的众教会正经历着极大的苦难考验，生活在极度贫困之中。尽管如此，他们仍满心喜乐地慷慨奉献。他说，他们尽己所能，甚至超出了自己的能力，并再三恳求他，让他们有幸参与为圣徒的奉献。保罗没有要求他们这样做，而是他们自己主动提出的。 贫穷并不妨碍慷慨；妨碍慷慨的是忘记上帝赐予我们的东西。对你来说，施与是一种负担还是一种特权？",
+      "texto_ko": "고린도후서 8장입니다. 바울은 마케도니아의 교회들이 큰 환난의 시련을 겪고 극심한 가난 속에서 살았다고 말합니다. 그럼에도 불구하고 그들은 넘치는 기쁨으로 관대하게 베풀었습니다. 그들이 자기 힘에 맞게, 심지어 자기 힘을 넘어서까지 드렸으며, 성도들을 위한 헌금에 참여할 특권을 간곡히 청했다고 합니다. 바울이 요구한 것이 아니라 그들이 요청한 것이었습니다. 가난은 관대함을 막지 않습니다. 관대함을 막는 것은 하나님께서 우리에게 주신 것을 잊는 것입니다. 나눔은 당신에게 부담인가요, 아니면 특권인가요?"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+name: Latido (reloj del motor)
+# Lanza a su hora cada workflow de .github/agenda.json y recupera los horarios que GitHub se salte.
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # solo respaldo: si ya hay un latido vivo, este termina en segundos
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  actions: write
+jobs:
+  latido:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reloj
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/latido.py

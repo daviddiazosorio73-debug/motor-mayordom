@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-06",
+  "tema": "Un profeta, una historia y un rey que se condenó solo 🐑",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "Tú eres aquel hombre",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Un profeta, una historia y un rey que se condenó solo 🐑 #shorts",
+    "resumen": "En 2 Samuel 12:1-7, Natán confronta a David con la historia de un rico que tomó la única oveja de un pobre. David se indignó, y Natán le dijo: Tú eres aquel hombre.",
+    "preguntas": [
+      "¿Qué significa tú eres aquel hombre?",
+      "¿Qué parábola le contó Natán a David?",
+      "¿Cómo confrontó Natán a David?"
+    ],
+    "descripcion": "En 2 Samuel 12:1-7, Natán confronta a David con la historia de un rico que tomó la única oveja de un pobre. David se indignó, y Natán le dijo: Tú eres aquel hombre. (2 Samuel 12:1-7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "predicación",
+      "sermones prácticos",
+      "2 Samuel 12",
+      "David y Natán"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-07T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A prophet, a story, and a king who condemned himself 🐑 #shorts",
+        "description": "In 2 Samuel 12:1–7, Nathan confronts David with the story of a rich man who took the only sheep from a poor man. David was angry, and Nathan said to him, \"You are that man.\" (2 Samuel 12:1-7, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Um profeta, uma história e um rei que se condenou sozinho 🐑 #shorts",
+        "description": "Em 2 Samuel 12:1-7, Natã confronta Davi com a história de um homem rico que tomou a única ovelha de um homem pobre. Davi ficou indignado, e Natã lhe disse: Você é aquele homem. (2 Samuel 12:1-7, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "نبي وقصة وملِك أدان نفسه بنفسه 🐑 #shorts",
+        "description": "في سفر صموئيل الثاني 12: 1-7، يواجه ناتان داود بقصة رجل غني أخذ الشاة الوحيدة لرجل فقير. فغضب داود جدًا، وقال له ناتان: أنت ذلك الرجل. (2 صموئيل 12: 1-7، شرح RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一位先知、一个故事和一位自取灭亡的国王🐑 #shorts",
+        "description": "在《撒母耳记下》12:1-7中，拿单向大卫讲述了一个富人夺走穷人唯一一只羊的故事，以此来质问大卫。大卫勃然大怒，拿单对他说：“你就是那个人。” （撒母耳记下 12:1-7，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "한 선지자, 한 이야기, 그리고 스스로를 저주한 한 왕 🐑 #shorts",
+        "description": "사무엘하 12장 1~7절에서 나단은 가난한 사람의 유일한 양을 빼앗은 부자에 대한 이야기를 통해 다윗을 꾸짖습니다. 다윗이 분노하자 나단이 그에게 말했습니다. \"그 사람이 바로 당신입니다.\" (사무엘하 12:1-7, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Un profeta le contó una historia a un rey. Y el rey se condenó a sí mismo sin darse cuenta.",
+      "texto_pantalla": "Tú eres aquel hombre",
+      "emocion": "gancho",
+      "visual": {
+        "query": "single lamb in field at dusk"
+      },
+      "texto_en": "A prophet told a king a story. And the king condemned himself without realizing it.",
+      "texto_pt": "Um profeta contou uma história a um rei. E o rei se condenou sem perceber.",
+      "texto_ar": "روى نبي قصة لملك. فأدان الملك نفسه دون أن يدري.",
+      "texto_zh": "一位先知给一位国王讲了一个故事。国王在不知不觉中谴责了自己。",
+      "texto_ko": "한 선지자가 한 왕에게 이야기를 들려주었습니다. 그러자 왕은 자신도 모르게 스스로를 정죄했습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segunda de Samuel, capítulo doce. Natán le cuenta a David de un hombre rico con muchas ovejas, y un pobre que tenía una sola ovejita, criada con sus hijos. Llega una visita, y el rico, para no tocar sus ovejas, toma la del pobre. David se enciende de ira: ese hombre merece castigo. Y Natán le dice: tú eres aquel hombre. Eso es un sermón práctico. No una teoría, sino una historia que te pone delante del espejo. A veces Dios nos habla así: vemos clarísimo el egoísmo del otro, hasta que descubrimos que la historia era sobre nosotros.",
+      "texto_pantalla": "Tú eres aquel hombre",
+      "referencia": "2 Samuel 12:1-7",
+      "emocion": "calido",
+      "visual": {
+        "query": "king throne room dim light"
+      },
+      "texto_en": "Second Book of Samuel, chapter twelve. Nathan tells David about a rich man with many sheep, and a poor man who had only one little sheep, which he raised with his children. A visitor arrives, and the rich man, so as not to touch his own sheep, takes the poor man's. David is overcome with anger: that man deserves punishment. And Nathan says to him: You are that man. That is a practical sermon. Not a theory, but a story that puts you in front of the mirror. Sometimes God speaks to us like this: We see the selfishness of others very clearly, until we discover that the story was about us.",
+      "texto_pt": "Segundo Livro de Samuel, capítulo doze. Natã conta a Davi sobre um homem rico com muitas ovelhas e um pobre que tinha apenas uma ovelhinha, criada com seus filhos. Chega uma visita e o rico, para não tocar nas suas ovelhas, pega a do pobre. Davi se enche de ira: esse homem merece um castigo. E Natã lhe diz: tu és aquele homem. Esse é um sermão prático. Não uma teoria, mas uma história que o coloca diante do espelho. Às vezes, Deus nos fala assim: vemos claramente o egoísmo do outro, até descobrirmos que a história era sobre nós.",
+      "texto_ar": "سفر صموئيل الثاني، الإصحاح الثاني عشر. يروي ناثان لداود قصة رجل غني لديه الكثير من الأغنام، ورجل فقير لديه خروفة واحدة فقط، رباها مع أولاده. يأتي ضيف، ويرفض الغني أن يمس خرافه، فيأخذ خروف الفقير. يغضب داود بشدة: هذا الرجل يستحق العقاب. فيقول له ناتان: أنت ذلك الرجل. هذه عظة عملية. ليست نظرية، بل قصة تضعك أمام المرآة. في بعض الأحيان يتحدث الله إلينا بهذه الطريقة: نرى بوضوح شديد أنانية الآخر، حتى نكتشف أن القصة كانت تدور حولنا.",
+      "texto_zh": "撒母耳记下，第十二章。拿单向大卫讲述了一个有许多羊的富人和一个只有一只小羊的穷人的故事，这只小羊与他的孩子们一起长大。有一天来了一位客人，富人为了不碰自己的羊，就拿走了穷人的羊。大卫勃然大怒：那个人罪有应得。拿单对他说：“你就是那个人。” 这是一篇实用的布道。这不是一个理论，而是一个让你照镜子的故事。 有时，上帝会这样对我们说话：我们清清楚楚地看到他人的自私，直到我们发现故事其实是关于我们自己的。",
+      "texto_ko": "사무엘하 12장. 나단은 다윗에게 양이 많은 부자와, 아들들과 함께 기른 어린 양 한 마리만 가진 가난한 사람에 대해 이야기합니다. 손님이 오자 부자는 자기 양을 건드리지 않기 위해 가난한 사람의 양을 가져갑니다. 다윗은 분노로 불타오릅니다. 그 사람은 벌을 받아 마땅하다고 합니다. 그러자 나단이 그에게 말합니다. \"그 사람이 바로 임금님이십니다.\" 이것이 바로 실용적인 설교입니다. 이론이 아니라 당신을 거울 앞에 서게 하는 이야기입니다. 때때로 하느님께서는 우리에게 이렇게 말씀하십니다. 우리는 다른 사람의 이기심을 너무나 분명하게 보다가 그 이야기가 우리 자신에 관한 것임을 깨닫게 됩니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-23",
+  "tema": "Ananías no murió por dar poco. Murió por esto ⚠️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Por dar poco?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Ananías no murió por dar poco. Murió por esto ⚠️ #shorts",
+    "resumen": "Según Hechos 5:1-4, el pecado de Ananías no fue dar poco, sino mentir: la propiedad y el dinero estaban en su poder, y aparentó entregar todo. «No has mentido a los hombres, sino a Dios».",
+    "preguntas": [
+      "¿Cuál fue el pecado de Ananías y Safira?",
+      "¿Qué dice Hechos 5:4?",
+      "¿Por qué murieron Ananías y Safira?"
+    ],
+    "descripcion": "Según Hechos 5:1-4, el pecado de Ananías no fue dar poco, sino mentir: la propiedad y el dinero estaban en su poder, y aparentó entregar todo. «No has mentido a los hombres, sino a Dios». (Hechos 5:1-4 · 1 Samuel 16:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "reflexión cristiana",
+      "Ananías y Safira",
+      "Hechos 5",
+      "sinceridad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2026-12-23T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Ananías no murió por dar poco. Entonces, ¿por qué?",
+      "texto_pantalla": "¿Por dar poco?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hidden coins pouch shadow secret"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Hechos cinco. Ananías y Safira vendieron una propiedad, se quedaron con una parte y presentaron el resto como si fuera todo. Pedro le dice a Ananías: reteniéndola, ¿no se te quedaba a ti? Y vendida, ¿no estaba en tu poder? No has mentido a los hombres, sino a Dios. Nadie lo obligó a vender ni a darlo todo. Podía dar la mitad y decirlo con honestidad. El pecado no fue la cantidad: fue fingir para parecer más generoso de lo que era. Dios prefiere una ofrenda pequeña y sincera que una grande y fingida. Porque él mira el corazón.",
+      "texto_pantalla": "¿Por dar poco?",
+      "referencia": "Hechos 5:1-4 · 1 Samuel 16:7",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "open hands empty palms light"
+      }
+    }
+  ]
+}
