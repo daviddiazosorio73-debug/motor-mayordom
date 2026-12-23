@@ -1,0 +1,45 @@
+name: Voz del Fundador · quitar ruido y fondo
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Descifrar
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p voces && openssl enc -d -aes-256-cbc -pbkdf2 -in voces_ref/david.wav.enc -out voces/david.wav -pass env:VOICE_KEY
+          [ "$(head -c 4 voces/david.wav)" = "RIFF" ] && echo "La clave nueva abre la voz"
+      - name: Quitar ruido y fondo (DeepFilterNet)
+        run: |
+          python -m venv /tmp/df
+          /tmp/df/bin/pip install -q "numpy<2" soundfile deepfilternet torch==2.0.1 torchaudio==2.0.2 --extra-index-url https://download.pytorch.org/whl/cpu
+          ffmpeg -y -v error -i voces/david.wav -ar 48000 -ac 1 voces/v48.wav
+          mkdir -p /tmp/sal && /tmp/df/bin/deepFilter voces/v48.wav -o /tmp/sal --atten-lim 30
+          mv /tmp/sal/*.wav voces/deep.wav
+      - name: Mejor tramo y prueba del clon
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts soundfile librosa
+          python scripts/voz_limpia.py limpiar
+          python scripts/voz_limpia.py probar
+      - name: Guardar (referencia cifrada como candidata + muestras)
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: |
+          mkdir -p voces_ref/candidatas
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in voces/limpia.wav -out voces_ref/candidatas/david.wav.enc -pass env:VOICE_KEY
+          rm -rf voces
+          git config user.name "canales-bot"
+          git config user.email "canales-bot@users.noreply.github.com"
+          git add voces_ref/candidatas muestras
+          git commit -m "Voz del Fundador: candidata limpia y muestras A/B" && git pull --rebase -q && git push -q
