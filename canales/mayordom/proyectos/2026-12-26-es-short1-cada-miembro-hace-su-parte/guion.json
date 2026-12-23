@@ -41,7 +41,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-26T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Your church doesn't grow because of the pastor. It grows because of this 🌱 #shorts",
+        "description": "Ephesians 4:16 teaches that the church grows “as each part does its work,” and 1 Peter 4:10 calls on each person to use their gift to serve others as a good steward of God's grace. (Ephesians 4:16 · 1 Peter 4:10, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Sua igreja não cresce por causa do pastor. Ela cresce por causa disso 🌱 #shorts",
+        "description": "Efésios 4:16 ensina que a igreja cresce \"segundo a atividade própria de cada membro\", e 1 Pedro 4:10 pede que cada um use seu dom para servir aos outros como bom administrador da graça de Deus. (Efésios 4:16 · 1 Pedro 4:10, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لا تنمو كنيستك بسبب القس. إنها تنمو بسبب هذا 🌱 #shorts",
+        "description": "يعلّمنا أفسس 4: 16 أن الكنيسة تنمو \"حسب عمل كل عضو\"، ويطلب منا 1 بطرس 4: 10 أن يستخدم كل واحد موهبته لخدمة الآخرين كوكيل صالح لنعمة الله. (أفسس 4: 16 · 1 بطرس 4: 10، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "你的教会不是因为牧师而成长。而是因为这个原因而成长 🌱 #shorts",
+        "description": "以弗所书 4:16 教导我们，教会“因着各体的功用得以渐渐增长”，彼得前书 4:10 则要求每个人运用自己的恩赐来服侍他人，作神恩典的好管家。（以弗所书 4:16 · 彼得前书 4:10，RVR1960 译本意译）订阅 MayorDom · 圣经管家职分。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "교회가 성장하는 것은 목사님 때문이 아닙니다. 이것 때문에 성장합니다 🌱 #shorts",
+        "description": "에베소서 4장 16절은 교회가 \"각 지체의 활동을 따라\" 자란다고 가르치며, 베드로전서 4장 10절은 각자가 자신의 은사를 사용하여 하나님의 은혜의 선한 청지기로서 다른 사람들을 섬기라고 권면합니다. (에베소서 4:16 · 베드로전서 4:10, RVR1960 번역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "audios_extra": {
     "en": "en-US-AndrewNeural",
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "team rowing boat together sunrise"
-      }
+      },
+      "texto_en": "Who is responsible for your church's growth? Not the pastor.",
+      "texto_pt": "De quem depende o crescimento da sua igreja? Não do pastor.",
+      "texto_ar": "على من تقع مسؤولية نمو كنيستك؟ ليس على القس.",
+      "texto_zh": "教会的成长取决于谁？不是牧师。",
+      "texto_ko": "교회가 성장하는 것은 누구에게 달려 있습니까? 목사에게는 아닙니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,12 @@
       "emocion": "calido",
       "visual": {
         "query": "young plant growing in soil sunlight"
-      }
+      },
+      "texto_en": "Ephesians 4:16. From him the whole body, joined and held together by every supporting ligament, grows and builds itself up in love, as each part does its work. According to the proper activity of each member. The body does not grow because one person works hard, but because each part does its own work. And 1 Peter 4 says that each one, as a good steward of God's various gifts, should use whatever gift he has received to serve one another. Your gift is also part of your stewardship. What part is yours?",
+      "texto_pt": "Efésios 4:16. De quem todo o corpo, bem ajustado e ligado pelo auxílio de todas as juntas, segundo a justa operação de cada parte, faz o aumento do corpo, para sua edificação em amor. De acordo com a atividade própria de cada membro. O corpo não cresce porque uma pessoa trabalha muito, mas porque cada parte faz a sua parte. E 1 Pedro 4 diz que cada um, segundo o dom que recebeu, deve ministrá-lo aos outros, como bons mordomos da graça de Deus. Seu dom também faz parte da sua mordomia. Qual é a sua parte?",
+      "texto_ar": "رسالة بولس الرسول إلى أهل أفسس، الإصحاح الرابع، الآية السادسة عشرة. من منه ينمو الجسم كله، وهو متماسك ومتحد بكل مفصل، بعمله بحسب فعله، فيتمم نمو الجسم لبنيانه في المحبة. وفقًا للنشاط الخاص بكل عضو. لا ينمو الجسد لأن شخصًا ما يعمل بجد، بل لأن كل جزء يقوم بعمله. وتقول رسالة بطرس الأولى الأصحاح الرابع إن كل واحد، حسب الموهبة التي نالها، يجب أن يخدم بها الآخرين، كوكلاء صالحين لنعمة الله. موهبتك هي أيضًا جزء من إدارتك. ما هو دورك؟",
+      "texto_zh": "以弗所书第四章第十六节。全身既然靠着祂得以相助联络，就因各setPosition的功用，随着各肢体当尽的本分，得以渐渐长大，在爱中建立自己。根据每个肢体各自的功用。身体之所以能成长，不是因为一个人工作很辛苦，而是因为每个部分都在尽自己的职责。 彼得前书第四章说，各人要照所得的恩赐彼此服侍，作神百般恩赐的好管家。你的恩赐也是你管家职责的一部分。你负责哪一部分？",
+      "texto_ko": "에베소서 4장 16절. 온 몸이 각 마디의 도움을 받아 서로 연결되어 각 지체의 활동을 따라 자라게 함으로써 사랑 안에서 교회를 세웁니다. 각 지체의 고유한 기능에 따라. 한 사람이 열심히 일한다고 해서 몸이 자라는 것이 아니라, 각 부분이 제 역할을 하기 때문에 몸이 자랍니다. 그리고 베드로전서 4장은 각 사람이 받은 은사를 따라 하나님의 여러 가지 은혜를 잘 관리하는 선한 청지기 같이 서로 섬기라고 말합니다. 여러분의 은사도 여러분의 청지기 직분의 일부입니다. 여러분의 몫은 무엇인가요?"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+ "_ayuda": "Listas por tema de MayorDom (guía del Fundador, 22-dic-2026). Cada texto es un fragmento del título público en YouTube, en el orden de la lista. Las crea scripts/listas_tema.py.",
+ "listas": [
+  {"nombre": "Consejos sobre Mayordomía Cristiana (curso completo, en orden)",
+   "descripcion": "Curso en orden sobre el libro Consejos sobre mayordomía cristiana, de Elena G. de White, con aplicación a la vida diaria.",
+   "videos": ["La doble bendición de dar", "por qué decidió necesitarte", "Ganar siempre o dar siempre", "Nuestro generoso benefactor", "Por qué Dios usa tus manos", "Mar Muerto", "Dar te transforma", "El egoísmo no nació en la tierra", "Judas lo calculó todo", "Dios o el dinero", "Cristo vive en ti", "La iglesia donde nadie decía", "4 señales de que Cristo vive en tu casa", "Jesús no evitó hablar de dinero", "Te sentiste presionado a ofrendar", "El sermón más poderoso no se predica", "El día que Moisés tuvo que pedir", "Un rey puso un cofre en el templo", "Filipenses 4:19: la promesa", "Vas a la iglesia solo a mirar"]},
+  {"nombre": "Diezmo: las preguntas difíciles",
+   "descripcion": "Las preguntas más difíciles sobre el diezmo, respondidas con la Biblia.",
+   "videos": ["Diezmo y devorador", "Diezmo mal usado", "El diezmo era solo comida", "Jesús diezmaba", "El diezmo no se exige", "El diezmo era solo para Israel", "Por qué diezmar"]},
+  {"nombre": "Ofrendas y generosidad según la Biblia",
+   "descripcion": "Qué enseña la Biblia sobre ofrendar, ayudar y ser generoso.",
+   "videos": ["Dios no necesita tu dinero", "Daré cuando me sobre", "Ofrendar en la iglesia o ayudar directo", "La ofrenda de la viuda pobre", "Pobres, pero generosos", "La caridad empieza por casa"]},
+  {"nombre": "Dinero, iglesia y pastores",
+   "descripcion": "Preguntas sobre el dinero en la iglesia, analizadas con la Biblia.",
+   "videos": ["Las iglesias solo hablan de dinero", "El pastor debería predicar gratis", "Siembra de fe", "Siembra y Dios te hará rico"]},
+  {"nombre": "Semana de Mayordomía 2026",
+   "descripcion": "Las noches de la Semana de Mayordomía 2026, en orden.",
+   "videos": ["Miembro o discípulo", "Ama a las personas y usa las cosas", "Ninguna riqueza compra la salud", "Talentos y dones espirituales", "la trampa del leñador", "Por qué diezmar", "Pobres, pero generosos", "Buscad primeramente el reino", "Empleado o socio de Dios", "De empleado a socio de Dios"]},
+  {"nombre": "Parábolas de Jesús sobre el dinero",
+   "descripcion": "Lo que Jesús enseñó sobre el dinero y la fidelidad.",
+   "videos": ["Parábola de los talentos", "El mayordomo infiel", "La ofrenda de la viuda pobre", "Lógica vs"]}
+ ]
+}

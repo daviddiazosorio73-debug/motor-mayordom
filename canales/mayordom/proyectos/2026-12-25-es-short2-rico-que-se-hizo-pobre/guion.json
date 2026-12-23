@@ -41,7 +41,8 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-25T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {}
   },
   "audios_extra": {
     "en": "en-US-AndrewNeural",
