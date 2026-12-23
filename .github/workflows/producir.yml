@@ -165,6 +165,9 @@ jobs:
           REFRESH_TOKEN_INICMES: ${{ secrets.REFRESH_TOKEN_INICMES }}
         run: python scripts/comentario_pregunta.py || echo "comentarios con aviso"
 
+      - name: Enlaces Short → video largo pendientes de poner en Studio
+        run: python scripts/enlaces_shorts.py || echo "enlaces con aviso"
+
       - name: Rutina semanal en YouTube Studio (enlaces para el Fundador)
         if: always()
         run: python scripts/estudio_semana.py || echo "rutina con aviso"

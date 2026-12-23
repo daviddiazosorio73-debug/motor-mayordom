@@ -15,6 +15,12 @@
    ]
   },
   {
+   "workflow": "listas-tema.yml",
+   "cron": [
+    "11 1 * * *"
+   ]
+  },
+  {
    "workflow": "tendencias.yml",
    "cron": [
     "20 8 * * *"

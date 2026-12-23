@@ -22,6 +22,11 @@ RANGO = {  # palabras (~150 por minuto)
 }
 
 
+def proj_canal():
+    p = Path(sys.argv[1]).resolve()
+    return p.parent.parent.name
+
+
 def main():
     g = load_json(Path(sys.argv[1]) / "guion.json")
     err, warn = [], []
@@ -51,6 +56,19 @@ def main():
         warn.append(f"{palabras} palabras; esperado {lo}-{hi} para tipo '{g['tipo']}'.")
     if len(g["seo"].get("titulo", "")) > 100:
         err.append("seo.titulo > 100 caracteres.")
+    if proj_canal() == "mayordom" and (g.get("fecha") or "") >= "2026-12-27":
+        tit = g["seo"].get("titulo", "")
+        largo_t = g["tipo"] in ("sermon", "analisis")
+        if re.search(r"\|\s*(Mayordom|Consejos|Análisis|Cap)|cap[íi]tulo \d|\bcap\. ?\d", tit, re.I) and largo_t:
+            warn.append("Título: quita «| Mayordomía… capítulo N»; el capítulo va en la descripción.")
+        if largo_t and len(tit) > 70:
+            warn.append(f"Título viral: {len(tit)} caracteres; máximo 70.")
+        if not re.search(r"[¿?!¡…:«\d]", tit):
+            warn.append("Título viral: le falta gancho (pregunta, cifra, conflicto o contraste).")
+        if g["tipo"] == "short" and not g.get("largo_relacionado"):
+            warn.append("Short sin «largo_relacionado» (carpeta del largo o ID de YouTube).")
+        if largo_t and len(g["seo"].get("titulos_alternativos") or []) < 2:
+            warn.append("Faltan 2 «seo.titulos_alternativos» para probar en Studio.")
     for k in ["linea1"]:
         if not g["miniatura"].get(k):
             err.append(f"miniatura.{k} vacío.")

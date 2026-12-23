@@ -45,6 +45,11 @@ def main():
         r = json.loads(rec.read_text())
         if r.get("enlace") and "Recorre todo" not in desc:
             desc = f"▶ Recorre todo MayorDom desde la Noche 1: {r['enlace']}\n\n" + desc
+    if g.get("tipo") == "short" and g.get("largo_relacionado"):  # lleva del Short al video largo
+        from enlaces_shorts import largo_de
+        lg = largo_de(proj, g)
+        if lg:
+            desc = f"🎬 Video completo: «{lg['titulo']}» → https://youtu.be/{lg['id']}\n\n" + desc
     if seo.get("resumen"):
         desc = f"{G['resumen']}: {seo['resumen'].strip()}\n\n" + desc
     if seo.get("preguntas"):

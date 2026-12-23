@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       aplicar:
-        description: "1 = crear las listas; 0 = solo mostrar el emparejamiento"
-        default: "0"
+        description: "1 = actualizar las listas; 0 = solo mostrar el emparejamiento"
+        default: "1"
 concurrency:
   group: listas-tema
   cancel-in-progress: false

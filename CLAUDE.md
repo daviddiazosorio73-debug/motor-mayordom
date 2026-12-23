@@ -11,3 +11,11 @@
 - Listas: por tipo (`canales.json`), por tema (`canales/mayordom/listas_tema.json`, workflow `listas-tema.yml`) y recorrido completo (`recorrido.yml`).
 - Horarios en `.github/agenda.json` (los lanza `latido.yml`). Tras escribir: `python scripts/validate.py <proyecto>`, commit y push a master.
 - IASD Parachique lee de aquí los Shorts 1 (lo hace `canales-agent`, solo lectura).
+
+## Títulos virales, enlace Short → largo y listas (orden del Fundador, 23-dic-2026)
+- **Título del largo:** parte de la DUDA o el conflicto que la gente ya tiene, no del capítulo. Máx. 70 caracteres, palabra clave en los primeros 40, una sola promesa que el video cumple. Moldes: pregunta incómoda («Diezmo y devorador: ¿Dios te castiga si no diezmas?»), contraste («Ganar siempre o dar siempre»), dato o versículo malentendido («Filipenses 4:19: la promesa que casi todos citan fuera de contexto»), escena inesperada («El día que Moisés tuvo que pedir que dejaran de ofrendar»). Prohibido «| Mayordomía cristiana, capítulo N» (va en la descripción) y el clickbait que el video no responde.
+- Cada largo lleva en `seo` 2 o más `titulos_alternativos` (otra pregunta, otro contraste) para probar en Studio, y `listas_tema`: los nombres exactos de las listas de `canales/mayordom/listas_tema.json` donde encaja (1 a 3). Sin el campo, un sermón entra a la lista del curso. `listas-tema.yml` (20:11 Lima) lo agrega solo cuando el video ya es público.
+- **Título del Short:** tensión que se entiende sin contexto y que NO revela la respuesta («Dios no pidió un impuesto para su casa. Pidió esto»). Hasta 70 caracteres más #shorts.
+- **Short → largo:** cada Short lleva `"largo_relacionado"`: la carpeta del largo del mismo tema (o el ID de YouTube de uno ya publicado). El Short abre la pregunta y el largo la responde; el cierre invita a verlo. Escribe primero los largos de la semana y saca de ellos los Shorts.
+- El motor pone el enlace en la descripción y arma `canales/mayordom/ENLACES_SHORTS.md`. El campo «Vídeo relacionado» solo se pone en YouTube Studio con la sesión abierta (la API no lo permite): lo hace Claude en una sesión con el Fundador, comprueba y marca `"estado": "hecho"` en `enlaces_shorts.json`.
+- `validate.py` avisa si falta algo de esto: corrige los avisos de título antes del push.

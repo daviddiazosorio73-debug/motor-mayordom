@@ -1,23 +1,92 @@
 {
- "_ayuda": "Listas por tema de MayorDom (guía del Fundador, 22-dic-2026). Cada texto es un fragmento del título público en YouTube, en el orden de la lista. Las crea scripts/listas_tema.py.",
+ "_ayuda": "Listas por tema de MayorDom (Fundador, 22-dic-2026), en orden: «ID|título». Lo nuevo entra solo: scripts/listas_tema.py agrega al final cada largo público según seo.listas_tema del guion (nombres exactos de estas listas); un sermón sin ese campo va a la primera.",
  "listas": [
-  {"nombre": "Consejos sobre Mayordomía Cristiana (curso completo, en orden)",
+  {
+   "nombre": "Consejos sobre Mayordomía Cristiana (curso completo, en orden)",
    "descripcion": "Curso en orden sobre el libro Consejos sobre mayordomía cristiana, de Elena G. de White, con aplicación a la vida diaria.",
-   "videos": ["La doble bendición de dar", "por qué decidió necesitarte", "Ganar siempre o dar siempre", "Nuestro generoso benefactor", "Por qué Dios usa tus manos", "Mar Muerto", "Dar te transforma", "El egoísmo no nació en la tierra", "Judas lo calculó todo", "Dios o el dinero", "Cristo vive en ti", "La iglesia donde nadie decía", "4 señales de que Cristo vive en tu casa", "Jesús no evitó hablar de dinero", "Te sentiste presionado a ofrendar", "El sermón más poderoso no se predica", "El día que Moisés tuvo que pedir", "Un rey puso un cofre en el templo", "Filipenses 4:19: la promesa", "Vas a la iglesia solo a mirar"]},
-  {"nombre": "Diezmo: las preguntas difíciles",
+   "videos": [
+    "sckD-iqBFns|La doble bendición de dar: el que ayuda también es bendecido | Consejo",
+    "1th2pi3sPbY|Si Dios es todopoderoso, ¿por qué decidió necesitarte? | Consejos sobr",
+    "3GkoGmb0hjc|Ganar siempre o dar siempre: los dos principios que dividen al mundo |",
+    "QrSEOcTbl_g|Nuestro generoso benefactor: por qué todo lo que tienes es un regalo d",
+    "EHWxJ3U3EsY|¿Por qué Dios usa tus manos para repartir sus bienes? | Mayordomía cri",
+    "qQ-esKNG7xo|Mar Muerto o mar de Galilea: tu dinero se parece a uno de los dos",
+    "pOIJGxV6amQ|Dar te transforma: la razón más profunda por la que Dios te usa | Mayo",
+    "ELfJtU5uM6Q|El egoísmo no nació en la tierra: nació en el cielo",
+    "Bjm4UTfAb8M|María lo dio todo, Judas lo calculó todo: ¿a cuál te pareces?",
+    "g_Xd9S0V9ZA|Dios o el dinero: no puedes servir a los dos (Mateo 6:24)",
+    "71_hsBLmDzU|¿Cristo vive en ti? Hay una señal que no puedes fingir",
+    "MqW8ZpqDu7w|La iglesia donde nadie decía «es mío»: ¿podría existir hoy?",
+    "TvsqOJ-CDHI|4 señales de que Cristo vive en tu casa",
+    "KxZE864o93s|Jesús no evitó hablar de dinero. ¿Por qué tu iglesia sí?",
+    "pbk1_f-4Tag|¿Te sentiste presionado a ofrendar? Así lo pedía Pablo",
+    "NrfPYubvdAI|El sermón más poderoso no se predica desde el púlpito",
+    "RpBt2eNj6Hw|El día que Moisés tuvo que pedir que dejaran de ofrendar (Éxodo 36)",
+    "6_gzO7l9ajM|Un rey puso un cofre en el templo y la ofrenda se desbordó",
+    "ar2Ls1nvi54|Filipenses 4:19: la promesa que casi todos citan fuera de contexto",
+    "k0Hoi1hR9Ls|¿Vas a la iglesia solo a mirar? Dios no te llamó a ser espectador"
+   ]
+  },
+  {
+   "nombre": "Diezmo: las preguntas difíciles",
    "descripcion": "Las preguntas más difíciles sobre el diezmo, respondidas con la Biblia.",
-   "videos": ["Diezmo y devorador", "Diezmo mal usado", "El diezmo era solo comida", "Jesús diezmaba", "El diezmo no se exige", "El diezmo era solo para Israel", "Por qué diezmar"]},
-  {"nombre": "Ofrendas y generosidad según la Biblia",
+   "videos": [
+    "_-cCZx0ORcw|Diezmo y devorador: ¿Dios te castiga si no diezmas?",
+    "GFEdr_0NQJM|Diezmo mal usado: ¿dejo de diezmar si el pastor lo malgasta?",
+    "w4wR8wElpT4|¿El diezmo era solo comida? Lo que la Biblia dice del diezmo en dinero",
+    "y2SQCvr2wkc|¿Jesús diezmaba? Así era el diezmo en tiempos de Jesús (lo que dice la",
+    "iemi9tD5Xfg|«El diezmo no se exige, da lo que quieras»: lo analizamos con la Bibli",
+    "7eQ_L5VqTdU|«El diezmo era solo para Israel»: ¿qué dice realmente la Biblia? | Aná",
+    "HRGMoYmxnJs|¿Por qué diezmar? 3 verdades invisibles que lo sostienen todo | Semana"
+   ]
+  },
+  {
+   "nombre": "Ofrendas y generosidad según la Biblia",
    "descripcion": "Qué enseña la Biblia sobre ofrendar, ayudar y ser generoso.",
-   "videos": ["Dios no necesita tu dinero", "Daré cuando me sobre", "Ofrendar en la iglesia o ayudar directo", "La ofrenda de la viuda pobre", "Pobres, pero generosos", "La caridad empieza por casa"]},
-  {"nombre": "Dinero, iglesia y pastores",
+   "videos": [
+    "6OGpVDQIwKs|«Dios no necesita tu dinero»: ¿verdad bíblica o excusa? Lo que dice la",
+    "QuW_bn_DkUM|«Daré cuando me sobre»: ¿qué dice la Biblia sobre ofrendar con poco? |",
+    "5OM-caMycSA|¿Ofrendar en la iglesia o ayudar directo a los pobres? Lo que dice la ",
+    "G3qawWv9hm0|La ofrenda de la viuda pobre: por qué Jesús dijo que dio más que todos",
+    "a6HSu0db1fg|Pobres, pero generosos: el secreto de los macedonios | Semana de Mayor",
+    "o8niHh_IQPQ|«La caridad empieza por casa»: ¿enseñanza bíblica o excusa? (análisis "
+   ]
+  },
+  {
+   "nombre": "Dinero, iglesia y pastores",
    "descripcion": "Preguntas sobre el dinero en la iglesia, analizadas con la Biblia.",
-   "videos": ["Las iglesias solo hablan de dinero", "El pastor debería predicar gratis", "Siembra de fe", "Siembra y Dios te hará rico"]},
-  {"nombre": "Semana de Mayordomía 2026",
+   "videos": [
+    "YbQEsKmLimc|¿Las iglesias solo hablan de dinero? Lo que Jesús realmente enseñó (an",
+    "TdixCSk8_AU|¿El pastor debería predicar gratis? Lo que dice la Biblia (Mateo 10:8 ",
+    "5tjoPx-OzrE|Siembra de fe: ¿das para recibir multiplicado? Lo que dice la Biblia (",
+    "8MqN_Fc7KSI|«Siembra y Dios te hará rico»: el evangelio de la prosperidad bajo la "
+   ]
+  },
+  {
+   "nombre": "Semana de Mayordomía 2026",
    "descripcion": "Las noches de la Semana de Mayordomía 2026, en orden.",
-   "videos": ["Miembro o discípulo", "Ama a las personas y usa las cosas", "Ninguna riqueza compra la salud", "Talentos y dones espirituales", "la trampa del leñador", "Por qué diezmar", "Pobres, pero generosos", "Buscad primeramente el reino", "Empleado o socio de Dios", "De empleado a socio de Dios"]},
-  {"nombre": "Parábolas de Jesús sobre el dinero",
+   "videos": [
+    "CxWdIY8rtuM|¿Miembro o discípulo? El precio de seguir a Jesús | Semana de Mayordom",
+    "N5knybkcWm4|Ama a las personas y usa las cosas: la ley tribal de Dios | Semana de ",
+    "WcBageTlf2s|Ninguna riqueza compra la salud: tu cuerpo, templo de Dios | Semana de",
+    "R0QbsgTkMbw|Talentos y dones espirituales: no es lo mismo (y Dios te dio ambos) | ",
+    "SRpKTCSDAfE|«No tengo tiempo»: la trampa del leñador y el secreto del tiempo | Sem",
+    "HRGMoYmxnJs|¿Por qué diezmar? 3 verdades invisibles que lo sostienen todo | Semana",
+    "a6HSu0db1fg|Pobres, pero generosos: el secreto de los macedonios | Semana de Mayor",
+    "TLe6b2UaIZE|Buscad primeramente el reino de Dios: qué significa de verdad | Semana",
+    "Q_z-G3u-I78|¿Empleado o socio de Dios? Cómo administrar el capital que Él te confi",
+    "CPU35M4DDFs|De empleado a socio de Dios | Podcast Mayordomía Bíblica · Ep. 1"
+   ]
+  },
+  {
+   "nombre": "Parábolas de Jesús sobre el dinero",
    "descripcion": "Lo que Jesús enseñó sobre el dinero y la fidelidad.",
-   "videos": ["Parábola de los talentos", "El mayordomo infiel", "La ofrenda de la viuda pobre", "Lógica vs"]}
+   "videos": [
+    "MD7kZK8XjFw|Parábola de los talentos: el siervo que lo perdió todo sin robar nada ",
+    "E-531VhN2f0|El mayordomo infiel: ¿por qué Jesús puso de ejemplo a un tramposo? | L",
+    "G3qawWv9hm0|La ofrenda de la viuda pobre: por qué Jesús dijo que dio más que todos",
+    "MYGQsv8RdIs|Lógica vs. Fe: cuando Dios te pide lo que no tiene sentido | Capítulo "
+   ]
+  }
  ]
 }

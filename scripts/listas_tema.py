@@ -65,17 +65,32 @@ def main():
                 vids.append((v["id"], v["snippet"]["title"]))
                 vistas[v["id"]] = int(v.get("statistics", {}).get("viewCount", 0))
     rep = {}
+    nuevos = {}
+    for gj in sorted((BASE / "proyectos").glob("*/guion.json")):
+        pub = gj.parent / "publicado.json"
+        g = json.loads(gj.read_text())
+        if gj.parent.name[:10] < "2026-12-22" or g.get("tipo") not in ("sermon", "analisis") or not pub.exists():
+            continue
+        destino = g["seo"].get("listas_tema") or ([cfg["listas"][0]["nombre"]] if g["tipo"] == "sermon" else [])
+        for n in destino:
+            nuevos.setdefault(n, []).append(json.loads(pub.read_text())["video_id"])
     plan = []
     for l in cfg["listas"]:
         filas, orden = [], []
         for frag in l["videos"]:
-            c = [(i, t) for i, t in vids if norm(frag) in norm(t)]
+            if re.match(r"[\w-]{11}\|", frag):
+                c = [(i, t) for i, t in vids if i == frag[:11]]
+            else:
+                c = [(i, t) for i, t in vids if norm(frag) in norm(t)]
             if len(c) > 1 and len({t for _, t in c}) == 1:  # copias con el mismo título: la más vista
                 est.setdefault("copias", {})[frag] = {i: vistas[i] for i, _ in c}
                 c = [max(c, key=lambda x: vistas[x[0]])]
             filas.append({"busca": frag, "hallados": [f"{i} {t}" for i, t in c]})
             if len(c) == 1:
                 orden.append(c[0][0])
+        for v in nuevos.get(l["nombre"], []):  # largos nuevos del motor, por fecha
+            if v not in orden and any(i == v for i, _ in vids):
+                orden.append(v)
         rep[l["nombre"]] = filas
         plan.append((l, orden))
     est["cortos"].sort(key=lambda x: -x[1])
