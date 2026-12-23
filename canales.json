@@ -7,7 +7,7 @@
     "tts": "piper",
     "voz": "vits-piper-es_MX-claude-high",
     "skill": "mayordom-youtube",
-    "activo": true,
+    "activo": false,
     "nicho": [
       "mayordomía cristiana",
       "diezmo",

@@ -5,7 +5,7 @@ description: "Escribe los guiones del canal YouTube @MayorDom (Mayordomía Bíbl
 
 # MayorDom YouTube — guiones y publicación vía motor
 
-> Versión 1.2 · 2026-11-01 · Índice verificado de los 68 capítulos en `investigacion/cmc_indice.md`; la serie retoma con el capítulo 2 («Nuestro generoso benefactor») la semana del 9 de noviembre. Regla única de citas; segunda revisión antes del push.
+> Versión 1.3 · 2026-12-23 · Tarea fija de Claude: enlazar cada Short con su largo y poner pantallas finales en Studio. · Índice verificado de los 68 capítulos en `investigacion/cmc_indice.md`; la serie retoma con el capítulo 2 («Nuestro generoso benefactor») la semana del 9 de noviembre. Regla única de citas; segunda revisión antes del push.
 
 Canal: **MayorDom** (@MayorDom, ID `UCxGgMCMbyiCvRo_T-haI_Ug`, Perú). Idioma: español neutro latinoamericano. Todo gratis. La gerencia (calendario y qué se escribe) es de la skill director-canales.
 
@@ -57,6 +57,17 @@ Serie principal: un capítulo de *Consejos sobre mayordomía cristiana* por sema
 - **YouTube:** la hace el motor con `REFRESH_TOKEN_MAYORDOM` (secreto de GitHub): sube en privado con `seo.publicar_en` (UTC; Lima = UTC−5) y YouTube lo hace público a esa hora. Sin `publicar_en`, queda privado.
 - **Instagram/Facebook:** con `META_PAGE_TOKEN_MAYORDOM` si existe; si no, manual (Meta Business Suite). Instagram vía vidIQ solo con cuenta conectada y aprobación del Fundador.
 - Nunca publicar fuera del calendario aprobado (skill director-canales).
+
+## Enlaces en YouTube Studio (tarea fija de Claude, orden del Fundador 23-dic-2026)
+Objetivo: que quien ve un Short pase a un largo. Lo hace Claude, no el Fundador.
+1. **Qué enlazar:** todo Short público con «Vídeo relacionado: Ninguno». Primero los de más vistas (más de 300) y luego los nuevos de la semana, cuando su largo ya sea público.
+2. **Con qué largo:** el del mismo tema o de la misma semana. Si hay títulos parecidos, confirmar por el ID del video.
+3. **Cómo:** la API de YouTube no lo permite; se hace en un navegador con la sesión de MayorDom abierta. Abrir `https://studio.youtube.com/video/<ID>/edit` → columna derecha, recuadro «Vídeo relacionado» (entre «Visibilidad» y «Subtítulos») → buscar el largo → seleccionarlo → Guardar.
+4. **Comprobar:** recargar la página; el recuadro debe mostrar el título del largo. Solo entonces cuenta como hecho.
+5. **Pantalla final de cada largo:** Editor → Pantallas finales → «Lista de reproducción» con la lista de su tema (`canales/mayordom/listas_tema.json`; IDs en `listas_tema_estado.json`).
+6. **Datos gratis:** el workflow `listas-tema.yml` con `aplicar=0` deja en `listas_tema_estado.json` los Shorts públicos por vistas y las subidas atascadas, sin cambiar nada en YouTube.
+7. **Sin sesión o sin computadora vinculada:** no pedir contraseñas ni darlo por hecho. Decir cuántos Shorts faltan y pedir solo que vincule la computadora o inicie sesión.
+8. No borrar videos ni cambiar su privacidad sin confirmación expresa del Fundador.
 
 ## Reglas
 - Prohibido inventar citas, cifras o títulos. Lo que no se pueda verificar se marca [SIN VERIFICAR] y no se publica.

@@ -9,23 +9,11 @@
    "recuperar_h": 1
   },
   {
-   "workflow": "recorrido.yml",
-   "cron": [
-    "41 3 * * *"
-   ]
-  },
-  {
-   "workflow": "sankys.yml",
-   "cron": [
-    "53 * * * *"
-   ],
-   "recuperar_h": 1
-  },
-  {
    "workflow": "verificar-tokens.yml",
    "cron": [
     "20 8 * * 1"
    ]
   }
- ]
+ ],
+ "_migracion": "23-dic-2026: MayorDom en pausa aquí hasta el corte (publica canales-agent). Al cortar: volver a sincronizar canales/mayordom, poner activo true y reponer recorrido.yml (41 3 * * *). Sankys no pertenece a este motor."
 }
