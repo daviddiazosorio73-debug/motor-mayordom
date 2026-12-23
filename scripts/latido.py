@@ -63,7 +63,7 @@ def corridas(wf, n=5):
 
 
 def lanzar(wf, inputs=None):
-    args = ["-X", "POST", f"repos/{REPO}/actions/workflows/{wf}/dispatches", "-f", "ref=main"]
+    args = ["-X", "POST", f"repos/{REPO}/actions/workflows/{wf}/dispatches", "-f", "ref=" + os.environ.get("GITHUB_REF_NAME", "master")]
     for k, v in (inputs or {}).items():
         args += ["-f", f"inputs[{k}]={v}"]
     gh(*args)
