@@ -1,12 +1,1 @@
-{
- "_nota": "Horarios en UTC. latido.py lanza cada workflow a su hora y recupera los perdidos (recuperar_h, por defecto 6).",
- "tareas": [
-  {
-   "workflow": "verificar-tokens.yml",
-   "cron": [
-    "20 8 * * 1"
-   ]
-  }
- ],
- "_migracion": "23-dic-2026: MayorDom en pausa aquí hasta el corte (publica canales-agent). Rama de trabajo: master. Al cortar: 1) sincronizar canales/mayordom desde canales-agent, 2) activo false allá y true aquí, 3) reponer producir.yml (17 * * * *) y recorrido.yml (41 3 * * *). Sankys no pertenece a este motor."
-}
+{"_nota":"Rama sin uso. El motor trabaja en master.","tareas":[]}
