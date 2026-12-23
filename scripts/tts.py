@@ -120,6 +120,32 @@ def recorta_silencio(w, sr, umbral=0.012, margen=0.06):
     return x[a:b].unsqueeze(0) if b > a else w
 
 
+def corta_cola(w, sr, resto=0.24, fundido=0.05):
+    """Quita el soplo que Chatterbox a veces inventa después de la última palabra (avisado por el Fundador, 23-dic-2026).
+    Busca el último tramo con voz de verdad (energía de 80 a 1000 Hz cerca del nivel normal), deja 0,24 s para que una
+    «s» final no se corte y termina en fundido. recorta_silencio no lo veía: el soplo suena más fuerte que su umbral."""
+    import numpy as np
+    import torch
+    x = w.squeeze(0).cpu().numpy()
+    n = int(sr * 0.03)
+    k = len(x) // n
+    if k < 20:
+        return w
+    esp = np.abs(np.fft.rfft(x[:k * n].reshape(k, n) * np.hanning(n), axis=1)) ** 2
+    f = np.fft.rfftfreq(n, 1 / sr)
+    grave = 10 * np.log10(esp[:, (f >= 80) & (f <= 1000)].sum(axis=1) + 1e-10)
+    con_voz = np.where(grave > np.percentile(grave, 85) - 13)[0]
+    if not len(con_voz):
+        return w
+    fin = min(len(x), int((con_voz[-1] + 1) * n + sr * resto))
+    y = x[:fin].copy()
+    m = min(int(sr * fundido), len(y))
+    y[-m:] *= np.linspace(1, 0, m)
+    if len(x) - fin > sr * 0.15:
+        print(f"  soplo final quitado: {(len(x) - fin) / sr:.2f} s", flush=True)
+    return torch.from_numpy(y).unsqueeze(0).to(w.dtype)
+
+
 def chatterbox_scene(text, mp3, align, lang, emocion=None, perfil=None):
     """Voz clonada del Fundador (Chatterbox, MIT). Referencia descifrada en voces/david.wav."""
     global _CB
@@ -158,7 +184,7 @@ def chatterbox_scene(text, mp3, align, lang, emocion=None, perfil=None):
         for intento in range(3):
             torch.manual_seed(1234 + 97 * n + 7919 * intento)
             w = _CB.generate(t, language_id=lang, audio_prompt_path=ref, exaggeration=exag, cfg_weight=cfg)
-            w = recorta_silencio(w, _CB.sr)
+            w = corta_cola(recorta_silencio(w, _CB.sr), _CB.sr)
             r = w.shape[-1] / _CB.sr / esperado
             if mejor is None or abs(r - 1) < abs(mejor[1] - 1):
                 mejor = (w, r)

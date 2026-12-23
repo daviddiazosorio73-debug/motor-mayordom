@@ -1,0 +1,41 @@
+name: Voz del Fundador · muestras con el generador real
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Muestras
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+          TTS_MOTOR: chatterbox
+        run: |
+          mkdir -p voces muestras && openssl enc -d -aes-256-cbc -pbkdf2 -in voces_ref/david.wav.enc -out voces/david.wav -pass env:VOICE_KEY
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts soundfile requests edge-tts
+          cd scripts && python - <<'EOF'
+          from pathlib import Path
+          import tts
+          M = Path("../muestras").resolve()
+          T = {"gancho": "¿Y si Dios nunca quiso tu dinero, sino tu corazón? Hoy vamos a abrir la Biblia con calma. Lo que vas a escuchar puede cambiar la manera en que administras todo lo que tienes.",
+               "ensenanza": "Un mayordomo no es el dueño. Cuida lo que otro le confió, y un día entrega cuentas. Eso cambia por completo tus prioridades y tus planes.",
+               "reflexivo": "Antes de dormir, hazte una pregunta. ¿A quién le pertenecen de verdad mis días?"}
+          for e, t in T.items():
+              tts.chatterbox_scene(t, M / f"A2_{e}.mp3", M / "x.json", "es", e)
+              print("muestra", e, flush=True)
+          (M / "x.json").unlink()
+          EOF
+          rm -rf ../motor-mayordom/voces
+      - name: Guardar
+        run: |
+          git config user.name "canales-bot"
+          git config user.email "canales-bot@users.noreply.github.com"
+          git add muestras && git commit -m "Muestras de voz sin soplo final" && git pull --rebase -q && git push -q
