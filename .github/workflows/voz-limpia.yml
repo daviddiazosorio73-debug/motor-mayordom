@@ -16,9 +16,9 @@ jobs:
         env:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           mkdir -p voces && openssl enc -d -aes-256-cbc -pbkdf2 -in voces_ref/david.wav.enc -out voces/david.wav -pass env:VOICE_KEY
           [ "$(head -c 4 voces/david.wav)" = "RIFF" ] && echo "La clave nueva abre la voz"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Quitar ruido y fondo (DeepFilterNet)
         run: |
           python -m venv /tmp/df
