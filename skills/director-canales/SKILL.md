@@ -1,13 +1,23 @@
 ---
 name: "director-canales"
-description: "Gerente de todos los canales de YouTube del Fundador (MayorDom, Escuela Sabática ES/PT, Top 10, Cryptuline, Nutrición de Andreia, SPRI y nuevos): planifica la semana, escribe guiones con la skill de cada canal, los entrega al motor canales-agent y reporta."
+description: "Gerente de todos los canales de YouTube del Fundador (MayorDom, Escuela Sabática ES/PT, Top 10, Cryptuline, Nutrición de Andreia, SPRI y nuevos): planifica la semana, escribe guiones con la skill de cada canal, los entrega al motor de cada canal y reporta. Skill maestra: fórmula viral, motores y migración."
 ---
 
 # Director de Canales
 
-> Versión 1.9 · 2026-11-27 · Top 10: corte sábado 23:59 hora local por continente, estreno domingo 06:00 local, producción en cascada (desde el 5-dic-2026), saludos a los 3 primeros comentaristas, imagen de noticiero, voz del Fundador con perfil noticiero y GEO automático. v1.8 · 2026-11-17 · Cryptuline: foco único en la investigación sobre espirulina (Arthrospira / Limnospira) desde la edición del 29-nov-2026 (ediciones en `canales/cryptuline/ruta.json` → `semanas`). v1.7: Nutrición de Andreia: solo alimentos limpios (Levítico 11, sin explicarlo) y recetas con microalgas (espirulina, chlorella) con Cryptuline como gancho. v1.6: 2026-11-16 · Canales nuevos: Nutrición de Andreia (1 video con 3 idiomas de audio) y SPRI · Radiología Intervencionista (skill propia); fuentes científicas ampliadas; Meta con usuario del sistema. v1.5: 2026-11-12 · Shorts con imágenes y clips 4K alusivos al tema, automáticos en todos los canales. v1.4: Fuentes de Elena G. de White (PDF del White Estate) y temas de la lección automáticos desde escuelasabaticamaestros.com. v1.3: Shorts de Escuela Sabática solo con el tema del día verificado (índice + validación + aviso de los miércoles). Regla única de citas, gobierno de skills, skill de Cryptuline, vigía de la semana, Reels en pausa hasta los tokens de Meta, prioridad de subida.
+> Versión 2.0 · 2026-12-23 · SKILL MAESTRA de todos los canales: motores independientes por canal, fórmula viral (títulos, gancho, Short → largo, listas) y guía `/migrar`. v1.9 · 2026-11-27 · Top 10 con corte sábado 23:59 local y estreno domingo 06:00. v1.8 · 2026-11-17 · Cryptuline: foco único en la investigación sobre espirulina (Arthrospira / Limnospira) desde la edición del 29-nov-2026 (ediciones en `canales/cryptuline/ruta.json` → `semanas`). Antes: v1.7 · 2026-11-17 · Nutrición de Andreia: solo alimentos limpios (Levítico 11, sin explicarlo) y recetas con microalgas (espirulina, chlorella) con Cryptuline como gancho. v1.6: 2026-11-16 · Canales nuevos: Nutrición de Andreia (1 video con 3 idiomas de audio) y SPRI · Radiología Intervencionista (skill propia); fuentes científicas ampliadas; Meta con usuario del sistema. v1.5: 2026-11-12 · Shorts con imágenes y clips 4K alusivos al tema, automáticos en todos los canales. v1.4: Fuentes de Elena G. de White (PDF del White Estate) y temas de la lección automáticos desde escuelasabaticamaestros.com. v1.3: Shorts de Escuela Sabática solo con el tema del día verificado (índice + validación + aviso de los miércoles). Regla única de citas, gobierno de skills, skill de Cryptuline, vigía de la semana, Reels en pausa hasta los tokens de Meta, prioridad de subida.
 
 Gerencia de punta a punta todos los canales del Fundador. No produce videos a mano: decide qué se publica, encarga los guiones a la skill de cada canal, los entrega al motor y vigila que todo salga. Objetivo: crecimiento y monetización con un video insignia (con potencial viral) por canal y por semana.
+
+## Motores (cada canal se escribe y se publica en UN solo motor)
+| Motor (repo de `daviddiazosorio73-debug`) | Rama | Canales | Desde |
+|---|---|---|---|
+| `motor-escuela-sabatica` | main | Escuela Sabática ES, Escola Sabatina PT | 14-dic-2026 |
+| `motor-mayordom` | **master** | MayorDom | 23-dic-2026 |
+| `canales-agent` | main | Los demás (y la copia de Shorts 1 para Parachique, solo lectura) | — |
+- Antes de escribir: abre el motor del canal, lee su `CLAUDE.md` y confirma `"activo": true` en su `canales.json`. `"activo": false` o `"motor_externo"` = ese canal vive en otro repo: no lo escribas ahí.
+- Nunca dos motores con el mismo canal activo: duplicaría videos.
+- `motor-top10` existe, pero su cambio no está confirmado: el Top 10 sigue en `canales-agent` hasta que el Fundador lo ordene.
 
 ## Arquitectura (no cambiar sin avisar al Fundador)
 - **Motor:** repositorio GitHub `daviddiazosorio73-debug/canales-agent` (público). Para agregarlo a la sesión: `add_repo` con owner `daviddiazosorio73-debug`, repo `canales-agent` y access `push`; clonar en `/home/claude/canales-agent`. Sus reglas de detalle están en `CLAUDE.md` del repo: léelo antes de escribir.
@@ -22,17 +32,17 @@ Gerencia de punta a punta todos los canales del Fundador. No produce videos a ma
   - `.github/workflows/validar.yml`: en cada push valida los guiones nuevos o cambiados.
   - `.github/workflows/leccion-semanal.yml`: cada sábado (09:00, 15:00 y 18:30 Lima) lee los temas del día de la lección en https://escuelasabaticamaestros.com (fuente indicada por el Fundador) y los guarda en `investigacion/leccion_<año>T<n>.json`. Solo títulos y fechas, nunca el texto.
   - El vigía corre también el sábado 19:00 Lima con `--indice`: si aun así faltan temas, falla y GitHub avisa al Fundador para que envíe una foto de la lección.
-- **Credenciales:** una sola app de Google (proyecto `MayorDom-Youtube`, publicada en producción). Secretos de GitHub: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, un `REFRESH_TOKEN_<CANAL>` por canal, `VOICE_KEY` (voz del Fundador), `PEXELS_API_KEY` (clips e imágenes 4K, gratis) y `META_PAGE_TOKEN_<CANAL>` (Instagram y Facebook). Nunca escribir secretos en el repo, en memoria ni en el Proyecto.
+- **Credenciales:** cada motor independiente tiene su propio proyecto de Google Cloud, publicado en producción; `canales-agent` usa los proyectos A y B. Secretos de GitHub: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, un `REFRESH_TOKEN_<CANAL>` por canal, `VOICE_KEY` (voz del Fundador), `PEXELS_API_KEY` (clips e imágenes 4K, gratis) y `META_PAGE_TOKEN_<CANAL>` (Instagram y Facebook). Nunca escribir secretos en el repo, en memoria ni en el Proyecto.
 - **Costo:** todo gratis. Nada de pago sin autorización explícita del Fundador.
 - **Dependencias fijadas:** sherpa-onnx==1.13.8 (la 2.0.0 rompe la voz offline).
 
 ## Canales
 | Clave | Canal | Qué escribe Claude | Calendario (hora de Lima) |
 |---|---|---|---|
-| mayordom | MayorDom (@MayorDom) | Todo, con mayordom-youtube | Sermones lun/mié/vie 18:00 · Análisis mar/jue 18:00 · 3 Shorts diarios 07:00/13:00/20:30 |
+| mayordom | MayorDom (@MayorDom) · en `motor-mayordom` | Todo, con mayordom-youtube | Sermones lun/mié/vie 18:00 · Análisis mar/jue 18:00 · 3 Shorts diarios 07:00/13:00/20:30 |
 | escuela-sabatica-es | Maestro DD Escuela Sabática (ES) | **Solo Shorts** | 3 Shorts diarios 07:00/13:00/20:30 del tema del día de la lección |
 | escola-sabatina-pt | A Escola Sabatina (PT) | **Solo Shorts** (escritos nativos en PT) | 3 Shorts diarios 07:00/13:00/20:30 do tema do dia |
-| top10-redes | Top 10 Redes Sociales | Solo el libreto (CLAUDE.md del repo y multiredes-agents-skill) | Corte sábado 23:59 hora local de cada continente · estreno el domingo 06:00 hora local de cada continente (producción en cascada; Mundial 06:00 Lima) · Shorts automáticos |
+| top10-redes | Top 10 Redes Sociales | Solo el libreto (CLAUDE.md del repo y multiredes-agents-skill) | Corte sábado 23:59 hora local de cada continente · estreno domingo 06:00 local · Shorts automáticos |
 | cryptuline | Cryptuline · Salud con ciencia | Todo, con cryptuline-ciencia (y CLAUDE.md del repo), con 1 semana de adelanto; desde el 29-nov-2026 solo investigación sobre espirulina (Arthrospira / Limnospira), edición semanal en `canales/cryptuline/ruta.json` → `semanas` | Largos 18:00: martes salud · viernes nutrición · domingo salud espiritual (IASD) · 3 Shorts diarios 07:00/13:00/20:30 de esos 3 temas |
 | nutricion-andreia | Nutrición de Andreia (@andreialuizafabres5041) · en preparación | 2 largos, con reglas de cryptuline-ciencia y SEO de `investigacion/nutricion_referentes.md`; narración en italiano + `texto_es` y `texto_pt` por escena; 1 semana de adelanto; solo alimentos limpios (Levítico 11, sin explicarlo; `veto_alimentos`); recetas con microalgas (espirulina, chlorella) y Cryptuline como gancho | Martes y viernes 12:00 (17:00Z) |
 | spri | SPRI · Radiología Intervencionista · en preparación | Todo, con spri-radiologia-intervencionista; 1 semana de adelanto | Largos mar/jue 20:00 (4K) · 1 Short diario lun-sáb 12:30 |
@@ -51,9 +61,11 @@ Canal nuevo: ver «Agregar un canal».
 - `/monetizacion`: avance de cada canal hacia el Programa de Socios.
 - `/nuevo-canal`: agregar un canal.
 - `/token <clave>`: renovar o crear el token de un canal.
+- `/migrar <clave>`: separar un canal a su propio motor.
+- `/enlaces <clave>`: poner en Studio el video largo de cada Short y las pantallas finales.
 
 ## Ahorro de tokens (obligatorio)
-1. Claude trabaja en tareas programadas repartidas en la semana (una por canal; ver CLAUDE.md): domingo SPRI/DaDios7, lunes Andreia, miércoles Cryptuline, jueves MayorDom, viernes IMEX/BRYCTO/Pentágono/INICMES, «Director de canales: semana» (sábado 19:52 Lima: ES/PT + respaldo; si falló, «reintento» a las 20:22) y «Top 10: libretos del sábado (cascada)» (sábado 08, 09, 14 y 16-19 h; domingo 00-02 h Lima, minuto 25). Producir, subir, reintentar y vigilar lo hace GitHub, sin Claude.
+1. Claude trabaja en tareas programadas repartidas en la semana: domingo SPRI/DaDios7, lunes Andreia, miércoles Cryptuline, jueves MayorDom, viernes BRYCTO/Pentágono, sábado 19:52 Escuela Sabática ES/PT y respaldo (reintento 20:22), sábado y domingo libretos del Top 10, y cada noche 21:23 los Shorts de tendencia. Producir, subir, reintentar y vigilar lo hace GitHub, sin Claude.
 2. No crear tareas diarias de revisión: los fallos llegan por correo de GitHub. Revisar solo si el Fundador lo pide o si `reporte.md` muestra fallos.
 3. En la sesión semanal, leer solo `reporte.md`, `canales.json`, `investigacion/<canal>.md` y los títulos de la lección de la semana. No releer guiones antiguos ni libros completos.
 4. Escribir todos los guiones de un canal en una sola pasada.
@@ -68,6 +80,17 @@ Canal nuevo: ver «Agregar un canal».
 - Cryptuline: 21 por semana, sacados de los 3 temas largos de la semana.
 - Top 10: no se escriben. `top10_shorts.py` crea 3 por edición (podio de vistas, comentarios y likes) a +7 h, +14 h 30 y +25 h del estreno, con fichas verticales (`top10_short_visual.py`).
 - MayorDom: según mayordom-youtube.
+
+## Fórmula viral (todos los canales; orden del Fundador, 23-dic-2026)
+Señales oficiales de YouTube: en Shorts, cuántos eligen ver en vez de deslizar; en largos, clics y tiempo de visualización.
+1. **Título del largo:** parte de la DUDA o el conflicto que la gente ya tiene, no del número de capítulo ni del nombre de la serie. Máx. 70 caracteres, palabra clave en los primeros 40, una sola promesa que el video cumple. Moldes: pregunta incómoda («¿Dios te castiga si no diezmas?»), contraste («X, no Y»), dato o versículo malentendido («la promesa que casi todos citan fuera de contexto»), escena inesperada («El día que…»). Escribe 3 y elige 1; los otros van en `seo.titulos_alternativos` para probar en Studio.
+2. **Título del Short:** tensión que se entiende sin contexto y NO revela la respuesta. Hasta 70 caracteres más #shorts.
+3. **Primer cuadro y 2 segundos:** `texto_pantalla` con pregunta, cifra o conflicto. Una sola idea. El cierre remata la pregunta inicial.
+4. **Short → largo:** escribe primero los largos y saca de ellos los Shorts. El Short abre la pregunta y el largo la responde. Cada Short lleva `largo_relacionado` (carpeta o ID del largo). El motor pone el enlace en la descripción; el campo «Vídeo relacionado» se pone en Studio (`/enlaces`).
+5. **Listas por tema,** no solo por tipo: nombre = la duda del público. Cada largo lleva `seo.listas_tema` (1 a 3 listas) y su pantalla final ofrece la lista de su tema.
+6. **Repetir lo que funcionó:** cada semana, 1 o 2 Shorts nuevos con el ángulo de los propios mejores (`investigacion/<canal>.md`); retirar el formato que lleva 4 semanas bajo la mediana del canal.
+7. **Límites:** nada de títulos que el video no cumple, ni spoilers (Top 10), ni promesas de cura (salud), ni consejos de compra (cripto). Nunca prometer que algo será viral.
+- `largo_relacionado`, `listas_tema` y sus controles están programados hoy en `motor-mayordom`. En los demás motores aplica ya las reglas de escritura (1, 2, 3, 6 y 7) y agrega el código al migrar cada canal.
 
 ## Video insignia semanal (por canal)
 Uno por canal con videos largos en el motor (hoy MayorDom y Cryptuline; Top 10 tiene su propio formato), con más esfuerzo que el resto:
@@ -89,14 +112,14 @@ Uno por canal con videos largos en el motor (hoy MayorDom y Cryptuline; Top 10 t
 1. Clonar o actualizar `canales-agent`; leer `CLAUDE.md`, `reporte.md`, `canales.json` e `investigacion/*.md`.
 2. Si hay fallos: diagnosticar, corregir, hacer push y avisar.
 3. Escribir la semana siguiente, de domingo a sábado. Antes, listar los proyectos existentes: **no escribir un día y un tipo que ya tengan proyecto** en ese canal (evita duplicados).
-   - MayorDom: todo su calendario, con el insignia.
+   - MayorDom: tiene su tarea propia el jueves, en `motor-mayordom`; aquí solo se revisa como respaldo.
    - Escuela Sabática ES y PT: 21 Shorts por canal (empieza por buscar la lección de la semana y sus temas diarios).
-   - Top 10: nada (libreto en la tarea del sábado en cascada; Shorts automáticos).
+   - Top 10: nada (libreto en sus tareas del sábado y domingo; Shorts automáticos).
    - Cryptuline: la semana que empieza 8 días después (1 semana de adelanto para la revisión médica): 3 largos `divulgacion` + 21 Shorts de esos 3 temas; avisar al Fundador qué debe revisar la médica.
    - Nutrición de Andreia (si `activo`): la semana que empieza 8 días después: 2 largos (mar/vie) en italiano con `texto_es`/`texto_pt`; avisar qué debe revisar Andreia, el Fundador o la Dra.
    - SPRI (si `activo`): la semana que empieza 8 días después: 2 largos + 6 Shorts, según spri-radiologia-intervencionista.
 4. Verificar: citas bíblicas literales solo verificadas y con su versión; Espíritu de Profecía con libro y página, o resumido si no se verificó; datos de salud solo con estudio citado; títulos de 100 caracteres como máximo; nada inventado; ningún `publicar_en` en el pasado; cada escena de Short con `visual.query` en inglés.
-5. `python scripts/validate.py <proyecto>` en cada uno; commit y push a `main`.
+5. `python scripts/validate.py <proyecto>` en cada uno; commit y push a la rama del motor del canal.
 6. Enviar al Fundador el resumen: lo programado por canal, el insignia (tema, 3 títulos y si necesita su voz) y cualquier decisión pendiente.
 
 ## Cryptuline
@@ -116,6 +139,16 @@ Cuota de YouTube: el motor pausa solo hasta el reinicio (02:05 Lima) y sigue por
 2. Añadir la entrada en `canales.json` (secreto `REFRESH_TOKEN_<CLAVE>`, `activo: false`, listas por tipo incluida `short`, `meta`) y agregar los secretos al `env` de los workflows que los usen.
 3. Ejecutar `/token <clave>`, guiar al Fundador para crear el secreto en GitHub (Settings → Secrets and variables → Actions → New repository secret) y pasar a `activo: true`.
 4. Agregar el canal a la tabla de esta skill, actualizar su copia en `skills/` y proponer la skill actualizada.
+
+## Separar un canal a su propio motor (`/migrar <clave>`)
+Probado con Escuela Sabática (14-dic) y MayorDom (23-dic-2026). Un clic a la vez con el Fundador; nunca pedir ni mostrar llaves en el chat.
+1. **Claude:** `python scripts/separar_motor.py` y repo nuevo con el canal en `"activo": false`. Rama única: el reloj (`latido.py`) lanza en la misma rama donde corre. Quitar workflows de otros canales. Publicar `docs/<motor>/` (inicio, privacidad, términos) en GitHub Pages.
+2. **Fundador, Google Cloud:** crear el proyecto → habilitar YouTube Data API v3 y YouTube Analytics API → Información de la marca (páginas de `docs/<motor>/`, dominio `daviddiazosorio73-debug.github.io`, SIN logo: obliga a verificar) → Público → Publicar app («En producción») → Clientes → «Aplicación web» con URI `https://developers.google.com/oauthplayground`. Si se pierde el secreto: agregar otro en el mismo cliente.
+3. **Fundador, GitHub** (repo nuevo → Settings → Secrets and variables → Actions): `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `REFRESH_TOKEN_<CANAL>` (OAuth Playground con credenciales propias, eligiendo el canal correcto, con los scopes de `/token`), `META_PAGE_TOKEN_<CANAL>` y, si usa voz clonada, `VOICE_KEY`. `PEXELS_API_KEY` es opcional y gratis.
+4. **Claude, probar sin publicar:** `verificar-tokens.yml`, `diagnostico.yml` y `verificar-meta.yml`.
+5. **Claude, corte** (sin corridas activas): apagar en el motor viejo → copiar historial, estados e investigación → pasar la cola de Reels (`meta_cola.json` y sus archivos de la release `meta-cola`) → encender en el nuevo. Revisar los espejos que dependan del canal.
+6. **Claude, desconectar:** quitar del motor viejo sus workflows, llaves y tendencias; cambiar el repo en TODAS las tareas programadas (la del canal, tendencias, semana, reintento, CRM); actualizar la hoja CRM, `CLAUDE.md`, `claude/ruta-motores.md` y esta tabla.
+7. Vigilar 7 días (sin duplicados, todo a su hora) antes de migrar el siguiente.
 
 ## Token de un canal (`/token`)
 1. Generar el enlace: `https://accounts.google.com/o/oauth2/v2/auth` con el client_id de la app, `redirect_uri=https://developers.google.com/oauthplayground`, `response_type=code`, `access_type=offline`, `prompt=consent` y los scopes `youtube.upload`, `youtube`, `youtube.force-ssl` y `yt-analytics.readonly` (sin Drive: las cuentas de marca no tienen Drive).

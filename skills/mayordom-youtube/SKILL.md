@@ -1,11 +1,11 @@
 ---
 name: "mayordom-youtube"
-description: "Escribe los guiones del canal YouTube @MayorDom (Mayordomía Bíblica): sermones lun/mié/vie, análisis mar/jue, 3 shorts diarios y podcast; el motor motor-mayordom produce y publica."
+description: "Escribe los guiones del canal YouTube @MayorDom (Mayordomía Bíblica): sermones lun/mié/vie, análisis mar/jue, 3 shorts diarios y podcast; el motor canales-agent produce y publica. También enlaza cada Short con su video largo y pone las pantallas finales en YouTube Studio."
 ---
 
 # MayorDom YouTube — guiones y publicación vía motor
 
-> Versión 1.3 · 2026-12-23 · Tarea fija de Claude: enlazar cada Short con su largo y poner pantallas finales en Studio. · Índice verificado de los 68 capítulos en `investigacion/cmc_indice.md`; la serie retoma con el capítulo 2 («Nuestro generoso benefactor») la semana del 9 de noviembre. Regla única de citas; segunda revisión antes del push.
+> Versión 1.4 · 2026-12-23 · Motor propio e independiente `motor-mayordom` (rama master); títulos virales, `largo_relacionado` y `listas_tema`. · Tarea fija de Claude: enlazar cada Short con su largo y poner pantallas finales en Studio. · Índice verificado de los 68 capítulos en `investigacion/cmc_indice.md`; la serie retoma con el capítulo 2 («Nuestro generoso benefactor») la semana del 9 de noviembre. Regla única de citas; segunda revisión antes del push.
 
 Canal: **MayorDom** (@MayorDom, ID `UCxGgMCMbyiCvRo_T-haI_Ug`, Perú). Idioma: español neutro latinoamericano. Todo gratis. La gerencia (calendario y qué se escribe) es de la skill director-canales.
 
@@ -35,7 +35,14 @@ Serie principal: un capítulo de *Consejos sobre mayordomía cristiana* por sema
 ## Shorts
 2 escenas (`gancho` con `capitulo` y `texto_pantalla`; `mensaje` con `referencia`), título con #shorts, carpeta `<AAAA-MM-DD>-es-short<N>-<slug>`.
 
-## Producción (motor motor-mayordom, automático)
+## Títulos virales, Short → largo y listas (orden del Fundador, 23-dic-2026)
+- **Título del largo:** parte de la DUDA o el conflicto del público, no del capítulo. Máx. 70 caracteres, palabra clave en los primeros 40, una sola promesa que el video cumple. Moldes: pregunta incómoda, contraste, versículo malentendido, escena inesperada («El día que…»). Prohibido «| Mayordomía cristiana, capítulo N»: va en la descripción. Dos o más opciones en `seo.titulos_alternativos`.
+- **Título del Short:** tensión que se entiende sin contexto y no revela la respuesta; hasta 70 caracteres más #shorts.
+- Escribe primero los largos de la semana y saca de ellos los Shorts. Cada Short lleva `"largo_relacionado"`: carpeta del largo del mismo tema o ID de uno ya publicado.
+- Cada largo lleva `seo.listas_tema`: de 1 a 3 nombres exactos de `canales/mayordom/listas_tema.json`. El motor lo agrega cuando ya es público.
+- Los avisos de título de `validate.py` se corrigen antes del push.
+
+## Producción (motor `motor-mayordom`, rama master, automático; `canales-agent` ya no publica este canal)
 1. Claude escribe `canales/mayordom/proyectos/<AAAA-MM-DD>-es-<tipo>-<slug>/guion.json` (esquema de youtube-agent-skill; ejemplo: cualquier proyecto existente del canal). Antes, lista los proyectos: no repitas un día y tipo que ya exista.
 2. `python scripts/validate.py <proyecto>`; segunda revisión por un agente distinto (citas, cifras, tono); commit y push a master.
 3. El workflow `producir.yml` (cada hora) produce lo que se publica en las próximas 36 h: voz gratis (Piper `vits-piper-es_MX-claude-high`; Chatterbox con la voz del Fundador si `"voz_fundador": true`), imágenes, subtítulos, render (Shorts 1080x1920; insignia 4K), miniatura, SEO, subida y lista automática por tipo.
@@ -60,7 +67,7 @@ Serie principal: un capítulo de *Consejos sobre mayordomía cristiana* por sema
 
 ## Enlaces en YouTube Studio (tarea fija de Claude, orden del Fundador 23-dic-2026)
 Objetivo: que quien ve un Short pase a un largo. Lo hace Claude, no el Fundador.
-1. **Qué enlazar:** todo Short público con «Vídeo relacionado: Ninguno». Primero los de más vistas (más de 300) y luego los nuevos de la semana, cuando su largo ya sea público.
+1. **Qué enlazar:** la lista `canales/mayordom/ENLACES_SHORTS.md` del motor (Short, largo que le toca y enlace directo a Studio; en los «sugerido», comprobar que el tema coincida). Al terminar cada uno, marcar `"estado": "hecho"` en `enlaces_shorts.json`. Primero los de más vistas (más de 300) y luego los nuevos de la semana, cuando su largo ya sea público.
 2. **Con qué largo:** el del mismo tema o de la misma semana. Si hay títulos parecidos, confirmar por el ID del video.
 3. **Cómo:** la API de YouTube no lo permite; se hace en un navegador con la sesión de MayorDom abierta. Abrir `https://studio.youtube.com/video/<ID>/edit` → columna derecha, recuadro «Vídeo relacionado» (entre «Visibilidad» y «Subtítulos») → buscar el largo → seleccionarlo → Guardar.
 4. **Comprobar:** recargar la página; el recuadro debe mostrar el título del largo. Solo entonces cuenta como hecho.
