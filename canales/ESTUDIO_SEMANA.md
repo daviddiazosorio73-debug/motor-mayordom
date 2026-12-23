@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-23 12:30 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-23 13:21 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,5 +12,5 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | vie 18 | [Socios del evangelio: Filipenses 4:19 en su contexto | Mayor](https://youtu.be/ar2Ls1nvi54) | [fijar](https://studio.youtube.com/video/ar2Ls1nvi54/comments) | [editar](https://studio.youtube.com/video/ar2Ls1nvi54/edit) | — | — |
 | mar 22 | [«Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) | [fijar](https://studio.youtube.com/video/gtw_V8xJCNQ/comments) | [editar](https://studio.youtube.com/video/gtw_V8xJCNQ/edit) | — | sí |
 
-**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: No lo llamaron «el rico». Lo llamaron «hijo de consolación» ](https://youtube.com/shorts/T40cI_9-5n0)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: Ananías no murió por dar poco. Murió por esto ⚠️ #shorts](https://youtube.com/shorts/IfmlFCd-CUA)
 
