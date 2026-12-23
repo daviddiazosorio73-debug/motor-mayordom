@@ -55,7 +55,7 @@ Serie principal: un capítulo de *Consejos sobre mayordomía cristiana* por sema
 - Portada cuadrada de 3000×3000 para Spotify for Creators.
 
 ## SEO
-- Título de 60 a 90 caracteres, con la palabra clave al inicio (Shorts: 100 como máximo, con #shorts).
+- Título de 70 caracteres como máximo, con la palabra clave al inicio (Shorts: 70 más #shorts); ver «Títulos virales».
 - Descripción: los primeros 150 caracteres con el valor del video, pasajes bíblicos, citas de EGW, una pregunta para comentar y el aviso «Narración con voz sintética».
 - Etiquetas: 10 a 15, con un total de 500 caracteres como máximo. Hashtags: 3 como máximo.
 - Contenido sintético declarado (lo hace el motor). Listas automáticas por tipo (`canales.json`).
