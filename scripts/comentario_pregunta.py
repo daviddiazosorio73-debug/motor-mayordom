@@ -32,7 +32,7 @@ def main():
     ahora = datetime.now(timezone.utc)
     hechos = 0
     for canal, cfg in canales.items():
-        if canal.startswith("_") or canal == "top10-redes" or not cfg.get("activo"):
+        if canal.startswith("_") or canal == "top10-redes" or not cfg.get("activo") or cfg.get("motor_externo"):
             continue  # el Top 10 tiene su propia comunidad (comunidad.py)
         yt = None
         for proj in sorted((ROOT / "canales" / canal / "proyectos").glob("*/publicado.json")):

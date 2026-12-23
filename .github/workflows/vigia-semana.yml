@@ -1,0 +1,22 @@
+name: Vigía de la semana
+
+on:
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
+  workflow_dispatch:
+    inputs:
+      inicio:
+        description: "Domingo de inicio (AAAA-MM-DD); vacío = el próximo"
+        required: false
+      cron:
+        description: "Horario que reemplaza (lo pone latido.yml)"
+        required: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar guiones de la semana
+        if: github.event.schedule != '0 0 * * 0' && inputs.cron != '0 0 * * 0'
+        run: python scripts/vigia_semana.py ${{ github.event.inputs.inicio }}

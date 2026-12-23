@@ -21,7 +21,7 @@ MAX_POR_CORRIDA = int(os.environ.get("LISTAS_MAX", "8"))
 def main():
     canales = json.loads((ROOT / "canales.json").read_text())
     for canal, cfg in canales.items():
-        if canal.startswith("_") or not cfg.get("activo"):
+        if canal.startswith("_") or not cfg.get("activo") or cfg.get("motor_externo"):
             continue
         try:
             canal_listas(canal, cfg)

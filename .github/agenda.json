@@ -1,12 +1,43 @@
 {
- "_nota": "Horarios en UTC. latido.py lanza cada workflow a su hora y recupera los perdidos (recuperar_h, por defecto 6).",
+ "_nota": "Horarios en UTC del motor MayorDom. Los lanza latido.yml en la rama master.",
  "tareas": [
+  {
+   "workflow": "producir.yml",
+   "cron": [
+    "17 * * * *"
+   ],
+   "recuperar_h": 1
+  },
+  {
+   "workflow": "recorrido.yml",
+   "cron": [
+    "41 3 * * *"
+   ]
+  },
+  {
+   "workflow": "tendencias.yml",
+   "cron": [
+    "20 8 * * *"
+   ]
+  },
+  {
+   "workflow": "investigar.yml",
+   "cron": [
+    "0 23 * * 6"
+   ]
+  },
+  {
+   "workflow": "vigia-semana.yml",
+   "cron": [
+    "30 4 * * 0"
+   ],
+   "input_cron": "cron"
+  },
   {
    "workflow": "verificar-tokens.yml",
    "cron": [
     "20 8 * * 1"
    ]
   }
- ],
- "_migracion": "23-dic-2026: MayorDom en pausa aquí hasta el corte (publica canales-agent). Rama de trabajo: master. Al cortar: 1) sincronizar canales/mayordom desde canales-agent, 2) activo false allá y true aquí, 3) reponer producir.yml (17 * * * *) y recorrido.yml (41 3 * * *). Sankys no pertenece a este motor."
+ ]
 }

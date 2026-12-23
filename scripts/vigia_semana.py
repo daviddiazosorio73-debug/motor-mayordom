@@ -54,7 +54,11 @@ def main():
     if "--indice" in sys.argv:
         return indice(inicio)
     faltan = []
+    activos = {k for k, v in json.loads((ROOT / "canales.json").read_text()).items()
+               if not k.startswith("_") and isinstance(v, dict) and v.get("activo")}
     for canal, largos in LARGOS.items():
+        if canal not in activos:  # lo atiende su propio motor (o está apagado)
+            continue
         ini = inicio + timedelta(days=ADELANTO.get(canal, 0))
         for k in range(7):
             dia = ini + timedelta(days=k)

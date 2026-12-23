@@ -120,6 +120,12 @@ def que_hacer(msg):
     return "si se repite en la siguiente corrida, avisa a Claude con este mensaje."
 
 
+def sube_aqui(cfg):
+    """El canal está activo y lo sube ESTE motor. Con "motor_externo" (canales.json) lo sube su propio repositorio:
+    aquí se siguen escribiendo sus guiones y alimentando sus espejos, pero nunca se sube al canal (sin duplicados)."""
+    return bool(cfg.get("activo")) and not cfg.get("motor_externo")
+
+
 def espejo_vale(cfg_m, proj):
     """¿Este proyecto va también al canal espejo? (tipos y patrón del nombre en canales.json)."""
     import re as _re
@@ -173,9 +179,9 @@ def main():
     for canal, cfg in canales.items():
         if canal.startswith("_") or not isinstance(cfg, dict):
             continue
-        if not cfg.get("activo") and not espejos.get(canal):
+        if not sube_aqui(cfg) and not espejos.get(canal):
             continue
-        if cfg.get("activo") and cuota_f(cfg).name in pausados and not espejos.get(canal):
+        if sube_aqui(cfg) and cuota_f(cfg).name in pausados and not espejos.get(canal):
             continue
         for gj in sorted((ROOT / "canales" / canal / "proyectos").glob("*/guion.json")):
             proj = gj.parent
@@ -216,7 +222,7 @@ def main():
     # apagado o con la cuota en pausa, y sin espejo disponible, ya no gasta los MAX_POR_CORRIDA turnos.
     def _subible(x):
         _, c, cf, pj, _g = x
-        if cf.get("activo") and cuota_f(cf).name not in pausados:
+        if sube_aqui(cf) and cuota_f(cf).name not in pausados:
             return True
         return any(espejo_vale(canales[m], pj) and cuota_f(canales[m]).name not in pausados
                    and not (pj / f"publicado_{m}.json").exists() for m in espejos.get(c, []))
@@ -239,7 +245,7 @@ def main():
             print(f"Tiempo de esta corrida usado ({usados:.0f} min): {proj.name} sigue en la próxima.", flush=True)
             tocados.discard(proj)
             continue
-        propio = bool(cfg.get("activo")) and cuota_f(cfg).name not in pausados
+        propio = sube_aqui(cfg) and cuota_f(cfg).name not in pausados
         mis_espejos = [m for m in espejos.get(canal, []) if espejo_vale(canales[m], proj)
                        and cuota_f(canales[m]).name not in pausados and not (proj / f"publicado_{m}.json").exists()]
         if not propio and not mis_espejos:

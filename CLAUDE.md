@@ -1,6 +1,13 @@
-# Motor MayorDom
-
-Motor independiente separado de `daviddiazosorio73-debug/canales-agent` (ruta de 13 motores, orden del Fundador 14-dic-2026).
-Canales: mayordom. Las reglas generales (citas, GEO, Shorts, visuales, viralidad) son las de `CLAUDE.md` de canales-agent y de la skill director-canales; las de estos canales están en su sección de ese archivo y en `skills/`.
-- Proyecto de Google Cloud propio: secretos `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` de este repo.
-- Nunca borres un `publicado.json`. Horarios en `.github/agenda.json` (los lanza latido.yml).
+# Motor MayorDom (independiente desde el 23-dic-2026, orden del Fundador)
+- ÚNICO motor que escribe y publica el canal MayorDom (@MayorDom, `UCxGgMCMbyiCvRo_T-haI_Ug`). Rama de trabajo: **master** (la rama `main` no se usa). `canales-agent` ya no lo sube.
+- Skill: `mayordom-youtube` (respaldo en `skills/`). Ahorro de tokens: skill ahorro-contexto. Respuestas cortas, verificables, sin inventar citas.
+- Google Cloud propio (`motor-mayordom`): secretos `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `REFRESH_TOKEN_MAYORDOM`; Reels: `META_PAGE_TOKEN_MAYORDOM` (MayorDom, IASD San Luis y Club Josué); voz del Fundador: `VOICE_KEY`; opcional `PEXELS_API_KEY`. Nunca escribir secretos en el repo.
+- Guiones: `canales/mayordom/proyectos/<AAAA-MM-DD>-es-<tipo>-<slug>/guion.json`. `seo.publicar_en` en UTC (Lima = UTC−5). Ventana de subida 72 h. Nunca borres un `publicado.json`. No repitas día y tipo.
+- Calendario: sermones lun/mié/vie y análisis mar/jue 18:00 Lima (23:00Z); Shorts diarios 07:00, 13:00 y 20:30 Lima (12:00Z, 18:00Z, 01:30Z del día siguiente). El `short3` es el de tendencia y lo escribe la tarea diaria (21:23 Lima) con `"tendencia": true`; las tareas semanales no lo escriben.
+- Capítulo de la semana: `investigacion/cmc_indice.md` (índice verificado; si falta un dato, no se inventa). Tendencias: `investigacion/tendencias_mayordom.md` (solo pregunta, ángulo y formato del gancho; nunca copiar ni repetir como hecho sin verificar).
+- Shorts: 2 escenas (gancho con `capitulo` y `texto_pantalla`; mensaje con `referencia`), 90-190 palabras, #shorts, gancho que se entiende en 2 s, una sola idea, cierre que remata la pregunta. `visual.query` en inglés por escena, sin personas bíblicas identificables. Sin subtítulos .srt.
+- GEO: `seo.resumen` y `seo.preguntas` en cada guion. Títulos ≤100. Citas bíblicas literales solo verificadas; Elena G. de White con libro y página o resumida.
+- Video insignia semanal con `"voz_fundador": true` y 4K.
+- Listas: por tipo (`canales.json`), por tema (`canales/mayordom/listas_tema.json`, workflow `listas-tema.yml`) y recorrido completo (`recorrido.yml`).
+- Horarios en `.github/agenda.json` (los lanza `latido.yml`). Tras escribir: `python scripts/validate.py <proyecto>`, commit y push a master.
+- IASD Parachique lee de aquí los Shorts 1 (lo hace `canales-agent`, solo lectura).

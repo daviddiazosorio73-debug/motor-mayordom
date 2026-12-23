@@ -1,0 +1,31 @@
+name: Investigación semanal
+
+on:
+  # horario: .github/agenda.json (lo lanza latido.yml; GitHub se saltaba los crons)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  investigar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth-oauthlib
+      - name: Investigar
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          REFRESH_TOKEN_MAYORDOM: ${{ secrets.REFRESH_TOKEN_MAYORDOM }}
+        run: |
+          python scripts/investigacion.py
+          python scripts/monetizacion.py || echo "monetización: aviso"
+      - name: Guardar
+        run: |
+          git config user.name "canales-bot"
+          git config user.email "canales-bot@users.noreply.github.com"
+          git add investigacion
+          git diff --cached --quiet || git commit -m "Investigación semanal"
+          git pull --rebase -q && git push -q || true

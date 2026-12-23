@@ -1,6 +1,6 @@
 ---
 name: "mayordom-youtube"
-description: "Escribe los guiones del canal YouTube @MayorDom (Mayordomía Bíblica): sermones lun/mié/vie, análisis mar/jue, 3 shorts diarios y podcast; el motor canales-agent produce y publica."
+description: "Escribe los guiones del canal YouTube @MayorDom (Mayordomía Bíblica): sermones lun/mié/vie, análisis mar/jue, 3 shorts diarios y podcast; el motor motor-mayordom produce y publica."
 ---
 
 # MayorDom YouTube — guiones y publicación vía motor
@@ -35,9 +35,9 @@ Serie principal: un capítulo de *Consejos sobre mayordomía cristiana* por sema
 ## Shorts
 2 escenas (`gancho` con `capitulo` y `texto_pantalla`; `mensaje` con `referencia`), título con #shorts, carpeta `<AAAA-MM-DD>-es-short<N>-<slug>`.
 
-## Producción (motor canales-agent, automático)
+## Producción (motor motor-mayordom, automático)
 1. Claude escribe `canales/mayordom/proyectos/<AAAA-MM-DD>-es-<tipo>-<slug>/guion.json` (esquema de youtube-agent-skill; ejemplo: cualquier proyecto existente del canal). Antes, lista los proyectos: no repitas un día y tipo que ya exista.
-2. `python scripts/validate.py <proyecto>`; segunda revisión por un agente distinto (citas, cifras, tono); commit y push a main.
+2. `python scripts/validate.py <proyecto>`; segunda revisión por un agente distinto (citas, cifras, tono); commit y push a master.
 3. El workflow `producir.yml` (cada hora) produce lo que se publica en las próximas 36 h: voz gratis (Piper `vits-piper-es_MX-claude-high`; Chatterbox con la voz del Fundador si `"voz_fundador": true`), imágenes, subtítulos, render (Shorts 1080x1920; insignia 4K), miniatura, SEO, subida y lista automática por tipo.
 4. Imágenes propias opcionales en `imagenes/<id>.jpg`. No representar a Jesús ni a profetas como personas identificables.
 5. Revisa el resultado en `publicado.json` (URL) y los logs del workflow si algo falló. Nunca borres un `publicado.json`.
