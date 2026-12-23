@@ -134,7 +134,12 @@ def corta_cola(w, sr, resto=0.24, fundido=0.05):
     esp = np.abs(np.fft.rfft(x[:k * n].reshape(k, n) * np.hanning(n), axis=1)) ** 2
     f = np.fft.rfftfreq(n, 1 / sr)
     grave = 10 * np.log10(esp[:, (f >= 80) & (f <= 1000)].sum(axis=1) + 1e-10)
-    con_voz = np.where(grave > np.percentile(grave, 85) - 13)[0]
+    centro = (esp * f).sum(axis=1) / (esp.sum(axis=1) + 1e-10)  # un soplo fuerte se delata por agudo
+    arm = np.zeros(k)  # la voz vibra (armónica); el soplo no: aire de principio a fin
+    for i, y in enumerate(x[:k * n].reshape(k, n)):
+        c = np.correlate(y - y.mean(), y - y.mean(), "full")[n - 1:]
+        arm[i] = c[int(sr / 400): int(sr / 70)].max() / (c[0] + 1e-9)
+    con_voz = np.where((grave > np.percentile(grave, 85) - 13) & (centro < 1500) & (arm > 0.52))[0]
     if not len(con_voz):
         return w
     fin = min(len(x), int((con_voz[-1] + 1) * n + sr * resto))
