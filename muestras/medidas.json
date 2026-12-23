@@ -1,0 +1,32 @@
+{
+ "referencia_actual": {
+  "seg": 25.3,
+  "voz_db": -14.9,
+  "fondo_db": -88.5,
+  "senal_ruido_db": 73.5,
+  "pico": 0.84
+ },
+ "referencia_limpia": {
+  "seg": 14.0,
+  "voz_db": -16.6,
+  "fondo_db": -120.0,
+  "senal_ruido_db": 103.4,
+  "pico": 0.79
+ },
+ "A_actual": {
+  "seg": 11.2,
+  "voz_db": -12.4,
+  "fondo_db": -59.1,
+  "senal_ruido_db": 46.7,
+  "pico": 0.79,
+  "parecido": 0.932
+ },
+ "B_limpia": {
+  "seg": 10.0,
+  "voz_db": -12.0,
+  "fondo_db": -79.4,
+  "senal_ruido_db": 67.4,
+  "pico": 0.84,
+  "parecido": 0.95
+ }
+}
