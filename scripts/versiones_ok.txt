@@ -40,7 +40,7 @@ configobj==5.0.9
 constantly==23.10.4
 crit==4.2
 cryptography==46.0.5
-ctranslate2==4.9.4
+ctranslate2==4.9.5
 cymem==2.0.16
 dbus-python==1.4.0
 deep-translator==1.11.4
