@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 07:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,5 +12,5 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mar 22 | [«Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) | [fijar](https://studio.youtube.com/video/gtw_V8xJCNQ/comments) | [editar](https://studio.youtube.com/video/gtw_V8xJCNQ/edit) | — | sí |
 | mié 23 | [Bernabé y Ananías: dos maneras de pertenecer a la iglesia | ](https://youtu.be/rfY21BexvfM) | [fijar](https://studio.youtube.com/video/rfY21BexvfM/comments) | [editar](https://studio.youtube.com/video/rfY21BexvfM/edit) | — | — |
 
-**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: ¿Dos moneditas valen más que la ofrenda de los ricos? 🪙 #sho](https://youtube.com/shorts/yKO6SwYhHU8)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: Dio todos sus bienes a los pobres… y de nada le sirvió 💔 #sh](https://youtube.com/shorts/2rU-jTpMvho)
 
