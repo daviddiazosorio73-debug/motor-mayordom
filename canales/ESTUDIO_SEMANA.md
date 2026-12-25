@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-25 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-25 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,5 +12,5 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | mié 23 | [Bernabé y Ananías: dos maneras de pertenecer a la iglesia | ](https://youtu.be/rfY21BexvfM) | [fijar](https://studio.youtube.com/video/rfY21BexvfM/comments) | [editar](https://studio.youtube.com/video/rfY21BexvfM/edit) | — | — |
 | jue 24 | [«Ya di mi diezmo, con eso cumplo»: ¿basta con dar dinero a l](https://youtu.be/QjR9I8ZVWc0) | [fijar](https://studio.youtube.com/video/QjR9I8ZVWc0/comments) | [editar](https://studio.youtube.com/video/QjR9I8ZVWc0/edit) | — | — |
 
-**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: Los magos hicieron esto ANTES de abrir sus tesoros 🎁⭐ #short](https://youtube.com/shorts/cJXfMVUEaJg)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: El versículo de Navidad que casi nadie lee en Navidad 🌟 #sho](https://youtube.com/shorts/mtxRtLh4Wtg)
 
