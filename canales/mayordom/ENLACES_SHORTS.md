@@ -1,4 +1,4 @@
-# Shorts por enlazar a su video largo · 2026-12-24 · 185 pendientes
+# Shorts por enlazar a su video largo · 2026-12-25 · 185 pendientes
 
 Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Guardar. «Sugerido»: revisar que el tema coincida.
 
