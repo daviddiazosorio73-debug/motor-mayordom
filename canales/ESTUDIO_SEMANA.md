@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-26 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-26 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -12,5 +12,5 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 | jue 24 | [«Ya di mi diezmo, con eso cumplo»: ¿basta con dar dinero a l](https://youtu.be/QjR9I8ZVWc0) | [fijar](https://studio.youtube.com/video/QjR9I8ZVWc0/comments) | [editar](https://studio.youtube.com/video/QjR9I8ZVWc0/edit) | — | — |
 | vie 25 | [Navidad: Cristo amó a la iglesia y se entregó por ella | May](https://youtu.be/H3vOaheYN_c) | [fijar](https://studio.youtube.com/video/H3vOaheYN_c/comments) | [editar](https://studio.youtube.com/video/H3vOaheYN_c/edit) | — | — |
 
-**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: Tu iglesia no crece por el pastor. Crece por esto 🌱 #shorts](https://youtube.com/shorts/U1VxaalFe1g)
+**Escuchar:** [largo: «Creo en Dios, pero no en la iglesia»: ¿qué dice la Biblia?](https://youtu.be/gtw_V8xJCNQ) · [Short: Capítulo 8 en 60 segundos: ¿cómo pertenecer de verdad a la i](https://youtube.com/shorts/jjwuDzt0FKc)
 
