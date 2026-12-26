@@ -152,7 +152,7 @@ torch==2.16.0+cpu
 tqdm==4.70.2
 truststore==0.10.5
 typeguard==4.4.4
-typer==0.29.5
+typer==0.30.0
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 ubuntu-pro-client==8001
