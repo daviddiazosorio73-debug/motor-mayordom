@@ -47,7 +47,7 @@ deep-translator==1.11.4
 distro-info==1.15+ubuntu0.1
 distro==1.9.0
 docopt==0.6.2
-edge-tts==7.4.2
+edge-tts==7.4.3
 emoji==2.16.0
 filelock==4.6.0
 flatbuffers==26.12.11
