@@ -134,7 +134,7 @@ shellingham==1.5.4
 sherpa-onnx-core==1.13.8
 sherpa_onnx==1.13.8
 six==1.17.0
-smart_open==10.0.6
+smart_open==10.1.0
 sos==4.11.2
 soundfile==0.14.0
 soupsieve==4.1.6
