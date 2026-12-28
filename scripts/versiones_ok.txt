@@ -60,9 +60,9 @@ google-auth-oauthlib==1.6.0
 google-auth==2.63.7
 googleapis-common-protos==1.76.0
 h11==0.16.0
-httpcore2==2.18.3
+httpcore2==2.18.4
 httplib2==0.22.0
-httpx2==2.18.3
+httpx2==2.18.4
 hyperlink==21.0.0
 idna==3.22
 incremental==24.7.2
