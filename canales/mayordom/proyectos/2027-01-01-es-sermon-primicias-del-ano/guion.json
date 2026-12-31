@@ -63,7 +63,8 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-01T23:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {}
   },
   "escenas": [
     {
