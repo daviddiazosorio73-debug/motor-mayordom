@@ -1,4 +1,4 @@
-# Shorts por enlazar a su video largo · 2026-12-31 · 185 pendientes
+# Shorts por enlazar a su video largo · 2026-12-31 · 190 pendientes
 
 Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Guardar. «Sugerido»: revisar que el tema coincida.
 
@@ -189,3 +189,8 @@ Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Gu
 | 0 | [¿Qué harías con dinero que NO es tuyo? 💰 #shorts](https://studio.youtube.com/video/uFWsuvFIvT4/edit) | [¿Jesús diezmaba? Así era el diezmo en tiempos de Jesús (lo que dice la Biblia)](https://youtu.be/y2SQCvr2wkc) | sugerido |
 | 0 | [El reto del sobre para este sábado ✉️ #shorts](https://studio.youtube.com/video/S5tXE30cgGU/edit) | [La ofrenda de la viuda pobre: por qué Jesús dijo que dio más que todos · Marcos 12](https://youtu.be/G3qawWv9hm0) | sugerido |
 | — | [El sábado también es generosidad: lo que casi nadie ve en el cuarto mandamiento 🕊️ #shorts](https://studio.youtube.com/video/xWZB6o_ZK4c/edit) | [4 señales de que Cristo vive en tu casa](https://youtu.be/TvsqOJ-CDHI) | sugerido |
+| — | [Diezmaban hasta la menta… y Jesús les dijo ¡ay! ¿Por qué? #shorts](https://studio.youtube.com/video/z5AejUpSOzE/edit) | [«Lo que doy es tan poco que no sirve»: ¿qué dice la Biblia?](https://youtu.be/PvXe6-LOTeE) | guion |
+| — | [Tu lista de propósitos 2027 tiene un error 📝 #shorts](https://studio.youtube.com/video/KoE33cVovQs/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
+| — | [2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑 #shorts](https://studio.youtube.com/video/fo1XQHwC9iQ/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
+| — | [¿Para qué te da Dios semilla? No es para guardarla 🌱 #shorts](https://studio.youtube.com/video/yLkuxBoXj5k/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
+| — | [Capítulo 9 en 60 segundos: ¿qué le pide Dios al fiel? ⏱️ #shorts](https://studio.youtube.com/video/6AGZCMdKh_0/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
