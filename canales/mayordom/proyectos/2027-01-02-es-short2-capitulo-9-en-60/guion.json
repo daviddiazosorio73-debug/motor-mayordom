@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "Capítulo 9 en 60 segundos: ¿qué le pide Dios al fiel? ⏱️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-01-es-sermon-primicias-del-ano",
+  "miniatura": {
+    "linea1": "Capítulo 9 en 60",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Capítulo 9 en 60 segundos: ¿qué le pide Dios al fiel? ⏱️ #shorts",
+    "resumen": "Resumen del capítulo 9 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «La voz de la consagración»: fidelidad con el diezmo y con los necesitados, unidad para la misión, valor de lo poco y primicias.",
+    "preguntas": [
+      "¿De qué trata el capítulo 9 de Consejos sobre mayordomía cristiana?",
+      "¿Qué es la voz de la consagración?",
+      "¿Cuál es el capítulo 10 de Consejos sobre mayordomía cristiana?"
+    ],
+    "descripcion": "Resumen del capítulo 9 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «La voz de la consagración»: fidelidad con el diezmo y con los necesitados, unidad para la misión, valor de lo poco y primicias. (Santiago 1:27 · Juan 17:21 · 2 Corintios 8:12 · Proverbios 3:9, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "Biblia",
+      "generosidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Capítulo nueve de Consejos sobre mayordomía cristiana, en sesenta segundos.",
+      "texto_pantalla": "Capítulo 9 en 60",
+      "emocion": "gancho",
+      "visual": {
+        "query": "open old book on wooden desk lamp"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Título: La voz de la consagración. Uno: Dios pregunta por el diezmo, pero también por la viuda, el huérfano y tus propios padres. Dos: Jesús oró para que su iglesia fuera una, para que el mundo crea; y para unirse, primero hay que vaciar el corazón de egoísmo. Tres: Dios no desprecia lo poco; acepta según lo que uno tiene. Cuatro: honra a Dios con las primicias, y él volverá a llenar tu mano para que sigas dando. Una frase para llevarte: la fidelidad no termina en un sobre. El lunes, a las seis de la tarde, hora de Lima, comenzamos el capítulo diez: Llamamiento a una mayor diligencia.",
+      "texto_pantalla": "Capítulo 9 en 60",
+      "referencia": "Santiago 1:27 · Juan 17:21 · 2 Corintios 8:12 · Proverbios 3:9",
+      "emocion": "agil",
+      "visual": {
+        "query": "sunrise over field hope new day"
+      }
+    }
+  ]
+}

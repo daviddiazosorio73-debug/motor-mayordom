@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "¿Para qué te da Dios semilla? No es para guardarla 🌱",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-01-es-sermon-primicias-del-ano",
+  "miniatura": {
+    "linea1": "¿Para qué?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Para qué te da Dios semilla? No es para guardarla 🌱 #shorts",
+    "resumen": "En 2 Corintios 9:8-10, Pablo enseña que Dios «da semilla al que siembra» y hace abundar su gracia para que el creyente abunde «para toda buena obra».",
+    "preguntas": [
+      "¿Qué significa «da semilla al que siembra»?",
+      "¿Qué dice 2 Corintios 9:8?",
+      "¿Para qué nos bendice Dios?"
+    ],
+    "descripcion": "En 2 Corintios 9:8-10, Pablo enseña que Dios «da semilla al que siembra» y hace abundar su gracia para que el creyente abunde «para toda buena obra». (2 Corintios 9:8-10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "Biblia",
+      "generosidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dios te da semilla. Pero no para que la guardes en un cajón.",
+      "texto_pantalla": "¿Para qué?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "seeds in drawer dusty closed"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Segunda de Corintios nueve. Pablo dice que el que da semilla al que siembra, y pan al que come, proveerá y multiplicará vuestra sementera. Y antes: poderoso es Dios para hacer que abunde en vosotros toda gracia, a fin de que, teniendo siempre en todas las cosas todo lo suficiente, abundéis para toda buena obra. El propósito está claro: Dios te llena la mano para que puedas seguir dando. El generoso no es alguien que tiene mucho. Es alguien por cuyas manos pasa mucho, porque Dios sabe que no las cierra. ¿Para qué usarás tu semilla este año?",
+      "texto_pantalla": "¿Para qué?",
+      "referencia": "2 Corintios 9:8-10",
+      "emocion": "agil",
+      "visual": {
+        "query": "hands scattering seeds field sunlight"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Tu lista de propósitos 2027 tiene un error 📝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-01-es-sermon-primicias-del-ano",
+  "miniatura": {
+    "linea1": "¿Qué va primero?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Tu lista de propósitos 2027 tiene un error 📝 #shorts",
+    "resumen": "Proverbios 3:9-10 manda honrar a Dios «con las primicias de todos tus frutos»: lo primero, dado por fe, no lo que sobra.",
+    "preguntas": [
+      "¿Qué son las primicias en la Biblia?",
+      "¿Qué dice Proverbios 3:9-10?",
+      "¿Cómo poner a Dios primero en el año nuevo?"
+    ],
+    "descripcion": "Proverbios 3:9-10 manda honrar a Dios «con las primicias de todos tus frutos»: lo primero, dado por fe, no lo que sobra. (Proverbios 3:9-10, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "Biblia",
+      "generosidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Hiciste tu lista de propósitos para dos mil veintisiete. ¿En qué lugar pusiste a Dios?",
+      "texto_pantalla": "¿Qué va primero?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "new year resolutions notebook pen coffee"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "La Biblia tiene una palabra para lo que va primero: primicias. Proverbios tres, nueve y diez: Honra a Jehová con tus bienes, y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia, y tus lagares rebosarán de mosto. Lo que sobra se da cuando ya estás seguro de lo tuyo. Lo primero se da antes, por fe. Las primicias no son un impuesto. Son una confesión: tú eres primero, Señor. Feliz año nuevo. Hoy a las seis de la tarde, hora de Lima: primicias del año, qué le das a Dios primero en dos mil veintisiete.",
+      "texto_pantalla": "¿Qué va primero?",
+      "referencia": "Proverbios 3:9-10",
+      "emocion": "agil",
+      "visual": {
+        "query": "first fruits basket harvest sunrise"
+      }
+    }
+  ]
+}

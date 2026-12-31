@@ -1,0 +1,68 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-01-es-sermon-primicias-del-ano",
+  "miniatura": {
+    "linea1": "Solo una",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑 #shorts",
+    "resumen": "Según Génesis 4:4 y Hebreos 11:4, Abel ofreció los primogénitos y lo mejor de sus ovejas, «por la fe», y Dios lo miró con agrado a él y a su ofrenda.",
+    "preguntas": [
+      "¿Por qué Dios aceptó la ofrenda de Abel y no la de Caín?",
+      "¿Qué dice Hebreos 11:4?",
+      "¿Qué ofreció Abel?"
+    ],
+    "descripcion": "Según Génesis 4:4 y Hebreos 11:4, Abel ofreció los primogénitos y lo mejor de sus ovejas, «por la fe», y Dios lo miró con agrado a él y a su ofrenda. (Génesis 4:3-5 · Hebreos 11:4, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts",
+      "Biblia",
+      "generosidad"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dos hermanos llevaron una ofrenda a Dios. Él aceptó una y rechazó la otra. ¿Por qué?",
+      "texto_pantalla": "Solo una",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two stone altars smoke field ancient"
+      }
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Génesis cuatro. Caín trajo del fruto de la tierra. Abel trajo de los primogénitos de sus ovejas, de lo más gordo de ellas. Hebreos once da la clave: por la fe Abel ofreció a Dios más excelente sacrificio que Caín. Lo primero, lo mejor, y dado por fe. Y fíjate en el orden del texto: Dios miró primero a Abel, y luego a su ofrenda. Las primicias revelan el corazón. Lo que pones primero muestra lo que amas primero. ¿Qué le estás dando tú a Dios: lo primero o lo que sobra? Hoy a las seis de la tarde, hora de Lima, el sermón completo.",
+      "texto_pantalla": "Solo una",
+      "referencia": "Génesis 4:3-5 · Hebreos 11:4",
+      "emocion": "agil",
+      "visual": {
+        "query": "lamb in green field morning mist"
+      }
+    }
+  ]
+}

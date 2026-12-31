@@ -1,0 +1,71 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "¿Jesús criticó a los que diezmaban hasta la menta? Mateo 23:23",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/ilnKyrK1BRA",
+  "largo_relacionado": "2026-12-31-es-analisis-lo-que-doy-es-tan-poco",
+  "miniatura": {
+    "linea1": "¿HASTA LA MENTA?",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Diezmaban hasta la menta… y Jesús les dijo ¡ay! ¿Por qué? #shorts",
+    "resumen": "En Mateo 23:23, Jesús reprende a escribas y fariseos que diezmaban hasta la menta, el eneldo y el comino pero dejaban lo más importante de la ley: la justicia, la misericordia y la fe; y añade que eso debían hacer sin dejar lo otro. No rechazó el diezmo: rechazó separarlo del corazón.",
+    "preguntas": [
+      "¿Qué dice Mateo 23:23 sobre el diezmo?",
+      "¿Jesús estaba en contra del diezmo?",
+      "¿Qué es lo más importante de la ley según Jesús?",
+      "¿Por qué los fariseos diezmaban la menta y el comino?"
+    ],
+    "descripcion": "En resumen: En Mateo 23:23, Jesús reprende a escribas y fariseos que diezmaban hasta la menta, el eneldo y el comino pero dejaban lo más importante de la ley: la justicia, la misericordia y la fe; y añade que eso debían hacer sin dejar lo otro. No rechazó el diezmo: rechazó separarlo del corazón. (Mateo 23:23, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética.",
+    "tags": [
+      "diezmo",
+      "Mateo 23:23",
+      "menta eneldo comino",
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "Biblia",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "diezmo"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Diezmaban hasta las hojitas de menta. Y Jesús les dijo: ¡ay de vosotros! ¿Por qué?",
+      "texto_pantalla": "¿HASTA LA MENTA?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "fresh mint leaves herbs on wooden table close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "referencia": "Mateo 23:23",
+      "emocion": "agil",
+      "visual": {
+        "query": "open hands holding small coins warm light"
+      },
+      "texto": "En Mateo veintitrés, versículo veintitrés, Jesús reprende a los escribas y fariseos porque daban el diezmo de la menta, del eneldo y del comino, plantas de huerto que se medían casi por hojas, pero dejaban lo más importante de la ley: la justicia, la misericordia y la fe. Y aquí está lo que muchos no leen: Jesús añade que eso era lo que debían hacer, sin dejar de hacer lo otro. Entonces, ¿por qué el ¡ay!? No por diezmar poco ni mucho, sino por dar con la mano y no con el corazón. Dios no mide el tamaño de lo que das: mira lo que hay detrás. Mira el análisis de hoy sobre las ofrendas pequeñas."
+    }
+  ]
+}
