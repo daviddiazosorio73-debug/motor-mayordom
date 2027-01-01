@@ -1,69 +1,107 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2027-01-04",
- "tema": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
- "miniatura": {
-  "linea1": "3 ladrones",
-  "linea2": "",
-  "etiqueta": "MAYORDOM",
-  "imagen": "gancho"
- },
- "seo": {
-  "titulo": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛 #shorts",
-  "resumen": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece.",
-  "preguntas": [
-   "¿Qué significa la polilla y el orín en Mateo 6?",
-   "¿Cómo hacer tesoros en el cielo?"
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
   ],
-  "descripcion": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece. (Mateo 6:19-20 · 1 Timoteo 6:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
-  "tags": [
-   "tesoros en el cielo",
-   "Mateo 6:19",
-   "inflación y fe",
-   "mayordomía bíblica",
-   "shorts",
-   "Biblia"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "shorts",
-   "fe"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-04T12:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto": "Jesús nombró tres ladrones que se llevan tu dinero. Y los tres siguen trabajando hoy.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "moth on old fabric close up"
-   },
-   "texto_pantalla": "3 ladrones de tu dinero"
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+  "miniatura": {
+    "linea1": "3 ladrones",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
   },
-  {
-   "id": "mensaje",
-   "capitulo": "Mensaje",
-   "texto": "En Mateo seis, diecinueve, Jesús dijo: no acumulen tesoros en la tierra, donde la polilla y el óxido destruyen, y donde los ladrones entran y roban. En su tiempo la riqueza se guardaba en telas, metales y graneros. Hoy los ladrones tienen otros nombres. La inflación se come tus ahorros. La moda vuelve viejo lo que compraste ayer. Una crisis se lleva en meses lo que juntaste en años. Y al final, como dice Pablo, nada podremos sacar de este mundo. Pero Jesús dio una salida: hagan tesoros en el cielo, donde ningún ladrón llega. Lo que das para la misión y para los necesitados no se pierde. Hoy, a las seis de la tarde, hora de Lima, te explico cómo se deposita en ese banco.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "rusty coins old wooden box"
-   },
-   "referencia": "Mateo 6:19-20",
-   "texto_pantalla": "3 ladrones de tu dinero"
+  "seo": {
+    "titulo": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛 #shorts",
+    "resumen": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece.",
+    "preguntas": [
+      "¿Qué significa la polilla y el orín en Mateo 6?",
+      "¿Cómo hacer tesoros en el cielo?"
+    ],
+    "descripcion": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece. (Mateo 6:19-20 · 1 Timoteo 6:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "tesoros en el cielo",
+      "Mateo 6:19",
+      "inflación y fe",
+      "mayordomía bíblica",
+      "shorts",
+      "Biblia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus named 3 thieves of your money. Today, they have another name 🐛 #shorts",
+        "description": "Jesus warned that earthly treasures are destroyed by moth, rust, and thieves (Matthew 6:19–20); only what is invested in heaven remains. (Matthew 6:19–20 · 1 Timothy 6:7, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Jesus nomeou 3 ladrões do seu dinheiro. Hoje eles têm outro nome 🐛 #shorts",
+        "description": "Jesus advertiu que os tesouros da terra são destruídos pela traça, pela ferrugem e pelos ladrões (Mateus 6:19-20); somente o que é investido no céu permanece. (Mateus 6:19-20 · 1 Timóteo 6:7, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ذكر يسوع 3 لصوص لأموالك. لديهم اسم آخر اليوم 🐛 #shorts",
+        "description": "حذر يسوع من أن كنوز الأرض تدمرها العثة والصدأ واللصوص (متى 6: 19-20)؛ وما يُستثمر في السماء وحده هو ما يبقى. (متى 6: 19-20 · 1 تيموثاوس 6: 7، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣指出了偷走您钱财的 3 个“小偷”。如今，它们有了另一个名字🐛 #shorts",
+        "description": "耶稣告诫说，地上的财宝会被蛀虫、锈蚀和盗贼毁坏（马太福音 6:19-20）；只有投资在天上的财宝才会永存。（马太福音 6:19-20 · 提摩太前书 6:7，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님께서는 여러분의 돈을 훔치는 세 가지를 말씀하셨습니다. 오늘날 이 도둑들은 다른 이름을 가지고 있습니다 🐛 #shorts",
+        "description": "예수님께서는 세상의 재물은 좀과 녹이 해하고 도둑이 뚫고 훔쳐 간다고 경고하셨습니다(마태복음 6:19-20). 오직 하늘에 쌓아 두는 것만이 남습니다. (마태복음 6:19-20 · 디모데전서 6:7, RVR1960 패러프레이징) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성으로 된 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Jesús nombró tres ladrones que se llevan tu dinero. Y los tres siguen trabajando hoy.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "moth on old fabric close up"
+      },
+      "texto_pantalla": "3 ladrones de tu dinero",
+      "texto_en": "Jesus named three thieves who take your money. And all three are still at work today.",
+      "texto_pt": "Jesus nomeou três ladrões que levam o seu dinheiro. E os três ainda estão trabalhando hoje.",
+      "texto_ar": "ذكر يسوع ثلاثة لصوص يأخذون أموالك. والثلاثة لا يزالون يعملون اليوم.",
+      "texto_zh": "耶稣提到了三个偷走你钱财的小偷。这三个小偷至今仍在作恶。",
+      "texto_ko": "예수님께서는 여러분의 돈을 훔쳐 가는 세 명의 도둑을 지목하셨습니다. 그리고 이 세 도둑은 오늘날에도 계속 활동하고 있습니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "En Mateo seis, diecinueve, Jesús dijo: no acumulen tesoros en la tierra, donde la polilla y el óxido destruyen, y donde los ladrones entran y roban. En su tiempo la riqueza se guardaba en telas, metales y graneros. Hoy los ladrones tienen otros nombres. La inflación se come tus ahorros. La moda vuelve viejo lo que compraste ayer. Una crisis se lleva en meses lo que juntaste en años. Y al final, como dice Pablo, nada podremos sacar de este mundo. Pero Jesús dio una salida: hagan tesoros en el cielo, donde ningún ladrón llega. Lo que das para la misión y para los necesitados no se pierde. Hoy, a las seis de la tarde, hora de Lima, te explico cómo se deposita en ese banco.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "rusty coins old wooden box"
+      },
+      "referencia": "Mateo 6:19-20",
+      "texto_pantalla": "3 ladrones de tu dinero",
+      "texto_en": "In Matthew 6:19, Jesus said, “Do not store up for yourselves treasures on earth, where moths and vermin destroy, and where thieves break in and steal.” In his time, wealth was stored in textiles, metals, and granaries. Today, thieves have other names. Inflation eats away at your savings. Fashion makes what you bought yesterday old. A crisis takes away in months what you accumulated over years. And in the end, as Paul says, we can take nothing out of this world. But Jesus offered a way out: Store up for yourselves treasures in heaven, where no thief comes near. What you give to the mission and to those in need is not lost. Today, at 6:00 p.m. Lima time, I'll explain how to make deposits in that bank.",
+      "texto_pt": "Em Mateus 6:19, Jesus disse: \"Não acumulem tesouros na terra, onde a traça e a ferrugem destroem, e onde os ladrões arrombam e roubam.\" Naquela época, a riqueza era guardada em tecidos, metais e celeiros. Hoje os ladrões têm outros nomes. A inflação devora suas economias. A moda torna obsoleto o que você comprou ontem. Uma crise leva em meses o que você acumulou em anos. E, no final, como diz Paulo, não poderemos levar nada deste mundo. Mas Jesus ofereceu uma saída: acumulem tesouros no céu, onde nenhum ladrão chega. O que você dá para a missão e para os necessitados não se perde. Hoje, às seis da tarde, horário de Lima, explicarei como fazer depósitos nesse banco.",
+      "texto_ar": "في إنجيل متى الإصحاح السادس، الآية التاسعة عشر، قال يسوع: لا تكنزوا لكم كنوزًا على الأرض حيث يُفسِدُ السُّوسُ والصَّدَأُ، وحيثُ ينقبُ السَّارقون ويسرقون. في عصره، كانت الثروة تُخزّن في الأقمشة والمعادن والحظائر. اليوم، للصوص أسماء أخرى. التضخم يأكل مدخراتك. الموضة تجعل ما اشتريته بالأمس قديمًا. تأخذ الأزمة في أشهر ما جمعته على مدى سنوات. وفي النهاية، كما يقول بولس، لن نتمكن من أخذ أي شيء معنا من هذا العالم. لكن يسوع قدم حلًا: اجمعوا كنوزًا في السماء، حيث لا يصل أي لص. ما تعطيه للرسالة وللمحتاجين لا يضيع. اليوم، في الساعة السادسة مساءً بتوقيت ليما، سأشرح لك كيفية الإيداع في هذا البنك.",
+      "texto_zh": "在《马太福音》第六章第十九节中，耶稣说：“不要为自己积攒财宝在地上，地上有虫子咬，能锈坏，也有贼挖窟窿来偷。在祂的时代，财富被储存在布匹、金属和粮仓中。如今，小偷有了别的名字。通货膨胀会蚕食您的储蓄。时尚让您昨天买的东西过时。一场危机会在几个月内夺走你多年积累的财富。正如保罗所说，最终我们什么也无法带出这个世界。 但耶稣提供了一条出路：在天上积攒财宝，那里没有贼能到。您为传教事业和有需要的人所奉献的不会白费。今天下午6点（利马时间），我将向您解释如何在该银行存款。",
+      "texto_ko": "마태복음 6장 19절에서 예수님께서는 \"너희를 위하여 보물을 땅에 쌓아 두지 말라 거기는 좀과 동록이 해하며 도둑이 구멍을 뚫고 도둑질하느니라\"라고 말씀하셨습니다. 그 당시에는 재산을 옷감과 금속, 곡물 창고에 보관했습니다. 오늘날 도둑들은 다른 이름을 가지고 있습니다. 인플레이션이 여러분의 저축을 잡아먹습니다. 유행은 어제 산 것을 낡은 것으로 만듭니다. 위기는 수년에 걸쳐 모은 것을 몇 달 만에 가져갑니다. 그리고 결국 바울이 말한 것처럼, 우리는 이 세상에서 아무것도 가져갈 수 없습니다. 그러나 예수님께서는 한 가지 해결책을 제시하셨습니다. 도둑이 들어오지 못하는 하늘에 보물을 쌓으라는 것입니다. 선교와 도움이 필요한 사람들을 위해 내놓는 것은 헛되지 않습니다. 오늘 오후 6시(리마 시간)에 그 은행에 어떻게 입금하는지 설명해 드리겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
