@@ -1,69 +1,107 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2027-01-03",
- "tema": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
- "miniatura": {
-  "linea1": "Tu corazón sigue",
-  "linea2": "",
-  "etiqueta": "MAYORDOM",
-  "imagen": "gancho"
- },
- "seo": {
-  "titulo": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳 #shorts",
-  "resumen": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21).",
-  "preguntas": [
-   "¿Qué significa donde esté tu tesoro estará tu corazón?",
-   "¿Qué dice Mateo 6:21?"
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
   ],
-  "descripcion": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21). (Mateo 6:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
-  "tags": [
-   "Mateo 6:21",
-   "tesoro en el cielo",
-   "dinero y fe",
-   "mayordomía bíblica",
-   "shorts",
-   "Biblia"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "shorts",
-   "fe"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-03T12:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto": "¿Quieres saber qué ama tu corazón? No mires tus oraciones. Mira tus gastos del último mes.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "bank statement phone close up"
-   },
-   "texto_pantalla": "¿Dónde está tu corazón?"
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+  "miniatura": {
+    "linea1": "Tu corazón sigue",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
   },
-  {
-   "id": "mensaje",
-   "capitulo": "Mensaje",
-   "texto": "Jesús lo dijo en Mateo seis, veintiuno: donde esté tu tesoro, allí estará también tu corazón. Fíjate en el orden. No dice que tu dinero va adonde está tu corazón. Dice lo contrario: tu corazón sigue a tu dinero. Lo que haces con lo que ganas termina formando lo que amas. Si todo se va en ti, tu corazón se queda pegado a esta tierra. Si empiezas a invertir en la obra de Dios y en los que sufren, tu corazón empieza a mirar hacia arriba. Por eso el dinero nunca es solo dinero. Es un termómetro del alma. ¿Quieres un corazón para Dios? Empieza por donde pones tu tesoro. El lunes, a las seis de la tarde, hora de Lima, te hablo del banco que nunca quiebra.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "gold coins on bible soft light"
-   },
-   "referencia": "Mateo 6:21",
-   "texto_pantalla": "¿Dónde está tu corazón?"
+  "seo": {
+    "titulo": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳 #shorts",
+    "resumen": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21).",
+    "preguntas": [
+      "¿Qué significa donde esté tu tesoro estará tu corazón?",
+      "¿Qué dice Mateo 6:21?"
+    ],
+    "descripcion": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21). (Mateo 6:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "Mateo 6:21",
+      "tesoro en el cielo",
+      "dinero y fe",
+      "mayordomía bíblica",
+      "shorts",
+      "Biblia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T12:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Where is your heart? Jesus says: Look at your expenses for the month 💳 #shorts",
+        "description": "Jesus taught that the heart follows treasure: \"For where your treasure is, there your heart will be also\" (Matthew 6:21). (Matthew 6:21, paraphrase RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Onde está o seu coração? Jesus diz: veja suas despesas do mês 💳 #shorts",
+        "description": "Jesus ensinou que o coração segue o tesouro: \"Pois onde estiver o seu tesouro, aí estará também o seu coração\" (Mateus 6:21). (Mateus 6:21, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "أين قلبك؟ يقول يسوع: انظر إلى نفقاتك لهذا الشهر 💳 #shorts",
+        "description": "علّم يسوع أن القلب يتبع الكنز: \"حيث يكون كنزكم، هناك يكون قلبكم أيضًا\" (متى 6: 21). (متى 6: 21، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "你的心在哪里？耶稣说：看看你这个月的开销 💳 #shorts",
+        "description": "耶稣教导说，心随宝藏而动：“因为你的财宝在哪里，你的心也在哪里。”（马太福音 6:21）。（马太福音 6:21，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "당신의 마음은 어디에 있습니까? 예수님께서 말씀하십니다. 이번 달 지출 내역을 살펴보십시오. 💳 #shorts",
+        "description": "예수님은 마음이 보물을 따른다고 가르치셨습니다. \"네 보물이 있는 곳에 네 마음도 있느니라\"(마태복음 6:21). (마태복음 6:21, RVR1960 패러프레이징) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Quieres saber qué ama tu corazón? No mires tus oraciones. Mira tus gastos del último mes.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bank statement phone close up"
+      },
+      "texto_pantalla": "¿Dónde está tu corazón?",
+      "texto_en": "Do you want to know what your heart loves? Don't look at your prayers. Look at your expenses from the last month.",
+      "texto_pt": "Quer saber o que o seu coração ama? Não olhe para as suas orações. Veja suas despesas do mês passado.",
+      "texto_ar": "هل تريد أن تعرف ما الذي يحبه قلبك؟ لا تنظر إلى صلواتك. انظري إلى نفقاتك خلال الشهر الماضي.",
+      "texto_zh": "想知道你心中所爱吗？别看你的祷告。看看你上个月的开销。",
+      "texto_ko": "여러분의 마음이 무엇을 사랑하는지 알고 싶으신가요? 여러분의 기도를 보지 마십시오. 지난달 지출 내역을 살펴보세요."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Jesús lo dijo en Mateo seis, veintiuno: donde esté tu tesoro, allí estará también tu corazón. Fíjate en el orden. No dice que tu dinero va adonde está tu corazón. Dice lo contrario: tu corazón sigue a tu dinero. Lo que haces con lo que ganas termina formando lo que amas. Si todo se va en ti, tu corazón se queda pegado a esta tierra. Si empiezas a invertir en la obra de Dios y en los que sufren, tu corazón empieza a mirar hacia arriba. Por eso el dinero nunca es solo dinero. Es un termómetro del alma. ¿Quieres un corazón para Dios? Empieza por donde pones tu tesoro. El lunes, a las seis de la tarde, hora de Lima, te hablo del banco que nunca quiebra.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "gold coins on bible soft light"
+      },
+      "referencia": "Mateo 6:21",
+      "texto_pantalla": "¿Dónde está tu corazón?",
+      "texto_en": "Jesus said it in Matthew 6:21: For where your treasure is, there your heart will be also. Notice the order. It doesn't say that your money goes where your heart is. He says the opposite: Your heart follows your money. What you do with what you earn ends up shaping what you love. If everything goes to you, your heart remains attached to this earth. If you start investing in God's work and in those who are suffering, your heart begins to look upward. That's why money is never just money. It is a thermometer of the soul. Do you want a heart for God? Start with where you put your treasure. On Monday, at 6:00 p.m. Lima time, I'll tell you about the bank that never goes bankrupt.",
+      "texto_pt": "Jesus disse em Mateus 6:21: \"Pois onde estiver o seu tesouro, aí também estará o seu coração.\" Observe a ordem. Ele não diz que seu dinheiro vai para onde está o seu coração. Ele diz o contrário: seu coração segue seu dinheiro. O que você faz com o que ganha acaba moldando o que você ama. Se tudo for para você, seu coração ficará preso a esta terra. Se você começar a investir na obra de Deus e naqueles que sofrem, seu coração começará a olhar para cima. É por isso que o dinheiro nunca é apenas dinheiro. É um termômetro da alma. Você quer um coração para Deus? Comece por onde você coloca o seu tesouro. Na segunda-feira, às seis da tarde, horário de Lima, falarei com você sobre o banco que nunca vai à falência.",
+      "texto_ar": "قال يسوع في إنجيل متى الإصحاح السادس، الآية الحادية والعشرين: \"حيث يكون كنزك، هناك يكون قلبك أيضًا\". انتبه إلى الترتيب. إنه لا يقول إن أموالك تذهب إلى حيث يوجد قلبك. بل يقول العكس: قلبك يتبع أموالك. ما تفعله بما تكسبه ينتهي بتشكيل ما تحبه. إذا كان كل شيء يذهب إليك، فإن قلبك يبقى متعلقًا بهذه الأرض. إذا بدأت في الاستثمار في عمل الله وفي الذين يعانون، فسيبدأ قلبك في التطلع إلى الأعلى. لهذا السبب لا يكون المال مجرد مال أبدًا. إنه مقياس حرارة الروح. هل تريد قلبًا لله؟ ابدأ من المكان الذي تضع فيه كنزك. يوم الاثنين، الساعة السادسة مساءً بتوقيت ليما، سأتحدث إليك عن البنك الذي لا يفلس أبدًا.",
+      "texto_zh": "耶稣在《马太福音》第六章第二十一节中说：因为你的财宝在哪里，你的心也在哪里。请注意这句话的顺序。祂没有说你的钱会流向你心之所向的地方。祂说的是相反的话：你的心追随着你的钱。你如何处置赚来的钱，最终会塑造你所热爱的事物。如果一切都花在自己身上，你的心就会被牢牢地拴在这片土地上。如果你开始投资于神的工作和受苦的人，你的心就会开始向上看。 这就是为什么金钱从来不仅仅是金钱。它是灵魂的温度计。您想拥有一颗归向神的心吗？从你将财富存放的地方开始。周一下午6点（利马时间），我会向您介绍一家永远不会破产的银行。",
+      "texto_ko": "예수님께서 마태복음 6장 21절에서 말씀하셨습니다. 네 보물이 있는 곳에 네 마음도 있느니라. 순서를 주의 깊게 보세요. 예수님은 여러분의 돈이 여러분의 마음이 있는 곳으로 간다고 말씀하지 않으십니다. 그분은 그 반대라고 말씀하십니다. 여러분의 마음이 여러분의 돈을 따른다는 것입니다. 여러분이 버는 돈으로 하는 일이 결국 여러분이 사랑하는 것을 형성합니다. 모든 것이 당신에게만 쓰인다면, 당신의 마음은 이 땅에 매여 있게 됩니다. 하나님의 사역과 고통받는 사람들에게 투자하기 시작하면, 당신의 마음은 하늘을 향해 고개를 들기 시작합니다. 그래서 돈은 결코 단순한 돈이 아닙니다. 돈은 영혼의 체온계입니다. 하나님을 위한 마음을 원하십니까? 당신의 보물을 두는 곳에서 시작하십시오. 월요일 오후 6시(리마 시간)에 결코 파산하지 않는 은행에 대해 말씀드리겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
