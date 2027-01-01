@@ -46,7 +46,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-02T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Does tithing save you? What Paul answered in Ephesians 2 #shorts",
+        "description": "In summary: In Ephesians 2:8–9, Paul teaches that we are saved by grace through faith, and that it is not by works, so that no one can boast. Tithing does not buy salvation: it is a response of gratitude from someone who has already been saved, and 2 Corinthians 9:7 reminds us that God loves a cheerful giver. (Ephesians 2:8–9 and 2 Corinthians 9:7, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice."
+      },
+      "pt": {
+        "title": "O dízimo salva você? O que Paulo respondeu em Efésios 2 #shorts",
+        "description": "Em resumo: Em Efésios 2:8-9, Paulo ensina que somos salvos pela graça, por meio da fé, e que não é por obras, para que ninguém se glorie. O dízimo não compra a salvação: é uma resposta de gratidão de quem já foi salvo, e 2 Coríntios 9:7 lembra que Deus ama ao que dá com alegria. (Efésios 2:8-9 e 2 Coríntios 9:7, paráfrase RVR1960) Assine a MayorDom · Mordomia Bíblica. Narração com voz sintética."
+      },
+      "ar": {
+        "title": "هل العشور يخلّصك؟ ما أجاب به بولس الرسول في رسالة أفسس 2 #shorts",
+        "description": "باختصار: في أفسس 2: 8-9، يعلمنا بولس أننا نخلص بالنعمة، بالإيمان، وليس بالأعمال، لئلا يفتخر أحد. العُشر لا يشتري الخلاص: إنه رد فعل امتنان من شخص قد نال الخلاص بالفعل، وتذكر رسالة كورنثوس الثانية 9: 7 أن الله يحب المعطي بفرح. (أفسس 2: 8-9 و2 كورنثوس 9: 7، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "什一奉献能使你得救吗？保罗在《以弗所书》第 2 章中的回答 #shorts",
+        "description": "简而言之：在《以弗所书》2:8-9中，保罗教导我们，我们是因着信，以恩典得救的，这不是出于行为，免得有人自夸。什一奉献并不能买到救恩：它是已经得救的人出于感恩的回应，哥林多后书 9:7 提醒我们，神爱喜乐的施予者。（以弗所书 2:8-9 和哥林多后书 9:7，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。"
+      },
+      "ko": {
+        "title": "십일조가 당신을 구원합니까? 바울이 에베소서 2장에서 답한 내용 #shorts",
+        "description": "요약: 에베소서 2:8-9에서 바울은 우리가 은혜로, 믿음으로 구원을 받으며, 이는 행위에서 난 것이 아니므로 아무도 자랑할 수 없다고 가르칩니다. 십일조는 구원을 사는 것이 아닙니다. 이미 구원받은 자의 감사에 대한 반응이며, 고린도후서 9장 7절은 하나님께서 즐거운 마음으로 드리는 자를 사랑하신다고 말씀합니다. (에베소서 2:8-9 및 고린도후서 9:7, RVR1960 성경 구절 해설) MayorDom · 성경적 청지기직에 가입하세요. 인공 음성으로 내레이션."
+      }
+    }
   },
   "escenas": [
     {
@@ -57,7 +79,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "offering envelope on open bible warm light"
-      }
+      },
+      "texto_en": "If you don't tithe, are you lost? And if you tithe faithfully, are you already saved?",
+      "texto_pt": "Se você não dá o dízimo, você se perde? E se você dá o dízimo fielmente, já está salvo?",
+      "texto_ar": "إذا لم تدفع العشور، فهل ستضيع؟ وإذا كنت تدفع العشور بأمانة، فهل أنت مخلص بالفعل؟",
+      "texto_zh": "如果不缴纳什一奉献，您是否就会迷失？那么，如果你忠实地缴纳什一奉献，你是否就已经得救了呢？",
+      "texto_ko": "십일조를 내지 않으면 멸망합니까? 그리고 충실하게 십일조를 내면 이미 구원을 받은 것일까요?"
     },
     {
       "id": "mensaje",
@@ -66,7 +93,19 @@
       "visual": {
         "query": "open hands receiving light sunrise"
       },
-      "texto": "Pablo lo responde en Efesios capítulo dos, versículos ocho y nueve: somos salvos por gracia, por medio de la fe, y eso no viene de nosotros; es don de Dios. No es por obras, para que nadie se gloríe. Entonces, ¿el diezmo te salva? No. La salvación no se compra ni con el diez por ciento ni con el cien. El diezmo no es el precio del cielo: es la respuesta de alguien que ya recibió el regalo. Por eso Pablo dice en Segunda de Corintios nueve, siete, que Dios ama al dador alegre. No das para ser salvo; das porque ya lo fuiste. Mira hoy el sermón sobre las primicias del año."
+      "texto": "Pablo lo responde en Efesios capítulo dos, versículos ocho y nueve: somos salvos por gracia, por medio de la fe, y eso no viene de nosotros; es don de Dios. No es por obras, para que nadie se gloríe. Entonces, ¿el diezmo te salva? No. La salvación no se compra ni con el diez por ciento ni con el cien. El diezmo no es el precio del cielo: es la respuesta de alguien que ya recibió el regalo. Por eso Pablo dice en Segunda de Corintios nueve, siete, que Dios ama al dador alegre. No das para ser salvo; das porque ya lo fuiste. Mira hoy el sermón sobre las primicias del año.",
+      "texto_en": "Paul answers this in Ephesians chapter two, verses eight and nine: We are saved by grace, through faith, and that does not come from us; it is the gift of God. Not by works, so that no one can boast. So, does tithing save you? No. Salvation cannot be bought, neither with ten percent nor with one hundred percent. Tithing is not the price of heaven: it is the response of someone who has already received the gift. That's why Paul says in 2 Corinthians 9:7 that God loves a cheerful giver. You don't give to be saved; you give because you already have been. Watch today's sermon on the firstfruits of the year.",
+      "texto_pt": "Paulo responde a isso em Efésios, capítulo dois, versículos oito e nove: somos salvos pela graça, por meio da fé, e isso não vem de nós; é um dom de Deus. Não vem das obras, para que ninguém se glorie. Então, o dízimo salva você? Não. A salvação não se compra nem com dez por cento, nem com cem por cento. O dízimo não é o preço do céu: é a resposta de alguém que já recebeu o presente. É por isso que Paulo diz em 2 Coríntios 9:7 que Deus ama ao que dá com alegria. Você não dá para ser salvo; você dá porque já foi salvo. Assista hoje ao sermão sobre as primícias do ano.",
+      "texto_ar": "يجيب بولس على ذلك في رسالة أفسس، الإصحاح الثاني، الآيتان الثامنة والتاسعة: نحن نخلص بالنعمة، بالإيمان، وهذا ليس منا؛ إنه عطية من الله. ليس بالأعمال، لئلا يفتخر أحد. إذن، هل العُشر يخلّصك؟ لا. لا يمكن شراء الخلاص بعشرة بالمائة ولا بمائة بالمائة. العُشر ليس ثمن الجنة: إنه رد فعل شخص تلقى الهدية بالفعل. لهذا السبب يقول بولس الرسول في رسالة كورنثوس الثانية، الإصحاح التاسع، الآية السابعة، أن الله يحب المعطي المبتهج. أنت لا تعطي لتنال الخلاص؛ بل تعطي لأنك قد نلته بالفعل. شاهد اليوم العظة حول باكورة العام.",
+      "texto_zh": "保罗在《以弗所书》第二章第八节和第九节中回答了这个问题：我们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的。这不是出于行为，免得有人自夸。那么，什一奉献能使你得救吗？不。救恩既不能用百分之十来买，也不能用百分之百来买。什一奉献不是通往天堂的代价，而是已经领受恩赐之人的回应。 这就是为什么保罗在哥林多后书九章七节中说，神爱喜乐的施予者。你不是为了得救而奉献；你奉献是因为你已经得救了。今天请观看关于新年初熟之物的讲道。",
+      "texto_ko": "바울은 에베소서 2장 8절과 9절에서 이에 대해 답합니다. 우리는 은혜로 말미암아 믿음으로 구원을 받으며 이는 우리에게서 난 것이 아니요 하나님의 선물입니다. 행위로 된 것이 아니니 이는 누구든지 자랑하지 못하게 하려 하심이라. 그렇다면 십일조가 구원을 주나요? 아닙니다. 구원은 10%로도 100%로도 살 수 없습니다. 십일조는 천국의 대가가 아닙니다. 이미 선물을 받은 사람의 반응입니다. 그래서 바울은 고린도후서 9장 7절에서 하나님께서 즐거운 마음으로 드리는 자를 사랑하신다고 말합니다. 구원을 받기 위해 드리는 것이 아니라, 이미 구원을 받았기 때문에 드리는 것입니다. 오늘 새해 첫 열매에 대한 설교를 시청해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
