@@ -1,161 +1,239 @@
 {
- "lang": "es",
- "tipo": "sermon",
- "fecha": "2027-01-04",
- "serie": "Consejos sobre mayordomía cristiana · Capítulo 10",
- "tema": "Llamamiento a una mayor diligencia (1): invertir ahora en el banco del cielo",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "miniatura": {
-  "linea1": "EL BANCO QUE",
-  "linea2": "NO QUIEBRA",
-  "etiqueta": "MAYORDOMÍA BÍBLICA",
-  "imagen": "gancho"
- },
- "seo": {
-  "titulo": "¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús",
-  "titulos_alternativos": [
-   "Mateo 6:21: tu corazón sigue a tu dinero, no al revés",
-   "Tesoros en el cielo: ¿cómo se deposita en el banco de Dios?"
+  "lang": "es",
+  "tipo": "sermon",
+  "fecha": "2027-01-04",
+  "serie": "Consejos sobre mayordomía cristiana · Capítulo 10",
+  "tema": "Llamamiento a una mayor diligencia (1): invertir ahora en el banco del cielo",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
   ],
-  "listas_tema": [
-   "Consejos sobre Mayordomía Cristiana (curso completo, en orden)",
-   "Ofrendas y generosidad según la Biblia"
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "EL BANCO QUE",
+    "linea2": "NO QUIEBRA",
+    "etiqueta": "MAYORDOMÍA BÍBLICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús",
+    "titulos_alternativos": [
+      "Mateo 6:21: tu corazón sigue a tu dinero, no al revés",
+      "Tesoros en el cielo: ¿cómo se deposita en el banco de Dios?"
+    ],
+    "listas_tema": [
+      "Consejos sobre Mayordomía Cristiana (curso completo, en orden)",
+      "Ofrendas y generosidad según la Biblia"
+    ],
+    "resumen": "Jesús enseñó a hacer tesoros en el cielo «donde ni la polilla ni el orín corrompen» (Mateo 6:19-21) dando a la misión y a los necesitados (Lucas 12:33; Proverbios 19:17). Capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia», parte 1 de 3: invertir ahora en el banco del cielo.",
+    "preguntas": [
+      "¿Qué significa hacer tesoros en el cielo?",
+      "¿Qué quiso decir Jesús con donde esté tu tesoro estará tu corazón?",
+      "¿Cómo se invierte en el banco del cielo?",
+      "¿De qué trata el capítulo 10 de Consejos sobre mayordomía cristiana?",
+      "¿Por qué dar ofrendas para la misión?"
+    ],
+    "descripcion": "¿Dónde guardas tu dinero? Jesús habló de un banco que nunca quiebra. Empezamos el capítulo 10 de «Consejos sobre mayordomía cristiana»: «Llamamiento a una mayor diligencia» (pág. 54), de Elena G. de White. Parte 1 de 3.\n\nEn este sermón: dos lugares para guardar, lo que la polilla se come, un préstamo y no una propiedad, invertir en personas, el tesoro escondido en el campo, por qué ahora y tres pasos para abrir tu cuenta en el cielo.\n\n📖 Mateo 6:19-21 · 1 Timoteo 6:7 · Salmo 24:1 · Mateo 25:14-19 · Lucas 12:33 · Proverbios 19:17 · Mateo 13:44 · 2 Corintios 9:7 · Apocalipsis 14:6 · Santiago 4:14 (citas parafraseadas; Reina-Valera 1960)\n📚 Elena G. de White, «Consejos sobre mayordomía cristiana», cap. 10: «Llamamiento a una mayor diligencia» (pág. 54), resumido.\n\n💬 ¿Cuál será tu primer depósito en el banco del cielo?\n🔔 Martes 5 de enero, 18:00 (Lima): ¿das para que Dios te haga rico?\n\nNarración con voz sintética.",
+    "tags": [
+      "tesoros en el cielo",
+      "Mateo 6:21",
+      "donde esté tu tesoro",
+      "ofrendas misioneras",
+      "mayordomía cristiana",
+      "mayordomía bíblica",
+      "consejos sobre mayordomía cristiana",
+      "Elena de White",
+      "sermón adventista",
+      "generosidad cristiana"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "MayordomíaCristiana",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T23:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Where do you keep your money? The bank that never goes bankrupt, according to Jesus",
+        "description": "Where do you keep your money? Jesus spoke of a bank that never goes bankrupt. We begin Chapter 10 of “Counsels on Stewardship”: “A Call for Greater Diligence” (p. 54), by Ellen G. White. Part 1 of 3. In this sermon: two places to store, what moths eat, a loan and not a possession, investing in people, the treasure hidden in the field, why now, and three steps to open your account in heaven. 📖 Matthew 6:19–21 · 1 Timothy 6:7 · Psalm 24:1 · Matthew 25:14–19 · Luke 12:33 · Proverbs 19:17 · Matthew 13:44 · 2 Corinthians 9:7 · Revelation 14:6 · James 4:14 (paraphrased quotes; Reina-Valera 1960)\n📚 Ellen G. White, “Counsels on Stewardship,” chap. 10: “A Call for Greater Diligence” (p. 54), summarized. 💬 What will be your first deposit in the bank of heaven? 🔔 Tuesday, January 5, 6:00 p.m. (Lima): Do you give so that God can make you rich? Narration with synthesized voice."
+      },
+      "pt": {
+        "title": "Onde você guarda seu dinheiro? O banco que nunca vai à falência, segundo Jesus",
+        "description": "Onde você guarda seu dinheiro? Jesus falou de um banco que nunca vai à falência. Começamos o capítulo 10 de \"Conselhos sobre mordomia cristã\": \"Apelo a uma maior diligência\" (pág. 54), de Ellen G. White. Parte 1 de 3. Neste sermão: dois lugares para guardar, o que a traça come, um empréstimo e não uma propriedade, investir em pessoas, o tesouro escondido no campo, por que agora e três passos para abrir sua conta no céu. 📖 Mateus 6:19-21 · 1 Timóteo 6:7 · Salmo 24:1 · Mateus 25:14-19 · Lucas 12:33 · Provérbios 19:17 · Mateus 13:44 · 2 Coríntios 9:7 · Apocalipse 14:6 · Tiago 4:14 (citações parafraseadas; versão Reina-Valera 1960)\n📚 Elena G. de White, \"Conselhos sobre mordomia cristã\", cap. 10: \"Apelo a uma maior diligência\" (p. 54), resumido. 💬 Qual será o seu primeiro depósito no banco do céu? 🔔 Terça-feira, 5 de janeiro, 18h (Lima): Você dá para que Deus o enriqueça? Narração com voz sintetizada."
+      },
+      "ar": {
+        "title": "أين تحتفظ بأموالك؟ البنك الذي لا يفلس أبدًا وفقًا ليسوع",
+        "description": "أين تحتفظ بأموالك؟ تحدث يسوع عن بنك لا يفلس أبدًا. نبدأ الفصل العاشر من كتاب \"نصائح حول الإشراف المسيحي\": \"دعوة إلى مزيد من الاجتهاد\" (ص 54)، تأليف إيلين ج. وايت. الجزء 1 من 3. في هذه العظة: مكانان للاحتفاظ بالمال، ما تأكله العثة، قرض وليس ملكية، الاستثمار في الناس، الكنز المدفون في الحقل، لماذا الآن وثلاث خطوات لفتح حسابك في السماء. 📖 متى 6: 19-21 · 1 تيموثاوس 6: 7 · مزمور 24: 1 · متى 25: 14-19 · لوقا 12: 33 · أمثال 19: 17 · متى 13: 44 · 2 كورنثوس 9: 7 · رؤيا يوحنا 14: 6 · يعقوب 4: 14 (اقتباسات بعبارات أخرى؛ نسخة رينا-فاليرا 1960)\n📚 إيلينا جي. دي وايت، \"نصائح حول الإشراف المسيحي\"، الفصل 10: \"دعوة إلى مزيد من الاجتهاد\" (ص 54)، ملخص. 💬 ما هو أول إيداع لك في بنك السماء؟ 🔔 الثلاثاء 5 يناير، الساعة 18:00 (ليما): هل تعطي لكي يجعلك الله غنيًا؟ سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "您把钱存放在哪里？根据耶稣的说法，永远不会破产的银行",
+        "description": "你把钱存放在哪里？耶稣提到了一家永远不会破产的银行。我们开始学习怀爱伦所著《基督徒管家之道》的第10章：“呼吁更加勤勉”（第54页）。第1部分，共3部分。本篇讲道的内容包括：两个储藏的地方；蛀虫会蛀掉的东西；借贷而非所有；投资于人；藏在地里的财宝；为什么是现在；以及在天上开设账户的三个步骤。 📖 马太福音 6:19-21 · 提摩太前书 6:7 · 诗篇 24:1 · 马太福音 25:14-19 · 路加福音 12:33 · 箴言 19:17 · 马太福音 13:44 · 哥林多后书 9:7 · 启示录 14:6 · 雅各书 4:14（引文为意译；1960 年版 Reina-Valera）\n📚 怀爱伦，《基督徒管家职分论》，第 10 章：“呼吁更加勤勉”（第 54 页），摘要。💬 你在天国的银行里第一笔存款将是什么？ 🔔 1月5日星期二，18:00（利马时间）：您是否愿意奉献，让上帝使您富足？合成语音旁白。"
+      },
+      "ko": {
+        "title": "돈은 어디에 보관하시나요? 예수님에 따르면 결코 파산하지 않는 은행",
+        "description": "당신은 돈을 어디에 보관하시나요? 예수님께서는 결코 파산하지 않는 은행에 대해 말씀하셨습니다. 엘레나 G. 화이트의 \"기독교 청지기직에 대한 권면\" 10장 \"더욱 부지런히 일하라는 권면\"(54쪽)을 시작합니다. 3부 중 1부. 이 설교에서 다룰 내용: 재산을 보관할 수 있는 두 곳, 좀벌레가 먹는 것, 소유물이 아닌 대여물, 사람에게 투자하기, 밭에 감추어진 보물, 지금 당장 해야 하는 이유, 그리고 천국에 계좌를 개설하기 위한 세 가지 단계. 📖 마태복음 6:19-21 · 디모데전서 6:7 · 시편 24:1 · 마태복음 25:14-19 · 누가복음 12:33 · 잠언 19:17 · 마태복음 13:44 · 고린도후서 9:7 · 요한계시록 14:6 · 야고보서 4:14 (의미를 살려 번역한 인용문; Reina-Valera 1960)\n📚 엘레나 G. 화이트, 「기독교 청지기 직분에 대한 권면」, 제10장: 「더욱 부지런히 일하라는 권면」(54쪽), 요약. 💬 하늘의 은행에 당신의 첫 번째 예금은 무엇이 될까요? 🔔 1월 5일 화요일, 오후 6시(리마): 하나님께서 여러분을 부자로 만드시도록 드리고 계십니까? 인공 음성으로 내레이션."
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "texto": "Imagina que te ofrecen un banco donde tu dinero nunca se pierde. No lo toca la inflación, no lo roba nadie, no quiebra en una crisis y no se queda cuando tú te vas de este mundo. ¿Cuánto pondrías ahí? La mayoría diría: todo lo que pueda. Pues Jesús habló de ese banco. Y lo más sorprendente es que casi nadie lo usa. Guardamos en cuentas que se devalúan, en cosas que se rompen y en casas que otros heredarán. Hoy empezamos el capítulo diez de Consejos sobre mayordomía cristiana, que se titula Llamamiento a una mayor diligencia. Es un capítulo con sentido de urgencia. Elena G. de White escribe como quien ve que el tiempo se acaba y que muchos creyentes están distraídos. En este primer sermón vamos a hablar de dónde guardas tu tesoro. Quédate hasta el final, porque te voy a proponer una forma práctica de abrir tu cuenta en el banco del cielo esta misma semana.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bank vault door gold light"
+      },
+      "texto_en": "Imagine that you are offered a bank where your money is never lost. It is not affected by inflation, no one steals it, it does not go bankrupt in a crisis, and it does not remain when you leave this world. How much would you put in there? Most people would say: as much as I can. Well, Jesus spoke about that bank. And the most surprising thing is that almost no one uses it. We keep our money in accounts that lose value, in things that break, and in houses that others will inherit. Today we begin Chapter 10 of Counsels on Stewardship, entitled A Call for Greater Diligence. It is a chapter with a sense of urgency. Ellen G. White writes as someone who sees that time is running out and that many believers are distracted. In this first sermon, we are going to talk about where you keep your treasure. Stay with me until the end, because I'm going to propose a practical way for you to open your account at the bank of heaven this very week.",
+      "texto_pt": "Imagine que lhe ofereçam um banco onde seu dinheiro nunca se perde. Ele não é afetado pela inflação, ninguém o rouba, ele não quebra em uma crise e não permanece quando você deixa este mundo. Quanto você colocaria lá? A maioria diria: tudo o que puder. Pois Jesus falou sobre esse banco. E o mais surpreendente é que quase ninguém o usa. Guardamos em contas que se desvalorizam, em coisas que se quebram e em casas que outros herdarão. Hoje, começamos o capítulo dez de Conselhos sobre mordomia cristã, intitulado Apelo a uma maior diligência. É um capítulo com um senso de urgência. Elena G. de White escreve como alguém que vê que o tempo está se esgotando e que muitos crentes estão distraídos. Neste primeiro sermão, falaremos sobre onde você guarda seu tesouro. Fique até o final, porque vou propor uma forma prática de abrir sua conta no banco do céu ainda esta semana.",
+      "texto_ar": "تخيل أنهم يعرضون عليك بنكًا لا تفقد فيه أموالك أبدًا. لا يؤثر عليه التضخم، ولا يسرقه أحد، ولا يفلس في الأزمات، ولا يبقى عندما تغادر هذا العالم. كم من المال ستودع هناك؟ سيقول معظم الناس: كل ما أستطيع. حسنًا، تحدث يسوع عن هذا البنك. والأمر الأكثر إثارة للدهشة هو أنه لا يكاد أحد يستخدمه. نودع أموالنا في حسابات تنخفض قيمتها، وفي أشياء تتعطل، وفي منازل سيرثها آخرون. نبدأ اليوم الفصل العاشر من كتاب \"نصائح حول الإشراف المسيحي\"، والذي يحمل عنوان \"دعوة إلى مزيد من الاجتهاد\". إنه فصل يحمل شعورًا بالإلحاح. تكتب إيلينا جي. وايت وكأنها ترى أن الوقت ينفد وأن العديد من المؤمنين مشتتون. في هذه العظة الأولى، سنتحدث عن المكان الذي تخبئ فيه كنزك. ابق معي حتى النهاية، لأنني سأقترح عليك طريقة عملية لفتح حسابك في بنك السماء هذا الأسبوع.",
+      "texto_zh": "想象一下，有人向您推荐一家您的钱永远不会丢失的银行。它不受通货膨胀的影响，没有人会偷走它，它不会在危机中破产，当你离开这个世界时，它也不会留下来。你会存多少钱进去？大多数人会说：能存多少就存多少。耶稣谈到了这样一家银行。最令人惊讶的是，几乎没有人使用它。我们把钱存在会贬值的账户里，花在会坏掉的东西上，买下别人会继承的房子。 今天，我们开始学习《基督徒管家工作指南》的第十章，标题为“呼吁更加勤勉”。这是一章充满紧迫感的章节。怀爱伦的写作方式就像一个看到时间即将耗尽，而许多信徒却心猿意马的人。在第一篇讲道中，我们将谈论你将财宝存放在哪里。 请坚持看到最后，因为我将向您提出一个在本周内在天堂银行开立账户的实用方法。",
+      "texto_ko": "당신의 돈이 결코 사라지지 않는 은행을 제안받는다고 상상해 보세요. 인플레이션의 영향을 받지 않고, 아무도 훔치지 않으며, 위기 상황에서도 파산하지 않고, 당신이 이 세상을 떠날 때에도 사라지지 않습니다. 거기에 얼마를 넣으시겠습니까? 대부분의 사람들은 '최대한 많이'라고 답할 것입니다. 예수님께서 바로 그 은행에 대해 말씀하셨습니다. 그리고 가장 놀라운 점은 거의 아무도 그 은행을 이용하지 않는다는 것입니다. 우리는 가치가 떨어지는 계좌에, 고장 나는 물건에, 다른 사람들이 상속받을 집에 돈을 보관합니다. 오늘 우리는 기독교 청지기직에 대한 권면의 10장, '더욱 부지런히 일하라는 권면'을 시작합니다. 이 장은 긴박감을 담고 있습니다. 엘레나 G. 화이트는 시간이 다가오고 많은 신자들이 산만해진 것을 보는 사람처럼 글을 씁니다. 이 첫 번째 설교에서는 여러분이 보물을 어디에 두는지에 대해 이야기하겠습니다. 끝까지 함께해 주세요. 이번 주에 하늘 은행에 계좌를 개설할 수 있는 실질적인 방법을 알려드리겠습니다."
+    },
+    {
+      "id": "contexto",
+      "capitulo": "Contexto del capítulo",
+      "texto": "El capítulo diez comienza en la página cincuenta y cuatro. Abre con una advertencia: el mundo se aleja de la ley de Dios, y el mensaje de Apocalipsis catorce tiene que llegar a todos. Ese capítulo presenta a tres ángeles que vuelan por en medio del cielo con el evangelio eterno para toda nación, tribu, lengua y pueblo. Frente a ese mensaje tan grande, la autora se hace una pregunta incómoda: ¿por qué tantos creyentes viven tranquilos, gastando en sus propios gustos, mientras hay personas que nunca han oído de Jesús? Luego hace una invitación: reducir lo que acumulamos para nosotros y dar ofrendas voluntarias para la misión. Presenta esas ofrendas como una devolución a Dios de lo que él nos prestó, y como una forma de cooperar con Cristo en la salvación de las personas. Esa es la idea central de hoy: invertir ahora en el banco del cielo.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "open old book on wooden desk lamp"
+      },
+      "referencia": "Consejos sobre mayordomía cristiana, cap. 10",
+      "texto_en": "Chapter ten begins on page fifty-four. It opens with a warning: The world is turning away from God's law, and the message of Revelation 14 must reach everyone. That chapter introduces three angels who fly through the midst of heaven with the everlasting gospel for every nation, tribe, tongue, and people. Faced with such a powerful message, the author asks herself an uncomfortable question: Why do so many believers live comfortably, spending on their own pleasures, while there are people who have never heard of Jesus? She then extends an invitation: to reduce what we accumulate for ourselves and to make voluntary offerings for the mission. He presents these offerings as a return to God of what He lent us, and as a way of cooperating with Christ in the salvation of people. That is the central idea today: to invest now in the bank of heaven.",
+      "texto_pt": "O capítulo dez começa na página cinquenta e quatro. Ele começa com um aviso: o mundo está se afastando da lei de Deus, e a mensagem de Apocalipse 14 precisa chegar a todos. Esse capítulo apresenta três anjos que voam pelo meio do céu com o evangelho eterno para toda nação, tribo, língua e povo. Diante de uma mensagem tão grandiosa, a autora se faz uma pergunta desconfortável: por que tantos crentes vivem tranquilos, gastando com seus próprios gostos, enquanto há pessoas que nunca ouviram falar de Jesus? Em seguida, ela faz um convite: reduzir o que acumulamos para nós mesmos e doar ofertas voluntárias para a missão. Ele apresenta essas ofertas como uma devolução a Deus do que Ele nos emprestou e como uma forma de cooperar com Cristo na salvação das pessoas. Essa é a ideia central de hoje: investir agora no banco do céu.",
+      "texto_ar": "يبدأ الفصل العاشر في الصفحة الرابعة والخمسين. يبدأ بتحذير: العالم يبتعد عن ناموس الله، ورسالة سفر الرؤيا الإصحاح الرابع عشر يجب أن تصل إلى الجميع. يقدم هذا الفصل ثلاثة ملائكة يطيرون في وسط السماء يحملون الإنجيل الأبدي لكل أمة وقبيلة ولسان وشعب. في مواجهة هذه الرسالة العظيمة، تطرح المؤلفة سؤالًا مزعجًا: لماذا يعيش الكثير من المؤمنين بهدوء، وينفقون على رغباتهم الخاصة، بينما هناك أشخاص لم يسمعوا عن يسوع أبدًا؟ ثم توجه دعوة: تقليل ما نجمعُه لأنفسنا وتقديم تبرعات طوعية للرسالة. يقدم هذه القرابين كإعادة إلى الله لما أقرضنا إياه، وكطريقة للتعاون مع المسيح في خلاص الناس. هذه هي الفكرة المركزية اليوم: الاستثمار الآن في بنك السماء.",
+      "texto_zh": "第十章从第五十四页开始。开头是一个警告：世界正在背离神的律法，启示录第十四章的信息必须传达给所有人。该章介绍了三位天使，他们飞翔在空中，向各民族、各支派、各方言和各族人传扬永恒的福音。 面对如此宏大的信息，作者不禁提出一个令人不安的问题：为什么这么多信徒过着安逸的生活，只顾满足自己的喜好，而还有人从未听闻过耶稣？然后，她发出了一项倡议：减少我们为自己积累的财富，并自愿为宣教事业奉献。 将这些奉献视为将上帝借给我们的东西归还给祂，并视为与基督合作拯救世人的一种方式。这就是今天的核心思想：现在就在天国的银行里投资。",
+      "texto_ko": "10장은 54쪽에서 시작됩니다. 이 장은 다음과 같은 경고로 시작합니다. 세상은 하나님의 율법에서 멀어지고 있으며, 요한계시록 14장의 메시지는 모든 사람에게 전해져야 합니다. 이 장은 모든 나라와 족속과 방언과 백성에게 영원한 복음을 전하기 위해 하늘 한가운데를 날아가는 세 천사를 소개합니다. 이처럼 위대한 메시지 앞에서 저자는 불편한 질문을 던집니다. 왜 그렇게 많은 신자들이 예수님에 대해 들어본 적도 없는 사람들이 있음에도 불구하고 자신의 취향에 돈을 쓰며 편안하게 살고 있을까요? 그런 다음 그녀는 우리를 위해 축적하는 것을 줄이고 선교를 위해 자발적인 헌금을 하라는 권면을 합니다. 이러한 헌물은 하나님께서 우리에게 빌려주신 것을 돌려드리는 것이며, 사람들의 구원을 위해 그리스도와 협력하는 한 가지 방법으로 제시됩니다. 그것이 오늘날의 핵심 아이디어입니다. 지금 하늘의 은행에 투자하십시오."
+    },
+    {
+      "id": "idea1",
+      "capitulo": "1. Dos lugares para guardar",
+      "texto": "Jesús lo dijo en el Sermón del Monte, en Mateo seis, versículos diecinueve al veintiuno. En paráfrasis: no acumulen tesoros en la tierra, donde la polilla y el óxido destruyen y donde los ladrones entran a robar. Acumulen tesoros en el cielo, donde nada de eso ocurre. Porque donde esté tu tesoro, allí estará también tu corazón. Fíjate en el orden de la última frase. Jesús no dice que tu tesoro va adonde está tu corazón. Dice lo contrario: tu corazón sigue a tu tesoro. Lo que haces con tu dinero termina formando lo que amas. Si todo lo que tienes está invertido aquí, tu corazón vivirá pegado a esta tierra. Si empiezas a invertir en la obra de Dios, tu corazón empezará a mirar hacia arriba. Por eso el dinero nunca es un asunto solo financiero. Es un asunto del corazón.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "moth eaten old fabric rust coins"
+      },
+      "referencia": "Mateo 6:19-21",
+      "texto_en": "Jesus said it in the Sermon on the Mount, in Matthew 6, verses 19 to 21. In other words: Do not store up for yourselves treasures on earth, where moths and vermin destroy, and where thieves break in and steal. Store up for yourselves treasures in heaven, where nothing like that happens. For where your treasure is, there your heart will be also. Notice the order of the last sentence. Jesus does not say that your treasure goes where your heart is. It says the opposite: Your heart follows your treasure. What you do with your money ends up shaping what you love. If everything you have is invested here, your heart will remain attached to this earth. If you start investing in God's work, your heart will begin to look upward. That's why money is never just a financial matter. It's a matter of the heart.",
+      "texto_pt": "Jesus disse isso no Sermão da Montanha, em Mateus 6, versículos 19 a 21. Em paráfrase: não acumulem tesouros na terra, onde a traça e a ferrugem destroem e onde os ladrões entram para roubar. Acumulem tesouros no céu, onde nada disso acontece. Pois onde estiver o seu tesouro, aí estará também o seu coração. Observe a ordem da última frase. Jesus não diz que o seu tesouro vai para onde está o seu coração. Diz o contrário: seu coração segue o seu tesouro. O que você faz com seu dinheiro acaba moldando o que você ama. Se tudo o que você tem está investido aqui, seu coração viverá preso a esta terra. Se você começar a investir na obra de Deus, seu coração começará a olhar para cima. É por isso que o dinheiro nunca é apenas uma questão financeira. É uma questão do coração.",
+      "texto_ar": "قال يسوع ذلك في الموعظة على الجبل، في إنجيل متى الإصحاح السادس، الآيات من التاسعة عشرة إلى الحادية والعشرين. بإيجاز: لا تكنزوا لأنفسكم كنوزًا على الأرض، حيث يُفسدها العث والصدأ، وحيث ينقب السارقون ويسرقون. بل اجمعوا لأنفسكم كنوزًا في السماء، حيث لا يحدث أي من ذلك. لأنه حيث يكون كنزك، هناك يكون قلبك أيضًا. لاحظ ترتيب الجملة الأخيرة. لا يقول يسوع إن كنزك يذهب إلى حيث يوجد قلبك. يقول العكس: قلبك يتبع كنزك. ما تفعله بمالك ينتهي بتشكيل ما تحبه. إذا كان كل ما لديك مستثمرًا هنا، فسيظل قلبك متعلقًا بهذه الأرض. إذا بدأت في الاستثمار في عمل الله، فسيَبْدَأُ قلبك في التطلع إلى الأعلى. لهذا السبب لا تكون الأموال أبدًا مسألة مالية فقط. إنها مسألة تتعلق بالقلب.",
+      "texto_zh": "耶稣在登山宝训中说了这句话，见《马太福音》第六章第十九至二十一节。用自己的话来说：不要在地上积攒财宝，因为地上有虫子咬，能锈坏，也有贼挖窟窿来偷。要积攒财宝在天上，天上既没有虫子，也没有锈蚀，既没有贼挖窟窿来偷。因为你的财宝在哪里，你的心也必在哪里。请注意最后一句的顺序。耶稣没有说你的财宝会跟着你的心走。 它说的是相反的话：你的心追随着你的财富。你如何处置金钱最终会塑造你所热爱的事物。如果你所拥有的一切都投资在这里，你的心就会与这片土地紧密相连。如果你开始投资于神的工作，你的心就会开始向上看。因此，金钱绝不仅仅是一个财务问题。这是一个关乎心灵的问题。",
+      "texto_ko": "예수님께서 산상수훈에서 말씀하셨습니다. 마태복음 6장 19절부터 21절입니다. 다시 말해, 좀과 녹이 해하고 도둑이 뚫고 들어와 훔치는 세상에 보물을 쌓아 두지 마십시오. 대신 하늘에 보물을 쌓아 두십시오. 거기에서는 그런 일이 일어나지 않습니다. 너희의 보물이 있는 곳에 너희의 마음도 있을 것이다. 마지막 문장의 순서를 살펴보십시오. 예수님은 여러분의 보물이 여러분의 마음이 있는 곳으로 간다고 말씀하지 않으십니다. 그것은 그 반대를 말합니다. 당신의 마음은 당신의 보물을 따릅니다. 돈으로 하는 일이 결국 여러분이 사랑하는 것을 형성합니다. 여러분이 가진 모든 것을 여기에 투자한다면, 여러분의 마음은 이 땅에 매여 살게 될 것입니다. 하나님의 사역에 투자하기 시작하면 마음이 위를 향하기 시작할 것입니다. 그래서 돈은 결코 단순히 금전적인 문제가 아닙니다. 그것은 마음의 문제입니다."
+    },
+    {
+      "id": "idea2",
+      "capitulo": "2. Lo que la polilla se come",
+      "texto": "En tiempos de Jesús, la riqueza se guardaba en telas finas, en granos y en metales. La polilla se comía la ropa cara. El óxido arruinaba los metales. Y los ladrones perforaban las paredes de barro para llevarse lo demás. Hoy tenemos otras polillas. La inflación se come los ahorros. La moda convierte en viejo lo que compramos el año pasado. Una enfermedad o una crisis puede llevarse en meses lo que juntamos en años. Y al final, nadie se lleva nada. Pablo lo recordó en primera de Timoteo seis: nada trajimos a este mundo, y sin duda nada podremos sacar. No es un mensaje pesimista. Es un mensaje realista. Todo lo que guardas solo aquí tiene fecha de vencimiento. La pregunta no es si vas a perderlo, sino cuándo. Lo único que no vence es lo que pones en las manos de Dios.",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "old empty house dust sunlight"
+      },
+      "referencia": "1 Timoteo 6:7",
+      "texto_en": "In Jesus' time, wealth was stored in fine fabrics, grains, and metals. Moths ate expensive clothes. Rust ruined metals. And thieves would break through the mud walls to steal everything else. Today, we have other kinds of moths. Inflation eats away at savings. Fashion makes what we bought last year look old. An illness or a crisis can take away in months what we have accumulated over years. And in the end, no one takes anything with them. Paul reminded us of this in 1 Timothy 6: We brought nothing into the world, and we can certainly take nothing out of it. It's not a pessimistic message. It's a realistic message. Everything you keep only here has an expiration date. The question is not whether you're going to lose it, but when. The only thing that doesn't expire is what you put in God's hands.",
+      "texto_pt": "Nos tempos de Jesus, a riqueza era armazenada em tecidos finos, grãos e metais. A traça comia as roupas caras. A ferrugem danificava os metais. E os ladrões perfuravam as paredes de barro para levar o restante. Hoje temos outras traças. A inflação devora as economias. A moda torna obsoleto o que compramos no ano passado. Uma doença ou uma crise pode levar em poucos meses o que acumulamos ao longo de anos. E, no final, ninguém leva nada. Paulo lembrou disso em 1 Timóteo 6: nada trouxemos a este mundo e, certamente, nada poderemos levar. Não é uma mensagem pessimista. É uma mensagem realista. Tudo o que você guarda apenas aqui tem prazo de validade. A questão não é se você vai perdê-lo, mas quando. A única coisa que não expira é o que você coloca nas mãos de Deus.",
+      "texto_ar": "في زمن يسوع، كان الثراء يُخزّن في الأقمشة الفاخرة والحبوب والمعادن. كانت العثة تأكل الملابس الثمينة. كان الصدأ يفسد المعادن. وكان اللصوص يثقبون الجدران الطينية لسرقة ما تبقى. اليوم لدينا أنواع أخرى من العث. التضخم يأكل المدخرات. الموضة تجعل ما اشتريناه العام الماضي قديمًا. قد يؤدي مرض أو أزمة إلى فقدان ما جمعناه على مدار سنوات في غضون أشهر. وفي النهاية، لا أحد يأخذ أي شيء معه. ذكر بولس الرسول ذلك في رسالته الأولى إلى تيموثاوس الإصحاح السادس: لم نأتِ إلى هذا العالم بشيء، ومن المؤكد أننا لن نأخذ منه شيئًا. إنها ليست رسالة متشائمة. إنها رسالة واقعية. كل ما تحتفظ به هنا فقط له تاريخ انتهاء صلاحية. السؤال ليس ما إذا كنت ستفقده، بل متى. الشيء الوحيد الذي لا ينتهي هو ما تضعه في يد الله.",
+      "texto_zh": "在耶稣的时代，财富以名贵的织物、谷物和金属的形式储存。蛀虫会蛀掉昂贵的衣物。锈蚀会毁坏金属。而小偷则会凿穿泥墙，偷走其他财物。如今，我们面临着其他形式的蛀虫。通货膨胀蚕食着我们的积蓄。时尚让去年买的东西过时。一场疾病或一场危机可能在几个月内就夺走我们多年积累的财富。 最终，谁也什么都带不走。保罗在《提摩太前书》第六章中提醒我们：我们没有带任何东西来到这个世界，当然也无法带走任何东西。这不是一个悲观的信息。这是一个现实的信息。你在这里独自珍藏的一切都有保质期。问题不在于你是否会失去它，而在于何时失去。唯一不会过期的就是你交到上帝手中的东西。",
+      "texto_ko": "예수님 시대에는 부를 고급 옷감, 곡물, 금속으로 저장했습니다. 좀벌레는 값비싼 옷을 갉아먹었습니다. 녹은 금속을 망가뜨렸습니다. 그리고 도둑들은 나머지 물건을 훔치기 위해 진흙 벽을 뚫었습니다. 오늘날 우리에게는 다른 나방들이 있습니다. 인플레이션이 저축을 잡아먹습니다. 유행은 작년에 우리가 산 것을 낡은 것으로 만들어 버립니다. 질병이나 위기는 우리가 수년에 걸쳐 모은 것을 몇 달 만에 앗아갈 수 있습니다. 그리고 결국 아무도 아무것도 가져가지 못합니다. 바울은 디모데전서 6장에서 이렇게 말했습니다. 우리가 세상에 아무것도 가지고 오지 않았으니, 아무것도 가지고 갈 수도 없습니다. 이것은 비관적인 메시지가 아닙니다. 현실적인 메시지입니다. 이곳에만 보관하는 모든 것에는 유효 기간이 있습니다. 문제는 그것을 잃을지 여부가 아니라 언제 잃을지입니다. 유효기간이 없는 유일한 것은 여러분이 하나님의 손에 맡기는 것입니다."
+    },
+    {
+      "id": "idea3",
+      "capitulo": "3. Un préstamo, no una propiedad",
+      "texto": "El capítulo recuerda algo que atraviesa todo el libro: lo que tenemos es un préstamo de Dios. Salmo veinticuatro, versículo uno, lo dice en paráfrasis: de Jehová es la tierra y todo lo que hay en ella, el mundo y los que en él habitan. Tú no eres el dueño; eres el administrador. Y eso cambia la manera de dar. Cuando das una ofrenda, no estás regalando algo tuyo a Dios. Estás devolviendo a su dueño una parte de lo que él te confió. Piensa en un gerente de banco que administra el dinero de otros. No puede usarlo como si fuera suyo. Tiene que rendir cuentas. Así somos nosotros. Jesús contó la parábola de los talentos para enseñar eso: el señor entregó sus bienes, se fue, y un día volvió a pedir cuentas. La pregunta final no será cuánto acumulaste, sino qué hiciste con lo que te prestó.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "steward ledger book old desk"
+      },
+      "referencia": "Salmo 24:1 · Mateo 25:14-19",
+      "texto_en": "The chapter reminds us of something that runs through the entire book: What we have is a loan from God. Psalm 24, verse 1, paraphrases it: The earth is the Lord's, and everything in it, the world, and all who live in it. You are not the owner; you are the steward. And that changes the way you give. When you give an offering, you are not giving something of yours to God. You are returning to its owner a portion of what he entrusted to you. Think of a bank manager who manages other people's money. He can't use it as if it were his own. He has to be accountable. That's how we are. Jesus told the parable of the talents to teach that: The master entrusted his possessions, left, and one day returned to ask for an accounting. The final question will not be how much you accumulated, but what you did with what he lent you.",
+      "texto_pt": "O capítulo lembra algo que permeia todo o livro: o que temos é um empréstimo de Deus. O Salmo 24, versículo 1, diz em paráfrase: A terra é do Senhor e tudo o que nela há, o mundo e os que nele habitam. Você não é o dono; você é o administrador. E isso muda a maneira de doar. Quando você faz uma oferta, não está dando algo seu a Deus. Você está devolvendo ao seu dono uma parte do que Ele lhe confiou. Pense em um gerente de banco que administra o dinheiro de outras pessoas. Ele não pode usá-lo como se fosse seu. Ele tem que prestar contas. É assim que somos. Jesus contou a parábola dos talentos para ensinar isso: o senhor entregou seus bens, partiu e, um dia, voltou para pedir contas. A pergunta final não será quanto você acumulou, mas o que você fez com o que lhe foi emprestado.",
+      "texto_ar": "يذكرنا هذا الفصل بشيء يمتد عبر الكتاب بأكمله: ما لدينا هو قرض من الله. المزمور الرابع والعشرون، الآية الأولى، يقوله بعبارة أخرى: للرب الأرض وملؤها، والمسكونة والساكنون فيها. أنت لست المالك؛ أنت المدير. وهذا يغير طريقة العطاء. عندما تقدم قربانًا، فأنت لا تهدي شيئًا لك إلى الله. أنت تعيد إلى مالكها جزءًا مما ائتمنك عليه. فكر في مدير بنك يدير أموال الآخرين. لا يمكنه استخدامه كما لو كان ملكًا له. عليه أن يقدم حسابًا. هكذا نحن. روى يسوع مثل المواهب ليعلمنا ذلك: أعطى السيد أمواله، ثم غادر، وفي يوم من الأيام عاد ليطلب الحساب. لن يكون السؤال الأخير هو كم جمعت، بل ماذا فعلت بما أقرضك إياه.",
+      "texto_zh": "本章提醒我们贯穿全书的一个主题：我们所拥有的一切都是上帝借给我们的。诗篇二十四篇第一节用意译的方式表达了这一点：地和其中所充满的，世界和住在其间的，都属耶和华。你不是主人，你是管家。这改变了奉献的方式。当你奉献时，你并不是将自己的东西送给上帝。你是在把祂托付给你的东西的一部分归还给祂。 想象一下，一位银行经理在管理他人的钱。他不能像对待自己的钱一样使用这些钱。他必须对此负责。我们就是这样。耶稣讲述了关于才干的比喻来教导这一点：主人交出了他的财产，然后离开了，有一天他回来要求交代。最终的问题不是你积累了多少财富，而是你如何处置他借给你的财富。",
+      "texto_ko": "이 장은 책 전체에 걸쳐 있는 한 가지 사실을 상기시킵니다. 우리가 가진 것은 하나님께서 빌려주신 것입니다. 시편 24편 1절은 다음과 같이 표현합니다. 땅과 거기에 충만한 것과 세계와 그 중에 거하는 자들이 여호와의 것이로다. 당신은 소유주가 아니라 관리자입니다. 그리고 그것은 우리가 드리는 방식을 변화시킵니다. 헌금을 할 때 여러분은 자신의 것을 하나님께 드리는 것이 아닙니다. 하나님께서 여러분에게 맡기신 것의 일부를 그분께 돌려드리는 것입니다. 다른 사람의 돈을 관리하는 은행 지점장을 떠올려 보세요. 그는 마치 자기 돈인 것처럼 그 돈을 사용할 수 없습니다. 그는 책임을 져야 합니다. 우리는 그런 존재입니다. 예수님께서는 그것을 가르치기 위해 달란트의 비유를 말씀하셨습니다. 주인이 재산을 맡기고 떠났다가 어느 날 돌아와서 그에 대한 설명을 요구하셨습니다. 최종적인 질문은 얼마나 많이 모았느냐가 아니라, 주인이 빌려준 것으로 무엇을 했느냐일 것입니다."
+    },
+    {
+      "id": "idea4",
+      "capitulo": "4. Invertir en personas",
+      "texto": "¿Cómo se deposita en el banco del cielo? Jesús lo explicó en Lucas doce, versículo treinta y tres: vendan lo que tienen, den a los necesitados, y háganse bolsas que no envejecen, un tesoro en los cielos que no se agota. El depósito se hace dando. Pero no dando al aire: dando para bendecir personas. En el capítulo diez, la inversión principal es la misión, que alguien que no conoce a Jesús lo conozca. Y Proverbios diecinueve, versículo diecisiete, añade otra cuenta: el que da al pobre le presta a Jehová, y él le devolverá su bien. Son las dos cuentas del banco del cielo: la misión y la misericordia. Lo que inviertes en un joven que estudia la Biblia, en un misionero, en una familia que pasa hambre, no se pierde. Queda registrado. Y un día verás el rendimiento, no en monedas, sino en personas salvadas. Piensa en quien te habló de Jesús a ti. Alguien invirtió tiempo, oración y recursos para que hoy estés escuchando este mensaje. Tú eres el rendimiento de la inversión de otra persona. Ahora te toca a ti hacer lo mismo por alguien más.",
+      "emocion": "calido",
+      "visual": {
+        "query": "volunteers giving food boxes smiling"
+      },
+      "referencia": "Lucas 12:33 · Proverbios 19:17",
+      "texto_en": "How do you make deposits in the bank of heaven? Jesus explained it in Luke 12, verse 33: Sell your possessions and give to the poor. Provide purses for yourselves that will not wear out, a treasure in heaven that will never be exhausted. The deposit is made by giving. But not giving to the air: giving to bless people. In chapter ten, the main investment is the mission, that someone who does not know Jesus comes to know him. And Proverbs 19:17 adds another account: Whoever gives to the poor lends to the LORD, and he will repay him for his deed. These are the two accounts in the bank of heaven: mission and mercy. What you invest in a young person who studies the Bible, in a missionary, in a family that is starving, is not lost. It is recorded. And one day you will see the return, not in coins, but in people who have been saved. Think about who told you about Jesus. Someone invested time, prayer, and resources so that you are listening to this message today. You are the return on someone else's investment. Now it's your turn to do the same for someone else.",
+      "texto_pt": "Como se faz um depósito no banco do céu? Jesus explicou isso em Lucas 12, versículo 33: \"Vendam o que vocês têm e deem aos necessitados. Preparem bolsas que não se desgastam, um tesouro nos céus que nunca acaba.\" O depósito é feito dando. Mas não dando ao vento: dando para abençoar as pessoas. No capítulo dez, o principal investimento é a missão, que alguém que não conhece Jesus venha a conhecê-lo. E Provérbios 19, versículo 17, acrescenta outra conta: Quem dá ao pobre empresta ao Senhor, e Ele lhe recompensará o bem. São as duas contas do banco do céu: a missão e a misericórdia. O que você investe em um jovem que estuda a Bíblia, em um missionário, em uma família que passa fome, não se perde. Fica registrado. E um dia você verá o retorno, não em moedas, mas em pessoas salvas. Pense na pessoa que lhe falou de Jesus. Alguém investiu tempo, oração e recursos para que você esteja ouvindo esta mensagem hoje. Você é o retorno do investimento de outra pessoa. Agora é a sua vez de fazer o mesmo por outra pessoa.",
+      "texto_ar": "كيف يتم الإيداع في بنك السماء؟ شرح يسوع ذلك في إنجيل لوقا الإصحاح الثاني عشر، الآية الثالثة والثلاثون: بيعوا ما تملكونه، وأعطوا للمحتاجين، واصنعوا لأنفسكم أكياسًا لا تبلى، كنزًا في السماوات لا ينفد. يتم الإيداع من خلال العطاء. لكن ليس العطاء في الهواء: العطاء لمباركة الناس. في الإصحاح العاشر، الاستثمار الرئيسي هو الرسالة، أن يتعرف شخص لا يعرف يسوع عليه. ويضيف سفر الأمثال التاسع عشر، الآية السابعة عشرة، حسابًا آخر: من يعطي للفقير يقرض الرب، وهو يرد له إحسانه. هذان هما الحسابان في بنك السماء: الرسالة والرحمة. ما تستثمره في شاب يدرس الكتاب المقدس، في مبشر، في عائلة تعاني من الجوع، لا يضيع. يتم تسجيله. وفي يوم من الأيام سترى العائد، ليس بالعملات المعدنية، بل بالأشخاص الذين تم إنقاذهم. فكر في الشخص الذي أخبرك عن يسوع. استثمر شخص ما وقته وصلواته وموارده حتى تتمكن اليوم من الاستماع إلى هذه الرسالة. أنت عائد استثمار شخص آخر. الآن حان دورك لفعل الشيء نفسه لشخص آخر.",
+      "texto_zh": "如何将财富存入天国的银行？耶稣在《路加福音》第十二章第三十三节中解释道：要变卖你们所有的，赒济穷人，为自己预备永不坏的钱囊，就是天上用不尽的财宝。存款是通过给予来实现的。但不是无谓地施舍：而是为了祝福他人而施舍。在第十章中，主要的投资是宣教，即让不认识耶稣的人认识祂。 箴言第十九章第十七节又提到另一个账户：怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。这是天堂银行的两个账户：宣教和怜悯。你投资在一个学习圣经的年轻人身上、一个传教士身上、一个饥饿的家庭身上，这些都不会白费。这些都会被记录下来。有一天，你将看到回报，不是以金钱的形式，而是以得救的人的形式。想想是谁向你传讲了耶稣。 有人投入了时间和精力，为你们祈祷，提供了资源，让你们今天能够听到这段信息。你是别人投资的回报。现在轮到你为其他人做同样的事情了。",
+      "texto_ko": "어떻게 하면 하늘의 은행에 예금할 수 있을까요? 예수님께서는 누가복음 12장 33절에서 이렇게 설명하셨습니다. 너희 소유를 팔아 가난한 자들에게 구제하고 낡아지지 아니하는 전대를 만들며 하늘에 둔바 다함이 없는 보물을 쌓아 두라. 예금은 베풂으로써 이루어집니다. 그러나 허공에 주는 것이 아니라 사람들을 축복하기 위해 주는 것입니다. 10장에서 주요 투자는 선교, 즉 예수를 모르는 사람이 예수를 알게 하는 것입니다. 그리고 잠언 19장 17절은 또 다른 계좌를 언급합니다. 가난한 자에게 꾸어 주는 자는 여호와께 꾸어 드리는 것이니 그가 그 선한 일을 갚아 주시리라. 이것이 바로 하늘의 은행에 있는 두 개의 계좌입니다. 선교와 자비입니다. 성경을 공부하는 청년, 선교사, 굶주리는 가족에게 투자하는 것은 헛되지 않습니다. 그것은 기록됩니다. 그리고 언젠가 여러분은 돈이 아니라 구원받은 사람들의 모습으로 그 수익을 보게 될 것입니다. 누가 당신에게 예수님에 대해 이야기했는지 생각해 보세요. 오늘 여러분이 이 메시지를 듣고 계실 수 있도록 누군가가 시간과 기도, 자원을 투자했습니다. 여러분은 다른 사람의 투자에 대한 성과입니다. 이제 여러분이 다른 사람을 위해 똑같이 할 차례입니다."
+    },
+    {
+      "id": "idea5",
+      "capitulo": "5. El hombre que vendió todo",
+      "texto": "Jesús contó una parábola muy corta en Mateo trece, versículo cuarenta y cuatro. Un hombre encuentra un tesoro escondido en un campo. Lo vuelve a esconder, y lleno de alegría va, vende todo lo que tiene y compra ese campo. Fíjate en la palabra alegría. Nadie lo obligó. No vendió todo con tristeza, como quien pierde. Vendió con gozo, como quien gana. Porque sabía que lo que recibía valía mucho más que lo que dejaba. Así se ve la generosidad cuando entendemos el valor del reino. El capítulo diez invita a reducir lo que acumulamos, pero no como un castigo. Es la decisión de alguien que descubrió dónde está el verdadero tesoro. Cuando das con alegría, no estás perdiendo. Estás cambiando monedas que se oxidan por algo que dura para siempre. Pablo lo dijo en segunda de Corintios nueve: Dios ama al dador alegre.",
+      "emocion": "narrativo",
+      "visual": {
+        "query": "treasure chest buried field sunlight"
+      },
+      "referencia": "Mateo 13:44 · 2 Corintios 9:7",
+      "texto_en": "Jesus told a very short parable in Matthew 13, verse 44. A man finds a treasure hidden in a field. He hides it again, and full of joy he goes and sells all that he has and buys that field. Notice the word joy. No one forced him. He didn't sell everything with sadness, like someone who loses. He sold with joy, like someone who wins. Because he knew that what he was receiving was worth much more than what he was leaving behind. This is what generosity looks like when we understand the value of the kingdom. Chapter ten invites us to reduce what we accumulate, but not as a punishment. It is the decision of someone who has discovered where the real treasure is. When you give with joy, you are not losing. You are exchanging coins that rust for something that lasts forever. Paul said it in 2 Corinthians 9: God loves a cheerful giver.",
+      "texto_pt": "Jesus contou uma parábola muito curta em Mateus 13, versículo 44. Um homem encontra um tesouro escondido em um campo. Ele o esconde novamente e, cheio de alegria, vai, vende tudo o que tem e compra aquele campo. Observe a palavra alegria. Ninguém o obrigou. Ele não vendeu tudo com tristeza, como quem perde. Vendeu com alegria, como quem ganha. Porque sabia que o que estava recebendo valia muito mais do que o que estava deixando. É assim que a generosidade se manifesta quando entendemos o valor do Reino. O capítulo dez nos convida a reduzir o que acumulamos, mas não como um castigo. É a decisão de alguém que descobriu onde está o verdadeiro tesouro. Quando você dá com alegria, não está perdendo. Você está trocando moedas que enferrujam por algo que dura para sempre. Paulo disse isso em 2 Coríntios 9: Deus ama o doador alegre.",
+      "texto_ar": "روى يسوع مثلًا قصيرًا جدًا في إنجيل متى الإصحاح الثالث عشر، الآية الرابعة والأربعون. وجد رجل كنزًا مدفونًا في حقل. يُخفيه مرة أخرى، ويذهب وهو ممتلئ فرحًا، ويبيع كل ما يملك ويشتري ذلك الحقل. لاحظ كلمة \"فرح\". لم يجبره أحد. لم يبع كل شيء بحزن، مثل من يخسر. بل باع بكل سرور، مثل من يكسب. لأنه كان يعلم أن ما كان يحصل عليه كان يساوي أكثر بكثير مما كان يتركه. هكذا يبدو الكرم عندما نفهم قيمة الملكوت. يدعونا الفصل العاشر إلى تقليل ما نجمع، ولكن ليس كعقاب. إنه قرار شخص اكتشف أين يوجد الكنز الحقيقي. عندما تعطي بفرح، فأنت لا تخسر. أنت تستبدل العملات التي تصدأ بشيء يدوم إلى الأبد. قال بولس الرسول في رسالة كورنثوس الثانية الإصحاح التاسع: الله يحب المعطي بفرح.",
+      "texto_zh": "耶稣在马太福音第十三章第四十四节中讲了一个非常简短的比喻。一个人在田里发现了一处藏宝。他就把那财宝藏起来，欢欢喜喜地去变卖一切所有的，买了那块田。请注意“喜乐”这个词。没有人强迫他。他不是像输家那样悲痛地变卖一切。他满心欢喜地变卖了一切，就像一个赢家。因为他知道，他所得到的比他所放弃的更有价值。 当我们理解天国的价值时，慷慨就是这样的。第十章鼓励我们减少积累的财富，但这并不是一种惩罚。这是发现真正宝藏所在之人所作出的决定。当你欢喜地给予时，你并没有损失。你是在用会生锈的钱币换取永恒的东西。保罗在哥林多后书第九章中说道：神爱喜乐的施予者。",
+      "texto_ko": "예수님께서는 마태복음 13장 44절에서 매우 짧은 비유를 말씀하셨습니다. 한 남자가 밭에 감춰진 보물을 발견합니다. 그는 그것을 다시 숨기고 기뻐하며 가서 가진 것을 다 팔아 그 밭을 삽니다. '기쁨'이라는 단어에 주목해 보세요. 아무도 그를 강요하지 않았습니다. 그는 잃는 사람처럼 슬퍼하며 모든 것을 팔지 않았습니다. 그는 이기는 사람처럼 기뻐하며 팔았습니다. 그는 자신이 얻는 것이 남기는 것보다 훨씬 더 가치가 있다는 것을 알았기 때문입니다. 이것이 바로 우리가 왕국의 가치를 이해할 때 나타나는 관대함의 모습입니다. 10장은 우리가 쌓아 두는 것을 줄이도록 권면하지만, 이는 벌이 아닙니다. 진정한 보물이 어디에 있는지 발견한 사람의 결정입니다. 기쁨으로 베풀 때, 여러분은 잃는 것이 아닙니다. 녹스는 동전을 영원히 지속되는 것으로 바꾸는 것입니다. 바울은 고린도후서 9장에서 이렇게 말했습니다. 하나님은 즐거운 마음으로 드리는 자를 사랑하신다."
+    },
+    {
+      "id": "urgencia",
+      "capitulo": "6. ¿Por qué ahora?",
+      "texto": "El título del capítulo habla de diligencia, y la invitación dice ahora. ¿Por qué tanta prisa? Porque las oportunidades tienen fecha. El mensaje de Apocalipsis catorce tiene que llegar a toda nación, y cada año hay personas que mueren sin haberlo oído. Además, nuestra vida es corta. Santiago cuatro, versículo catorce, lo dice con una imagen: nuestra vida es como neblina que aparece por un poco de tiempo y luego se desvanece. Muchos planean ser generosos algún día: cuando paguen la casa, cuando los hijos terminen de estudiar, cuando tengan más. Pero ese día no siempre llega. Y mientras tanto, la puerta de la oportunidad se va cerrando. La diligencia no es ansiedad. Es sabiduría. Es hacer hoy lo que sabes que es correcto, sin postergarlo. El mejor momento para abrir tu cuenta en el cielo no es cuando te sobre. Es ahora.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "hourglass sand falling close up"
+      },
+      "referencia": "Apocalipsis 14:6 · Santiago 4:14",
+      "texto_en": "The chapter title speaks of diligence, and the invitation says now. Why the rush? Because opportunities have a deadline. The message of Revelation 14 must reach every nation, and every year there are people who die without having heard it. Besides, our life is short. James four, verse fourteen, puts it in terms of an image: Our life is like a mist that appears for a little while and then vanishes. Many people plan to be generous someday: when they pay off their mortgage, when their children finish their education, when they have more. But that day doesn't always come. And in the meantime, the door of opportunity is closing. Diligence is not anxiety. It is wisdom. It is doing what you know is right today, without putting it off. The best time to open your account in heaven is not when you have money to spare. It's now.",
+      "texto_pt": "O título do capítulo fala de diligência, e o convite diz \"agora\". Por que tanta pressa? Porque as oportunidades têm prazo. A mensagem de Apocalipse 14 precisa chegar a todas as nações, e todos os anos há pessoas que morrem sem tê-la ouvido. Além disso, nossa vida é curta. Tiago 4, versículo 14, diz isso com uma imagem: nossa vida é como uma névoa que aparece por um tempo e depois desaparece. Muitas pessoas planejam ser generosas algum dia: quando quitarem a casa, quando os filhos terminarem os estudos, quando tiverem mais dinheiro. Mas esse dia nem sempre chega. E, enquanto isso, a porta da oportunidade vai se fechando. A diligência não é ansiedade. É sabedoria. É fazer hoje o que você sabe que é certo, sem adiar. O melhor momento para abrir sua conta no céu não é quando você tiver sobras. É agora.",
+      "texto_ar": "يتحدث عنوان الفصل عن الاجتهاد، والدعوة تقول الآن. لماذا كل هذا الاستعجال؟ لأن الفرص لها تاريخ. يجب أن تصل رسالة سفر الرؤيا الإصحاح الرابع عشر إلى كل أمة، وفي كل عام يموت أشخاص دون أن يسمعوها. بالإضافة إلى ذلك، حياتنا قصيرة. يعبّر سفر يعقوب الأصحاح الرابع، الآية الرابعة عشر، عن ذلك بصورة: حياتنا مثل الضباب الذي يظهر لفترة قصيرة ثم يتبدد. يخطط الكثيرون لأن يكونوا كرماء يومًا ما: عندما يدفعون ثمن المنزل، وعندما ينهي أطفالهم دراستهم، وعندما يكون لديهم المزيد. لكن هذا اليوم لا يأتي دائمًا. وفي هذه الأثناء، يبدأ باب الفرصة في الانغلاق. الاجتهاد ليس قلقًا. إنها الحكمة. إنها أن تفعل اليوم ما تعرف أنه صواب، دون تأجيله. أفضل وقت لفتح حسابك في السماء ليس عندما يكون لديك فائض. بل هو الآن.",
+      "texto_zh": "本章的标题提到了勤勉，而邀请函上则写着“现在”。为什么这么着急？因为机会是有时限的。启示录第十四章的信息必须传达给所有国家，每年都有人在没有听到这信息的情况下死去。此外，我们的生命很短暂。雅各书第四章第十四节用一个形象来表达这一点：我们的生命就像一阵雾气，出现一会儿，然后就消散了。 许多人计划着有一天要慷慨解囊：等他们付清房贷，等孩子们学业有成，等他们有了更多的钱。但那一天并不总是会到来。与此同时，机会之门正在渐渐关闭。勤勉不是焦虑。这是智慧。这是今天就去做你知道是正确的事情，而不拖延。在天上开设账户的最佳时机并不是当你有了多余的钱时，而是现在。",
+      "texto_ko": "이 장의 제목은 부지런함에 대해 말하고 있으며, 권면은 지금이라고 말합니다. 왜 이렇게 서두르나요? 기회에는 유효 기간이 있기 때문입니다. 요한계시록 14장의 메시지는 모든 민족에게 전해져야 하며, 매년 이 메시지를 듣지 못한 채 죽는 사람들이 있습니다. 게다가 우리의 삶은 짧습니다. 야고보서 4장 14절은 비유를 들어 이렇게 말합니다. 우리의 삶은 잠시 나타났다가 사라지는 안개와 같습니다. 많은 사람들이 언젠가, 즉 주택 대출을 다 갚고, 자녀들이 학업을 마치고, 더 많은 돈을 벌게 되면 관대해지겠다고 계획합니다. 하지만 그날은 항상 오는 것이 아닙니다. 그리고 그동안 기회의 문은 점점 닫히고 있습니다. 근면은 불안감이 아닙니다. 지혜입니다. 오늘 옳다고 생각하는 일을 미루지 않고 하는 것입니다. 하늘에 계좌를 개설하기에 가장 좋은 때는 여유가 생겼을 때가 아닙니다. 바로 지금입니다."
+    },
+    {
+      "id": "aplicacion",
+      "capitulo": "7. Aplicación: abre tu cuenta esta semana",
+      "texto": "Te propongo tres pasos concretos para esta semana. Primero: haz un inventario. Mira tu casa y tu cuenta, y pregúntate qué tienes guardado que no usas y que podría bendecir a alguien. Ropa, herramientas, libros, un aparato que sobra. Segundo: elige un proyecto misionero concreto. Puede ser en tu iglesia, la obra en una zona donde no hay presencia adventista, o un estudiante que quiere ser colportor o misionero. Pon un nombre y una cara a tu ofrenda. Tercero: define una cantidad, aunque sea pequeña, y entrégala antes del sábado, como ofrenda voluntaria, además de tu diezmo. No esperes a que te sobre. Haz el depósito primero y confía en que Dios cuidará lo demás. Y anota la fecha. Dentro de un año, mira hacia atrás y cuenta lo que Dios hizo. El que invierte en el cielo nunca termina más pobre.",
+      "emocion": "calido",
+      "visual": {
+        "query": "person writing list notebook coffee"
+      },
+      "referencia": "Lucas 12:33",
+      "texto_en": "I suggest three specific steps for this week. First: Take inventory. Look at your home and your bank account, and ask yourself what you have stored away that you don't use and that could be a blessing to someone. Clothes, tools, books, an appliance you don't need. Second: Choose a specific missionary project. It could be in your church, the work in an area where there is no Adventist presence, or a student who wants to be a colporteur or missionary. Put a name and a face to your offering. Third: Determine an amount, even if it is small, and give it before Saturday as a voluntary offering, in addition to your tithe. Don't wait until you have some left over. Make the deposit first and trust that God will take care of the rest. And write down the date. In a year's time, look back and recount what God has done. Those who invest in heaven never end up poorer.",
+      "texto_pt": "Proponho três passos concretos para esta semana. Primeiro: faça um inventário. Observe sua casa e sua conta e pergunte-se o que você tem guardado que não usa e que poderia abençoar alguém. Roupas, ferramentas, livros, um aparelho que você não usa. Segundo: escolha um projeto missionário específico. Pode ser na sua igreja, a obra em uma região onde não há presença adventista ou um estudante que queira ser colportor ou missionário. Dê um nome e um rosto à sua oferta. Terceiro: defina um valor, mesmo que seja pequeno, e entregue-o antes do sábado, como uma oferta voluntária, além do seu dízimo. Não espere até sobrar. Faça o depósito primeiro e confie que Deus cuidará do resto. E anote a data. Dentro de um ano, olhe para trás e conte o que Deus fez. Quem investe no céu nunca acaba mais pobre.",
+      "texto_ar": "أقترح عليك ثلاث خطوات محددة لهذا الأسبوع. أولاً: قومي بعمل جرد. انظري إلى منزلك وحسابك، واسألي نفسك عما لديك من أشياء مخزنة لا تستخدمينها ويمكن أن تفيد شخصًا ما. الملابس والأدوات والكتب وجهاز غير مستخدم. ثانيًا: اختر مشروعًا تبشيريًا محددًا. قد يكون في كنيستك، أو العمل في منطقة لا يوجد فيها وجود للأدفنتست، أو طالب يريد أن يكون بائعًا متجولًا أو مبشرًا. أعطِ اسمًا ووجهًا لتقديمتك. ثالثًا: حددي مبلغًا، حتى لو كان صغيرًا، وقدميه قبل يوم السبت، كقرابين طوعية، بالإضافة إلى عُشرك. لا تنتظري حتى يتبقى لديكِ. قومي بالإيداع أولاً وثقي بأن الله سيهتم بالباقي. وسجّل التاريخ. في غضون عام، انظر إلى الوراء واذكر ما فعله الله. من يستثمر في السماء لا ينتهي أبدًا وهو أفقر.",
+      "texto_zh": "我为你本周提出了三个具体步骤。第一步：清点物品。看看你的家和你的账户，问问自己，你有什么不用的东西可以用来造福他人。衣服、工具、书籍、多余的电器。第二：选择一个具体的宣教项目。这可以是你在教会里的工作，也可以是在没有基督复临会存在的地区开展的工作，还可以是一位想成为传道员或传教士的学生。 为您的奉献取一个名字，并赋予它一张面孔。第三：确定一个数额，即使很少，也要在星期六之前将其作为自愿奉献缴纳，并缴纳您的什一奉献。不要等到有余钱的时候。先奉献，然后相信上帝会照顾好其他事情。然后记下日期。一年后，回过头来，讲述上帝所做的一切。在天上投资的人永远不会变得更穷。",
+      "texto_ko": "이번 주에 실천할 구체적인 세 가지 단계를 제안합니다. 첫째, 재고 목록을 작성하세요. 집과 통장을 살펴보고, 사용하지 않지만 누군가에게 축복이 될 수 있는 것이 무엇이 있는지 스스로에게 물어보세요. 옷, 공구, 책, 필요 없는 가전제품 등일 수 있습니다. 둘째, 구체적인 선교 프로젝트를 선택하십시오. 그것은 여러분의 교회일 수도 있고, 재림교회가 없는 지역에서의 사역일 수도 있으며, 전도인이나 선교사가 되고 싶어 하는 학생일 수도 있습니다. 헌금에 이름과 얼굴을 붙이십시오. 셋째, 비록 적은 금액이라도 금액을 정하고 토요일 전에 십일조 외에 자발적인 헌금으로 바치십시오. 남는 돈이 있을 때까지 기다리지 마십시오. 먼저 헌금을 하시고 하나님께서 나머지를 돌보실 것을 신뢰하십시오. 그리고 날짜를 적어 두십시오. 1년 후, 뒤돌아보며 하나님께서 하신 일을 이야기하십시오. 천국에 투자하는 사람은 결코 가난해지지 않습니다."
+    },
+    {
+      "id": "cierre",
+      "capitulo": "Oración e invitación",
+      "texto": "Antes de terminar, piensa en estas preguntas. ¿Dónde está tu tesoro hoy? Si alguien mirara tus gastos del último mes, ¿qué diría de tu corazón? ¿Qué cosa guardas por miedo que Dios te está pidiendo soltar? Oremos. Señor, todo lo que tengo es tuyo. Perdóname por vivir como si fuera el dueño. Enséñame a guardar mi tesoro en el cielo, a invertir en personas y a dar con alegría. Que mi corazón siga a lo que vale para siempre. En el nombre de Jesús, amén. Mañana martes, a las seis de la tarde, hora de Lima, analizamos una pregunta que mucha gente se hace: ¿das para que Dios te haga rico? Y el miércoles seguimos con el capítulo diez: por qué Dios no derrama su Espíritu y qué lo está deteniendo. Suscríbete, comparte este mensaje con alguien que lo necesite y cuéntame en los comentarios: ¿cuál será tu primer depósito en el banco del cielo?",
+      "emocion": "oracion",
+      "visual": {
+        "query": "hands praying window morning light"
+      },
+      "texto_en": "Before we finish, think about these questions. Where is your treasure today? If someone looked at your spending over the past month, what would they say about your heart? What are you holding on to out of fear that God is asking you to let go of? Let us pray. Lord, everything I have is yours. Forgive me for living as if I were the owner. Teach me to store up my treasure in heaven, to invest in people, and to give with joy. May my heart pursue what is eternally valuable. In the name of Jesus, amen. Tomorrow, Tuesday, at 6:00 p.m. Lima time, we'll discuss a question that many people ask: Do you give so that God will make you rich? And on Wednesday, we'll continue with chapter ten: Why God does not pour out His Spirit and what is holding Him back. Subscribe, share this message with someone who needs it, and tell me in the comments: What will be your first deposit in the bank of heaven?",
+      "texto_pt": "Antes de terminar, pense nessas perguntas. Onde está o seu tesouro hoje? Se alguém visse suas despesas do último mês, o que diria sobre o seu coração? O que você guarda por medo que Deus está pedindo que você deixe ir? Oremos. Senhor, tudo o que tenho é Teu. Perdoa-me por viver como se eu fosse o dono. Ensina-me a guardar meu tesouro no céu, a investir nas pessoas e a doar com alegria. Que o meu coração siga o que vale para sempre. Em nome de Jesus, amém. Amanhã, terça-feira, às 18h, horário de Lima, analisaremos uma pergunta que muitas pessoas se fazem: você dá para que Deus o enriqueça? E na quarta-feira continuamos com o capítulo dez: por que Deus não derrama o Seu Espírito e o que está impedindo isso. Inscreva-se, compartilhe esta mensagem com alguém que precise dela e me conte nos comentários: qual será o seu primeiro depósito no banco do céu?",
+      "texto_ar": "قبل أن نختتم، فكر في هذه الأسئلة. أين كنزك اليوم؟ إذا نظر شخص ما إلى نفقاتك خلال الشهر الماضي، فماذا سيقول عن قلبك؟ ما الشيء الذي تحتفظ به خوفًا والذي يطلب منك الله التخلي عنه؟ لنصلّ. يا رب، كل ما أملك هو لك. سامحني لأنني أعيش كما لو كنت المالك. علّمني أن أضع كنزي في السماء، وأن أستثمر في الناس وأن أعطي بفرح. فليتبع قلبي ما هو ثمين إلى الأبد. باسم يسوع، آمين. غدًا الثلاثاء، الساعة السادسة مساءً بتوقيت ليما، سنناقش سؤالًا يطرحه الكثير من الناس: هل تعطي لكي يجعلك الله غنيًا؟ ويوم الأربعاء نتابع مع الإصحاح العاشر: لماذا لا يسكب الله روحه وما الذي يمنعه. اشترك، وشارك هذه الرسالة مع شخص يحتاجها وأخبرني في التعليقات: ما هو أول إيداع لك في بنك السماء؟",
+      "texto_zh": "在结束之前，请思考以下问题。今天你的财宝在哪里？如果有人查看你上个月的开支，他会如何评价你的内心？出于恐惧，你留下了什么东西，而上帝却要求你放下？我们来祷告。主啊，我所拥有的一切都属于你。请原谅我像主人一样生活。教导我把财宝积存在天上，投资于人，并欢喜地施舍。愿我的心追随永恒的价值。 奉耶稣的名，阿门。明天周二，利马时间下午六点，我们将探讨一个许多人都会问的问题：你是否奉献，以便上帝使你富足？周三我们将继续学习第十章：为什么上帝不倾注祂的圣灵，是什么阻碍了祂。请订阅，与需要的人分享这条信息，并在评论区告诉我：您在天国银行的首次存款将是什么？",
+      "texto_ko": "마무리하기 전에 다음 질문에 대해 생각해 보세요. 오늘날 여러분의 보물은 어디에 있습니까? 누군가가 지난달의 당신 지출 내역을 본다면, 당신의 마음에 대해 뭐라고 말할까요? 하나님께서 놓아버리라고 하시는 것인데도 두려워서 붙들고 있는 것이 무엇인가요? 기도합시다. 주님, 제가 가진 모든 것은 주님의 것입니다. 제가 주인인 것처럼 살아온 것을 용서해 주십시오. 제 보물을 하늘에 쌓고, 사람들에게 투자하며, 기쁘게 베풀 수 있도록 가르쳐 주소서. 제 마음이 영원히 가치 있는 것을 따르게 해주소서. 예수님의 이름으로 기도합니다. 아멘. 내일 화요일 오후 6시(리마 시간)에 많은 사람들이 하는 질문을 살펴보겠습니다. 하나님께서 여러분을 부자로 만드시도록 여러분은 드립니까? 그리고 수요일에는 10장을 계속해서 살펴보겠습니다. 하나님께서 왜 성령을 부어주시지 않으시고, 무엇이 그분을 막고 계시는지 알아보겠습니다. 구독하고 이 메시지를 필요로 하는 사람과 공유해 주세요. 그리고 댓글로 알려주세요. 하늘의 은행에 하시는 첫 번째 예금은 무엇이 될까요?"
+    }
   ],
-  "resumen": "Jesús enseñó a hacer tesoros en el cielo «donde ni la polilla ni el orín corrompen» (Mateo 6:19-21) dando a la misión y a los necesitados (Lucas 12:33; Proverbios 19:17). Capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia», parte 1 de 3: invertir ahora en el banco del cielo.",
-  "preguntas": [
-   "¿Qué significa hacer tesoros en el cielo?",
-   "¿Qué quiso decir Jesús con donde esté tu tesoro estará tu corazón?",
-   "¿Cómo se invierte en el banco del cielo?",
-   "¿De qué trata el capítulo 10 de Consejos sobre mayordomía cristiana?",
-   "¿Por qué dar ofrendas para la misión?"
-  ],
-  "descripcion": "¿Dónde guardas tu dinero? Jesús habló de un banco que nunca quiebra. Empezamos el capítulo 10 de «Consejos sobre mayordomía cristiana»: «Llamamiento a una mayor diligencia» (pág. 54), de Elena G. de White. Parte 1 de 3.\n\nEn este sermón: dos lugares para guardar, lo que la polilla se come, un préstamo y no una propiedad, invertir en personas, el tesoro escondido en el campo, por qué ahora y tres pasos para abrir tu cuenta en el cielo.\n\n📖 Mateo 6:19-21 · 1 Timoteo 6:7 · Salmo 24:1 · Mateo 25:14-19 · Lucas 12:33 · Proverbios 19:17 · Mateo 13:44 · 2 Corintios 9:7 · Apocalipsis 14:6 · Santiago 4:14 (citas parafraseadas; Reina-Valera 1960)\n📚 Elena G. de White, «Consejos sobre mayordomía cristiana», cap. 10: «Llamamiento a una mayor diligencia» (pág. 54), resumido.\n\n💬 ¿Cuál será tu primer depósito en el banco del cielo?\n🔔 Martes 5 de enero, 18:00 (Lima): ¿das para que Dios te haga rico?\n\nNarración con voz sintética.",
-  "tags": [
-   "tesoros en el cielo",
-   "Mateo 6:21",
-   "donde esté tu tesoro",
-   "ofrendas misioneras",
-   "mayordomía cristiana",
-   "mayordomía bíblica",
-   "consejos sobre mayordomía cristiana",
-   "Elena de White",
-   "sermón adventista",
-   "generosidad cristiana"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "MayordomíaCristiana",
-   "Biblia"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-04T23:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Introducción",
-   "texto": "Imagina que te ofrecen un banco donde tu dinero nunca se pierde. No lo toca la inflación, no lo roba nadie, no quiebra en una crisis y no se queda cuando tú te vas de este mundo. ¿Cuánto pondrías ahí? La mayoría diría: todo lo que pueda. Pues Jesús habló de ese banco. Y lo más sorprendente es que casi nadie lo usa. Guardamos en cuentas que se devalúan, en cosas que se rompen y en casas que otros heredarán. Hoy empezamos el capítulo diez de Consejos sobre mayordomía cristiana, que se titula Llamamiento a una mayor diligencia. Es un capítulo con sentido de urgencia. Elena G. de White escribe como quien ve que el tiempo se acaba y que muchos creyentes están distraídos. En este primer sermón vamos a hablar de dónde guardas tu tesoro. Quédate hasta el final, porque te voy a proponer una forma práctica de abrir tu cuenta en el banco del cielo esta misma semana.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "bank vault door gold light"
-   }
-  },
-  {
-   "id": "contexto",
-   "capitulo": "Contexto del capítulo",
-   "texto": "El capítulo diez comienza en la página cincuenta y cuatro. Abre con una advertencia: el mundo se aleja de la ley de Dios, y el mensaje de Apocalipsis catorce tiene que llegar a todos. Ese capítulo presenta a tres ángeles que vuelan por en medio del cielo con el evangelio eterno para toda nación, tribu, lengua y pueblo. Frente a ese mensaje tan grande, la autora se hace una pregunta incómoda: ¿por qué tantos creyentes viven tranquilos, gastando en sus propios gustos, mientras hay personas que nunca han oído de Jesús? Luego hace una invitación: reducir lo que acumulamos para nosotros y dar ofrendas voluntarias para la misión. Presenta esas ofrendas como una devolución a Dios de lo que él nos prestó, y como una forma de cooperar con Cristo en la salvación de las personas. Esa es la idea central de hoy: invertir ahora en el banco del cielo.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "open old book on wooden desk lamp"
-   },
-   "referencia": "Consejos sobre mayordomía cristiana, cap. 10"
-  },
-  {
-   "id": "idea1",
-   "capitulo": "1. Dos lugares para guardar",
-   "texto": "Jesús lo dijo en el Sermón del Monte, en Mateo seis, versículos diecinueve al veintiuno. En paráfrasis: no acumulen tesoros en la tierra, donde la polilla y el óxido destruyen y donde los ladrones entran a robar. Acumulen tesoros en el cielo, donde nada de eso ocurre. Porque donde esté tu tesoro, allí estará también tu corazón. Fíjate en el orden de la última frase. Jesús no dice que tu tesoro va adonde está tu corazón. Dice lo contrario: tu corazón sigue a tu tesoro. Lo que haces con tu dinero termina formando lo que amas. Si todo lo que tienes está invertido aquí, tu corazón vivirá pegado a esta tierra. Si empiezas a invertir en la obra de Dios, tu corazón empezará a mirar hacia arriba. Por eso el dinero nunca es un asunto solo financiero. Es un asunto del corazón.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "moth eaten old fabric rust coins"
-   },
-   "referencia": "Mateo 6:19-21"
-  },
-  {
-   "id": "idea2",
-   "capitulo": "2. Lo que la polilla se come",
-   "texto": "En tiempos de Jesús, la riqueza se guardaba en telas finas, en granos y en metales. La polilla se comía la ropa cara. El óxido arruinaba los metales. Y los ladrones perforaban las paredes de barro para llevarse lo demás. Hoy tenemos otras polillas. La inflación se come los ahorros. La moda convierte en viejo lo que compramos el año pasado. Una enfermedad o una crisis puede llevarse en meses lo que juntamos en años. Y al final, nadie se lleva nada. Pablo lo recordó en primera de Timoteo seis: nada trajimos a este mundo, y sin duda nada podremos sacar. No es un mensaje pesimista. Es un mensaje realista. Todo lo que guardas solo aquí tiene fecha de vencimiento. La pregunta no es si vas a perderlo, sino cuándo. Lo único que no vence es lo que pones en las manos de Dios.",
-   "emocion": "reflexivo",
-   "visual": {
-    "query": "old empty house dust sunlight"
-   },
-   "referencia": "1 Timoteo 6:7"
-  },
-  {
-   "id": "idea3",
-   "capitulo": "3. Un préstamo, no una propiedad",
-   "texto": "El capítulo recuerda algo que atraviesa todo el libro: lo que tenemos es un préstamo de Dios. Salmo veinticuatro, versículo uno, lo dice en paráfrasis: de Jehová es la tierra y todo lo que hay en ella, el mundo y los que en él habitan. Tú no eres el dueño; eres el administrador. Y eso cambia la manera de dar. Cuando das una ofrenda, no estás regalando algo tuyo a Dios. Estás devolviendo a su dueño una parte de lo que él te confió. Piensa en un gerente de banco que administra el dinero de otros. No puede usarlo como si fuera suyo. Tiene que rendir cuentas. Así somos nosotros. Jesús contó la parábola de los talentos para enseñar eso: el señor entregó sus bienes, se fue, y un día volvió a pedir cuentas. La pregunta final no será cuánto acumulaste, sino qué hiciste con lo que te prestó.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "steward ledger book old desk"
-   },
-   "referencia": "Salmo 24:1 · Mateo 25:14-19"
-  },
-  {
-   "id": "idea4",
-   "capitulo": "4. Invertir en personas",
-   "texto": "¿Cómo se deposita en el banco del cielo? Jesús lo explicó en Lucas doce, versículo treinta y tres: vendan lo que tienen, den a los necesitados, y háganse bolsas que no envejecen, un tesoro en los cielos que no se agota. El depósito se hace dando. Pero no dando al aire: dando para bendecir personas. En el capítulo diez, la inversión principal es la misión, que alguien que no conoce a Jesús lo conozca. Y Proverbios diecinueve, versículo diecisiete, añade otra cuenta: el que da al pobre le presta a Jehová, y él le devolverá su bien. Son las dos cuentas del banco del cielo: la misión y la misericordia. Lo que inviertes en un joven que estudia la Biblia, en un misionero, en una familia que pasa hambre, no se pierde. Queda registrado. Y un día verás el rendimiento, no en monedas, sino en personas salvadas. Piensa en quien te habló de Jesús a ti. Alguien invirtió tiempo, oración y recursos para que hoy estés escuchando este mensaje. Tú eres el rendimiento de la inversión de otra persona. Ahora te toca a ti hacer lo mismo por alguien más.",
-   "emocion": "calido",
-   "visual": {
-    "query": "volunteers giving food boxes smiling"
-   },
-   "referencia": "Lucas 12:33 · Proverbios 19:17"
-  },
-  {
-   "id": "idea5",
-   "capitulo": "5. El hombre que vendió todo",
-   "texto": "Jesús contó una parábola muy corta en Mateo trece, versículo cuarenta y cuatro. Un hombre encuentra un tesoro escondido en un campo. Lo vuelve a esconder, y lleno de alegría va, vende todo lo que tiene y compra ese campo. Fíjate en la palabra alegría. Nadie lo obligó. No vendió todo con tristeza, como quien pierde. Vendió con gozo, como quien gana. Porque sabía que lo que recibía valía mucho más que lo que dejaba. Así se ve la generosidad cuando entendemos el valor del reino. El capítulo diez invita a reducir lo que acumulamos, pero no como un castigo. Es la decisión de alguien que descubrió dónde está el verdadero tesoro. Cuando das con alegría, no estás perdiendo. Estás cambiando monedas que se oxidan por algo que dura para siempre. Pablo lo dijo en segunda de Corintios nueve: Dios ama al dador alegre.",
-   "emocion": "narrativo",
-   "visual": {
-    "query": "treasure chest buried field sunlight"
-   },
-   "referencia": "Mateo 13:44 · 2 Corintios 9:7"
-  },
-  {
-   "id": "urgencia",
-   "capitulo": "6. ¿Por qué ahora?",
-   "texto": "El título del capítulo habla de diligencia, y la invitación dice ahora. ¿Por qué tanta prisa? Porque las oportunidades tienen fecha. El mensaje de Apocalipsis catorce tiene que llegar a toda nación, y cada año hay personas que mueren sin haberlo oído. Además, nuestra vida es corta. Santiago cuatro, versículo catorce, lo dice con una imagen: nuestra vida es como neblina que aparece por un poco de tiempo y luego se desvanece. Muchos planean ser generosos algún día: cuando paguen la casa, cuando los hijos terminen de estudiar, cuando tengan más. Pero ese día no siempre llega. Y mientras tanto, la puerta de la oportunidad se va cerrando. La diligencia no es ansiedad. Es sabiduría. Es hacer hoy lo que sabes que es correcto, sin postergarlo. El mejor momento para abrir tu cuenta en el cielo no es cuando te sobre. Es ahora.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "hourglass sand falling close up"
-   },
-   "referencia": "Apocalipsis 14:6 · Santiago 4:14"
-  },
-  {
-   "id": "aplicacion",
-   "capitulo": "7. Aplicación: abre tu cuenta esta semana",
-   "texto": "Te propongo tres pasos concretos para esta semana. Primero: haz un inventario. Mira tu casa y tu cuenta, y pregúntate qué tienes guardado que no usas y que podría bendecir a alguien. Ropa, herramientas, libros, un aparato que sobra. Segundo: elige un proyecto misionero concreto. Puede ser en tu iglesia, la obra en una zona donde no hay presencia adventista, o un estudiante que quiere ser colportor o misionero. Pon un nombre y una cara a tu ofrenda. Tercero: define una cantidad, aunque sea pequeña, y entrégala antes del sábado, como ofrenda voluntaria, además de tu diezmo. No esperes a que te sobre. Haz el depósito primero y confía en que Dios cuidará lo demás. Y anota la fecha. Dentro de un año, mira hacia atrás y cuenta lo que Dios hizo. El que invierte en el cielo nunca termina más pobre.",
-   "emocion": "calido",
-   "visual": {
-    "query": "person writing list notebook coffee"
-   },
-   "referencia": "Lucas 12:33"
-  },
-  {
-   "id": "cierre",
-   "capitulo": "Oración e invitación",
-   "texto": "Antes de terminar, piensa en estas preguntas. ¿Dónde está tu tesoro hoy? Si alguien mirara tus gastos del último mes, ¿qué diría de tu corazón? ¿Qué cosa guardas por miedo que Dios te está pidiendo soltar? Oremos. Señor, todo lo que tengo es tuyo. Perdóname por vivir como si fuera el dueño. Enséñame a guardar mi tesoro en el cielo, a invertir en personas y a dar con alegría. Que mi corazón siga a lo que vale para siempre. En el nombre de Jesús, amén. Mañana martes, a las seis de la tarde, hora de Lima, analizamos una pregunta que mucha gente se hace: ¿das para que Dios te haga rico? Y el miércoles seguimos con el capítulo diez: por qué Dios no derrama su Espíritu y qué lo está deteniendo. Suscríbete, comparte este mensaje con alguien que lo necesite y cuéntame en los comentarios: ¿cuál será tu primer depósito en el banco del cielo?",
-   "emocion": "oracion",
-   "visual": {
-    "query": "hands praying window morning light"
-   }
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
