@@ -1,4 +1,4 @@
-# Shorts por enlazar a su video largo · 2027-01-01 · 190 pendientes
+# Shorts por enlazar a su video largo · 2027-01-01 · 191 pendientes
 
 Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Guardar. «Sugerido»: revisar que el tema coincida.
 
@@ -194,3 +194,4 @@ Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Gu
 | — | [2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑 #shorts](https://studio.youtube.com/video/fo1XQHwC9iQ/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
 | — | [¿Para qué te da Dios semilla? No es para guardarla 🌱 #shorts](https://studio.youtube.com/video/yLkuxBoXj5k/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
 | — | [Capítulo 9 en 60 segundos: ¿qué le pide Dios al fiel? ⏱️ #shorts](https://studio.youtube.com/video/6AGZCMdKh_0/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
+| — | [¿El diezmo te salva? Lo que Pablo respondió en Efesios 2 #shorts](https://studio.youtube.com/video/0ENfk6ZuNmk/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
