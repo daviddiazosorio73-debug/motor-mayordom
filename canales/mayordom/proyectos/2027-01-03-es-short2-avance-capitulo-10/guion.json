@@ -1,69 +1,107 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2027-01-03",
- "tema": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
- "miniatura": {
-  "linea1": "Capítulo 10",
-  "linea2": "",
-  "etiqueta": "MAYORDOM",
-  "imagen": "gancho"
- },
- "seo": {
-  "titulo": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳ #shorts",
-  "resumen": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio.",
-  "preguntas": [
-   "¿Cuál es el capítulo 10 de Consejos sobre mayordomía cristiana?",
-   "¿De qué trata Llamamiento a una mayor diligencia?"
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
   ],
-  "descripcion": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio. (Apocalipsis 14:6 · Filipenses 2:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
-  "tags": [
-   "consejos sobre mayordomía cristiana",
-   "capítulo 10",
-   "Elena de White",
-   "mayordomía bíblica",
-   "shorts",
-   "Biblia"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "shorts",
-   "fe"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-03T18:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto": "¿Por qué hay cristianos tan tranquilos mientras el mundo no conoce a Jesús? Esa es la pregunta del capítulo diez.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "hourglass sand on old book"
-   },
-   "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?"
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+  "miniatura": {
+    "linea1": "Capítulo 10",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
   },
-  {
-   "id": "mensaje",
-   "capitulo": "Mensaje",
-   "texto": "El capítulo diez de Consejos sobre mayordomía cristiana se titula Llamamiento a una mayor diligencia. Elena G. de White parte del mensaje de Apocalipsis catorce, que debe llegar a toda nación, y se pregunta por qué tantos creyentes gastan en sus propios gustos mientras hay personas que nunca han oído de Jesús. Esta semana veremos tres cosas. Lunes: invertir ahora en el banco del cielo. Miércoles: por qué se demora la lluvia tardía del Espíritu. Viernes: el espíritu de sacrificio y un llamado a las familias. Es un capítulo incómodo, pero necesario. Te espero el lunes a las seis de la tarde, hora de Lima.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "world map night lights"
-   },
-   "referencia": "Apocalipsis 14:6",
-   "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?"
+  "seo": {
+    "titulo": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳ #shorts",
+    "resumen": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio.",
+    "preguntas": [
+      "¿Cuál es el capítulo 10 de Consejos sobre mayordomía cristiana?",
+      "¿De qué trata Llamamiento a una mayor diligencia?"
+    ],
+    "descripcion": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio. (Apocalipsis 14:6 · Filipenses 2:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "consejos sobre mayordomía cristiana",
+      "capítulo 10",
+      "Elena de White",
+      "mayordomía bíblica",
+      "shorts",
+      "Biblia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why are some Christians so complacent? The chapter that makes people uncomfortable ⏳ #shorts",
+        "description": "Preview of Chapter 10 of \"Counsels on Stewardship\" (Ellen G. White), \"A Call for Greater Diligence\": the urgency of the mission, the bank of heaven, the latter rain, and the spirit of sacrifice. (Revelation 14:6 · Philippians 2:21, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Por que há cristãos tão tranquilos? O capítulo que incomoda ⏳ #shorts",
+        "description": "Prévia do capítulo 10 de \"Conselhos sobre mordomia cristã\" (Elena G. de White), \"Apelo a uma maior diligência\": a urgência da missão, o banco celestial, a chuva serôdia e o espírito de sacrifício. (Apocalipse 14:6 · Filipenses 2:21, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لماذا هناك مسيحيون هادئون للغاية؟ الفصل الذي يثير الانزعاج ⏳ #shorts",
+        "description": "مقتطف من الفصل العاشر من كتاب \"نصائح حول الإشراف المسيحي\" (إيلين ج. وايت)، \"دعوة إلى مزيد من الاجتهاد\": الحاجة الملحة للرسالة، وبنك السماء، والمطر المتأخر، وروح التضحية. (رؤيا يوحنا 14: 6 · فيلبي 2: 21، تفسير RVR1960) اشترك في مايور دوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "为什么有些基督徒如此平静？令人不安的一章 ⏳ #shorts",
+        "description": "《论基督徒管家职分》（怀爱伦）第 10 章“呼吁更加勤勉”的预览：传道的紧迫性、天国的银行、末雨和牺牲精神。（启示录 14:6 · 腓立比书 2:21，RVR1960 译本意译）订阅 MayorDom · 圣经管家。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "왜 이렇게 침착한 그리스도인들이 있을까요? 불편한 장 ⏳ #shorts",
+        "description": "'기독교 청지기직에 대한 권면'(엘레나 G. 화이트)의 제10장 '더 큰 부지런함을 위한 권면'의 미리보기: 선교의 긴박성, 하늘의 은행, 후기 비, 희생 정신. (요한계시록 14:6 · 빌립보서 2:21, RVR1960 의역) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Por qué hay cristianos tan tranquilos mientras el mundo no conoce a Jesús? Esa es la pregunta del capítulo diez.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hourglass sand on old book"
+      },
+      "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?",
+      "texto_en": "Why are Christians so complacent while the world does not know Jesus? That is the question of chapter ten.",
+      "texto_pt": "Por que há cristãos tão tranquilos enquanto o mundo não conhece a Jesus? Essa é a pergunta do capítulo dez.",
+      "texto_ar": "لماذا هناك مسيحيون هادئون للغاية بينما العالم لا يعرف يسوع؟ هذا هو سؤال الفصل العاشر.",
+      "texto_zh": "为什么在世人不认识耶稣的时候，基督徒却如此平静？这是第十章的问题。",
+      "texto_ko": "세상이 예수를 알지 못하는데도 왜 그리스도인들은 그렇게 평온할까요? 이것이 10장의 질문입니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "El capítulo diez de Consejos sobre mayordomía cristiana se titula Llamamiento a una mayor diligencia. Elena G. de White parte del mensaje de Apocalipsis catorce, que debe llegar a toda nación, y se pregunta por qué tantos creyentes gastan en sus propios gustos mientras hay personas que nunca han oído de Jesús. Esta semana veremos tres cosas. Lunes: invertir ahora en el banco del cielo. Miércoles: por qué se demora la lluvia tardía del Espíritu. Viernes: el espíritu de sacrificio y un llamado a las familias. Es un capítulo incómodo, pero necesario. Te espero el lunes a las seis de la tarde, hora de Lima.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "world map night lights"
+      },
+      "referencia": "Apocalipsis 14:6",
+      "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?",
+      "texto_en": "Chapter ten of Counsels on Stewardship is entitled A Call for Greater Diligence. Ellen G. White starts with the message of Revelation 14, which must reach every nation, and wonders why so many believers spend money on their own pleasures when there are people who have never heard of Jesus. This week we will look at three things. Monday: Invest now in the bank of heaven. Wednesday: Why the Latter Rain of the Spirit is delayed. Friday: The spirit of sacrifice and a call to families. It's an uncomfortable chapter, but a necessary one. I'll be waiting for you on Monday at 6:00 p.m., Lima time.",
+      "texto_pt": "O capítulo dez de Conselhos sobre mordomia cristã é intitulado Apelo a uma maior diligência. Ellen G. White parte da mensagem de Apocalipse 14, que deve alcançar todas as nações, e se pergunta por que tantos crentes gastam com seus próprios prazeres, enquanto há pessoas que nunca ouviram falar de Jesus. Esta semana veremos três coisas. Segunda-feira: investir agora no banco do céu. Quarta-feira: por que a chuva serôdia do Espírito está demorando. Sexta-feira: o espírito de sacrifício e um apelo às famílias. É um capítulo desconfortável, mas necessário. Espero por você na segunda-feira às 18h, horário de Lima.",
+      "texto_ar": "الفصل العاشر من كتاب \"نصائح حول الإشراف المسيحي\" بعنوان \"دعوة إلى مزيد من الاجتهاد\". تنطلق إيلين جي. وايت من رسالة سفر الرؤيا الإصحاح الرابع عشر، التي يجب أن تصل إلى كل أمة، وتتساءل لماذا ينفق الكثير من المؤمنين على أهوائهم الخاصة بينما هناك أشخاص لم يسمعوا عن يسوع أبدًا. هذا الأسبوع سنرى ثلاثة أمور. الاثنين: الاستثمار الآن في بنك السماء. الأربعاء: لماذا يتأخر المطر المتأخر للروح القدس. الجمعة: روح التضحية ودعوة للعائلات. إنه فصل غير مريح، ولكنه ضروري. سأنتظرك يوم الاثنين الساعة السادسة مساءً بتوقيت ليما.",
+      "texto_zh": "《基督徒管家职责的忠告》第十章的标题是《呼吁更加勤勉》。怀爱伦从《启示录》第十四章的信息入手，该信息必须传达给所有国家，她不禁想知道，为什么这么多信徒只顾满足自己的喜好，而还有人从未听说过耶稣。本周我们将看到三件事。周一：现在就在天国的银行里投资。星期三：为什么圣灵的末雨迟迟不至。 周五：牺牲精神与对家庭的呼吁。这是一个令人不适但又必不可少的章节。我会在周一下午6点（利马时间）等你。",
+      "texto_ko": "기독교 청지기 직분에 대한 조언의 10장 제목은 더 큰 부지런함을 위한 호소입니다. 엘레나 G. 화이트는 모든 민족에게 전해져야 하는 요한계시록 14장의 메시지를 바탕으로, 예수님에 대해 들어본 적이 없는 사람들이 있음에도 불구하고 왜 그렇게 많은 신자들이 자신의 취향을 위해 돈을 쓰는지 의문을 제기합니다. 이번 주에는 세 가지를 살펴보겠습니다. 월요일: 지금 하늘의 은행에 투자하십시오. 수요일: 성령의 늦은 비가 지연되는 이유. 금요일: 희생 정신과 가족에 대한 호소. 불편하지만 꼭 필요한 장입니다. 월요일 오후 6시(리마 시간)에 뵙겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
