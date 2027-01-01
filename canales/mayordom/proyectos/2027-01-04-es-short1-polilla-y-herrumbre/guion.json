@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-04",
+ "tema": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+ "miniatura": {
+  "linea1": "3 ladrones",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛 #shorts",
+  "resumen": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece.",
+  "preguntas": [
+   "¿Qué significa la polilla y el orín en Mateo 6?",
+   "¿Cómo hacer tesoros en el cielo?"
+  ],
+  "descripcion": "Jesús advirtió que los tesoros de la tierra los destruyen la polilla, el orín y los ladrones (Mateo 6:19-20); solo lo que se invierte en el cielo permanece. (Mateo 6:19-20 · 1 Timoteo 6:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "tesoros en el cielo",
+   "Mateo 6:19",
+   "inflación y fe",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-04T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Jesús nombró tres ladrones que se llevan tu dinero. Y los tres siguen trabajando hoy.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "moth on old fabric close up"
+   },
+   "texto_pantalla": "3 ladrones de tu dinero"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "En Mateo seis, diecinueve, Jesús dijo: no acumulen tesoros en la tierra, donde la polilla y el óxido destruyen, y donde los ladrones entran y roban. En su tiempo la riqueza se guardaba en telas, metales y graneros. Hoy los ladrones tienen otros nombres. La inflación se come tus ahorros. La moda vuelve viejo lo que compraste ayer. Una crisis se lleva en meses lo que juntaste en años. Y al final, como dice Pablo, nada podremos sacar de este mundo. Pero Jesús dio una salida: hagan tesoros en el cielo, donde ningún ladrón llega. Lo que das para la misión y para los necesitados no se pierde. Hoy, a las seis de la tarde, hora de Lima, te explico cómo se deposita en ese banco.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "rusty coins old wooden box"
+   },
+   "referencia": "Mateo 6:19-20",
+   "texto_pantalla": "3 ladrones de tu dinero"
+  }
+ ]
+}

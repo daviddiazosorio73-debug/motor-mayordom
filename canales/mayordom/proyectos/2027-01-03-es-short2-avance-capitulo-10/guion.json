@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-03",
+ "tema": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+ "miniatura": {
+  "linea1": "Capítulo 10",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳ #shorts",
+  "resumen": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio.",
+  "preguntas": [
+   "¿Cuál es el capítulo 10 de Consejos sobre mayordomía cristiana?",
+   "¿De qué trata Llamamiento a una mayor diligencia?"
+  ],
+  "descripcion": "Avance del capítulo 10 de «Consejos sobre mayordomía cristiana» (Elena G. de White), «Llamamiento a una mayor diligencia»: urgencia de la misión, el banco del cielo, la lluvia tardía y el espíritu de sacrificio. (Apocalipsis 14:6 · Filipenses 2:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "consejos sobre mayordomía cristiana",
+   "capítulo 10",
+   "Elena de White",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-03T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "¿Por qué hay cristianos tan tranquilos mientras el mundo no conoce a Jesús? Esa es la pregunta del capítulo diez.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "hourglass sand on old book"
+   },
+   "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "El capítulo diez de Consejos sobre mayordomía cristiana se titula Llamamiento a una mayor diligencia. Elena G. de White parte del mensaje de Apocalipsis catorce, que debe llegar a toda nación, y se pregunta por qué tantos creyentes gastan en sus propios gustos mientras hay personas que nunca han oído de Jesús. Esta semana veremos tres cosas. Lunes: invertir ahora en el banco del cielo. Miércoles: por qué se demora la lluvia tardía del Espíritu. Viernes: el espíritu de sacrificio y un llamado a las familias. Es un capítulo incómodo, pero necesario. Te espero el lunes a las seis de la tarde, hora de Lima.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "world map night lights"
+   },
+   "referencia": "Apocalipsis 14:6",
+   "texto_pantalla": "Capítulo 10: ¿por qué tan tranquilos?"
+  }
+ ]
+}

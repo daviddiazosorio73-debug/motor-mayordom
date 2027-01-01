@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-09",
+ "tema": "¿Iglesia sin templo? Una pareja con un taller y una casa abierta 🏡",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-08-es-sermon-ser-cristiano-es-ser-como-cristo",
+ "miniatura": {
+  "linea1": "Una casa abierta",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Iglesia sin templo? Una pareja con un taller y una casa abierta 🏡 #shorts",
+  "resumen": "Aquila y Priscila, fabricantes de tiendas, enseñaron a Apolos (Hechos 18:26) y tenían una iglesia en su casa (Romanos 16:3-5).",
+  "preguntas": [
+   "¿Quiénes fueron Aquila y Priscila?",
+   "¿Qué es una iglesia en casa en la Biblia?"
+  ],
+  "descripcion": "Aquila y Priscila, fabricantes de tiendas, enseñaron a Apolos (Hechos 18:26) y tenían una iglesia en su casa (Romanos 16:3-5). (Hechos 18:2-3, 26 · Romanos 16:3-5, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Aquila y Priscila",
+   "iglesia en casa",
+   "familia misionera",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-09T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "No eran pastores ni tenían un templo. Pero una iglesia entera se reunía en su casa.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "open front door warm light home"
+   },
+   "texto_pantalla": "Sin templo, con iglesia"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Aquila y Priscila eran un matrimonio que fabricaba tiendas, como Pablo, según Hechos dieciocho. No eran pastores. Eran trabajadores. Pero pusieron su oficio y su casa al servicio de Dios. Expulsados de Roma, llegaron a Corinto, y luego fueron con Pablo a Éfeso. En Éfeso le explicaron con más exactitud el camino de Dios a Apolos, un gran predicador. Y Pablo, en Romanos dieciséis, saluda a la iglesia que se reunía en su casa. Una pareja, un negocio, una sala abierta. No necesitas dejar tu trabajo para servir a Dios. Necesitas poner tu trabajo y tu casa a su servicio. ¿Y si este año abres tu sala para un estudio bíblico? Mira el sermón de ayer: ser cristiano es ser como Cristo.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "small group bible study living room"
+   },
+   "referencia": "Romanos 16:3-5",
+   "texto_pantalla": "Sin templo, con iglesia"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-07",
+ "tema": "¿Dios o tu familia? Jesús dijo algo que incomoda a muchos 👨‍👩‍👧",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-07-es-analisis-primero-mi-familia-o-dios",
+ "miniatura": {
+  "linea1": "¿Dios o familia?",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Dios o tu familia? Jesús dijo algo que incomoda a muchos 👨‍👩‍👧 #shorts",
+  "resumen": "Jesús dijo: «el que ama a padre o madre más que a mí, no es digno de mí» (Mateo 10:37); no pide amar menos a la familia, sino amarle a él más.",
+  "preguntas": [
+   "¿Qué significa Mateo 10:37?",
+   "¿Primero Dios o la familia?"
+  ],
+  "descripcion": "Jesús dijo: «el que ama a padre o madre más que a mí, no es digno de mí» (Mateo 10:37); no pide amar menos a la familia, sino amarle a él más. (Mateo 10:37, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Mateo 10:37",
+   "familia cristiana",
+   "primero Dios",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-07T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Primero mi familia, después Dios. Suena bien. Pero Jesús dijo algo que no encaja con esa frase.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "family silhouette sunset"
+   },
+   "texto_pantalla": "¿Primero mi familia?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "En Mateo diez, treinta y siete, Jesús dijo, en paráfrasis: el que ama a padre o madre más que a mí, no es digno de mí; y el que ama a hijo o hija más que a mí, no es digno de mí. Fuerte, ¿verdad? Pero fíjate: Jesús no te pide amar menos a tu familia. Te pide amarlo a él más. Y cuando Cristo está primero, tu familia recibe más, no menos: un padre más paciente, una esposa más amada, hijos con raíces firmes. El problema no es amar a la familia. Es ponerla en el lugar de Dios. El orden bíblico lo dijo Josué: yo y mi casa serviremos a Jehová. Hoy, a las seis de la tarde, hora de Lima, analizamos la frase primero mi familia.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "family walking together field"
+   },
+   "referencia": "Mateo 10:37",
+   "texto_pantalla": "¿Primero mi familia?"
+  }
+ ]
+}

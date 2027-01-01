@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-05",
+ "tema": "¿Se puede pagar un milagro? Un hombre lo intentó con Pedro 😳",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-05-es-analisis-das-para-que-dios-te-haga-rico",
+ "miniatura": {
+  "linea1": "Quiso comprarlo",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Se puede pagar un milagro? Un hombre lo intentó con Pedro 😳 #shorts",
+  "resumen": "Simón el mago ofreció dinero para obtener el don de Dios y Pedro lo reprendió: el don de Dios no se obtiene con dinero (Hechos 8:18-21).",
+  "preguntas": [
+   "¿Quién fue Simón el mago?",
+   "¿Se pueden comprar los milagros de Dios?"
+  ],
+  "descripcion": "Simón el mago ofreció dinero para obtener el don de Dios y Pedro lo reprendió: el don de Dios no se obtiene con dinero (Hechos 8:18-21). (Hechos 8:18-21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Simón el mago",
+   "Hechos 8",
+   "ofrendas",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-05T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Un hombre le ofreció dinero a Pedro a cambio de poder espiritual. La respuesta fue durísima.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "coins offered on open palm dark"
+   },
+   "texto_pantalla": "¿Se compra un milagro?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "En Hechos ocho, Simón el mago vio que por medio de los apóstoles se daba el Espíritu Santo, y les ofreció dinero para tener ese poder. Pedro le respondió, en paráfrasis: tu dinero perezca contigo, porque has pensado que el don de Dios se obtiene con dinero; tu corazón no es recto delante de Dios. Hoy se escucha algo parecido: da esta cantidad y Dios hará tu milagro. Pero la gracia de Dios no tiene precio, porque Cristo ya la pagó. Damos por gratitud, para la misión y para los que sufren, no para comprar favores. Dios no es una máquina donde metes una moneda y sale un milagro. Es un Padre. Hoy, a las seis de la tarde, hora de Lima, te explico cómo distinguir una ofrenda bíblica de un negocio.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "sunlight through clouds rays"
+   },
+   "referencia": "Hechos 8:20",
+   "texto_pantalla": "¿Se compra un milagro?"
+  }
+ ]
+}

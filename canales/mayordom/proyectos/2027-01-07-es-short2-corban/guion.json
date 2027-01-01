@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-07",
+ "tema": "«Es ofrenda»: el truco para no ayudar a los padres que Jesús expuso 🙅",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-07-es-analisis-primero-mi-familia-o-dios",
+ "miniatura": {
+  "linea1": "El truco del Corbán",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "«Es ofrenda»: el truco para no ayudar a los padres que Jesús expuso 🙅 #shorts",
+  "resumen": "Jesús condenó el Corbán: declarar bienes como ofrenda para no ayudar a los padres invalidaba el mandamiento de honrarlos (Marcos 7:9-13).",
+  "preguntas": [
+   "¿Qué es el Corbán en la Biblia?",
+   "¿Qué dice Marcos 7:11?"
+  ],
+  "descripcion": "Jesús condenó el Corbán: declarar bienes como ofrenda para no ayudar a los padres invalidaba el mandamiento de honrarlos (Marcos 7:9-13). (Marcos 7:9-13, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Corbán",
+   "Marcos 7",
+   "honra a tus padres",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-07T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Había un truco religioso para no mantener a tus padres ancianos. Jesús lo denunció con nombre propio.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "elderly parents sitting alone window"
+   },
+   "texto_pantalla": "El truco del Corbán"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "En Marcos siete, Jesús habló de una costumbre llamada Corbán, que significa ofrenda. Algunos declaraban sus bienes como ofrenda dedicada a Dios, y con eso quedaban libres de ayudar a sus padres ancianos. Jesús les dijo, en paráfrasis: ustedes invalidan el mandamiento de Dios por su tradición, porque Moisés dijo honra a tu padre y a tu madre. Dios no acepta una ofrenda que se toma del pan de tus padres. Y Pablo lo confirmó: el que no provee para los suyos ha negado la fe. La verdadera devoción a Dios nunca te hace peor hijo ni peor padre. Te hace mejor. Pero tampoco se vale lo contrario: usar a la familia como excusa para darle a Dios las sobras. Hoy, a las seis de la tarde, hora de Lima, te explico el equilibrio.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "hands holding elderly hands"
+   },
+   "referencia": "Marcos 7:9-13 · 1 Timoteo 5:8",
+   "texto_pantalla": "El truco del Corbán"
+  }
+ ]
+}

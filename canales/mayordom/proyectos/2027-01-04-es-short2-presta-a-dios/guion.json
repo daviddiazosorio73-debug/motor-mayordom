@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-04",
+ "tema": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+ "miniatura": {
+  "linea1": "Prestarle a Dios",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝 #shorts",
+  "resumen": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien.",
+  "preguntas": [
+   "¿Qué significa Proverbios 19:17?",
+   "¿Se le puede prestar a Dios?"
+  ],
+  "descripcion": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien. (Proverbios 19:17, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Proverbios 19:17",
+   "dar al pobre",
+   "generosidad",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-04T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "¿Sabías que la Biblia dice que puedes prestarle a Dios? Y él promete devolverlo.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "hands giving bread to person"
+   },
+   "texto_pantalla": "¿Prestarle a Dios?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Proverbios diecinueve, diecisiete, dice en paráfrasis: el que da al pobre le presta a Jehová, y él le devolverá su bien. Piénsalo. El dueño de todo el universo se pone como deudor del que ayuda a un necesitado. Cuando das un plato de comida, pagas una medicina o apoyas a alguien que no puede devolverte nada, Dios toma esa deuda como suya. Y Dios no queda mal con nadie. No promete devolverlo siempre en dinero. Lo devuelve en paz, en provisión, en gozo, y un día en la eternidad. Es la cuenta más segura del banco del cielo: la misericordia. ¿A quién le puedes prestar esta semana a nombre de Dios? Hoy a las seis de la tarde, hora de Lima, hablamos del banco que nunca quiebra.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "warm meal shared table community"
+   },
+   "referencia": "Proverbios 19:17",
+   "texto_pantalla": "¿Prestarle a Dios?"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-05",
+ "tema": "«Siembra mil y recibe cien mil». Lee el versículo completo 👀",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-05-es-analisis-das-para-que-dios-te-haga-rico",
+ "miniatura": {
+  "linea1": "¿Das para recibir?",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "«Siembra mil y recibe cien mil». Lee el versículo completo 👀 #shorts",
+  "resumen": "Lucas 6:38 («dad, y se os dará») está en un pasaje donde Jesús enseña a prestar sin esperar nada a cambio (Lucas 6:35).",
+  "preguntas": [
+   "¿Qué significa Lucas 6:38?",
+   "¿Es bíblico sembrar para recibir dinero?"
+  ],
+  "descripcion": "Lucas 6:38 («dad, y se os dará») está en un pasaje donde Jesús enseña a prestar sin esperar nada a cambio (Lucas 6:35). (Lucas 6:35-38, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Lucas 6:38",
+   "siembra de fe",
+   "teología de la prosperidad",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-05T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Siembra mil y recibe cien mil, dicen. Usan Lucas seis, treinta y ocho. Pero lee lo que dice tres versículos antes.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "money seed in hand soil"
+   },
+   "texto_pantalla": "Siembra mil, recibe cien mil"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Lucas seis, treinta y ocho, dice: den, y se les dará, una medida buena, apretada y rebosante. Es una promesa real. Pero mira el versículo treinta y cinco, en el mismo discurso: amen a sus enemigos, hagan bien y presten sin esperar nada a cambio. Jesús estaba enseñando a dar sin esperar retorno. Y la medida de la que habla incluye el perdón y la misericordia, no solo el dinero. Usar este versículo para prometer ganancias seguras es leerlo al revés. Dios sí bendice al generoso, pero la bendición es consecuencia, no el motivo. Cuando das para recibir, ya no estás dando: estás negociando. Hoy, a las seis de la tarde, hora de Lima, analizamos la siembra de fe con la Biblia abierta.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "open bible gospel of luke"
+   },
+   "referencia": "Lucas 6:35-38",
+   "texto_pantalla": "Siembra mil, recibe cien mil"
+  }
+ ]
+}

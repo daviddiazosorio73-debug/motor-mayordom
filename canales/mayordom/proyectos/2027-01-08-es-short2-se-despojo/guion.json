@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-08",
+ "tema": "Lo tenía todo… y decidió soltarlo. Por ti ✝️",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-08-es-sermon-ser-cristiano-es-ser-como-cristo",
+ "miniatura": {
+  "linea1": "Se despojó",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "Lo tenía todo… y decidió soltarlo. Por ti ✝️ #shorts",
+  "resumen": "Filipenses 2:5-8 presenta a Cristo, que siendo igual a Dios se despojó a sí mismo y fue obediente hasta la muerte de cruz, como modelo de actitud para el cristiano.",
+  "preguntas": [
+   "¿Qué significa que Cristo se despojó a sí mismo?",
+   "¿Qué dice Filipenses 2:5-8?"
+  ],
+  "descripcion": "Filipenses 2:5-8 presenta a Cristo, que siendo igual a Dios se despojó a sí mismo y fue obediente hasta la muerte de cruz, como modelo de actitud para el cristiano. (Filipenses 2:5-8, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Filipenses 2:7",
+   "humildad de Cristo",
+   "espíritu de sacrificio",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-08T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Tenía un trono y eligió una cruz. Y la Biblia dice que esa actitud debe ser la tuya.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "empty throne golden light"
+   },
+   "texto_pantalla": "Tenía todo y lo soltó"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Filipenses dos, del cinco al ocho, dice en paráfrasis: tengan la misma actitud que hubo en Cristo Jesús, quien, siendo en forma de Dios, no se aferró a ser igual a Dios, sino que se despojó a sí mismo, tomó forma de siervo, y se humilló hasta la muerte, y muerte de cruz. Cristo tenía gloria y tomó humildad. Tenía todo y lo soltó. Pero Pablo no lo escribió solo para admirarlo. Empieza diciendo: tengan esa misma actitud. Ser cristiano es ser como Cristo. Eso toca tu tiempo, tu dinero y tus planes. ¿Qué te está pidiendo Dios que sueltes para que otros lo conozcan? Hoy, a las seis de la tarde, hora de Lima, hablamos del espíritu de sacrificio.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "cross on hill sunrise"
+   },
+   "referencia": "Filipenses 2:5-8",
+   "texto_pantalla": "Tenía todo y lo soltó"
+  }
+ ]
+}

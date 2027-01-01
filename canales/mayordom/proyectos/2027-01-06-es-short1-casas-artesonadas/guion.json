@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-06",
+ "tema": "¿Casas bonitas y la casa de Dios en ruinas? Dios preguntó 🏠",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-06-es-sermon-por-que-no-llega-la-lluvia",
+ "miniatura": {
+  "linea1": "Casas bonitas",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Casas bonitas y la casa de Dios en ruinas? Dios preguntó 🏠 #shorts",
+  "resumen": "En Hageo 1:4 Dios preguntó al pueblo si era tiempo de vivir en casas artesonadas mientras su casa estaba desierta.",
+  "preguntas": [
+   "¿Qué significa Hageo 1:4?",
+   "¿Qué son las casas artesonadas?"
+  ],
+  "descripcion": "En Hageo 1:4 Dios preguntó al pueblo si era tiempo de vivir en casas artesonadas mientras su casa estaba desierta. (Hageo 1:2-4, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Hageo 1:4",
+   "casas artesonadas",
+   "prioridades cristianas",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-06T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Dios le hizo a su pueblo una pregunta sobre sus casas. Y todavía nos la hace.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "elegant wooden paneled house interior"
+   },
+   "texto_pantalla": "Casas bonitas, templo en ruinas"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "En Hageo uno, el pueblo había vuelto del exilio. Empezaron a reconstruir el templo, se desanimaron y lo dejaron a medias. Mientras tanto, cada uno terminó y decoró su propia casa. Y decían: todavía no es tiempo de reconstruir la casa de Dios. Entonces Dios preguntó, en paráfrasis: ¿es tiempo para ustedes de vivir en casas artesonadas, mientras esta casa está desierta? Artesonadas significa con paneles de madera fina, lo más elegante de la época. No era pecado tener una casa bonita. El problema era el orden. Para lo suyo, siempre había tiempo. Para lo de Dios, todavía no. ¿Te suena? Hoy, a las seis de la tarde, hora de Lima, hablamos de lo que detiene la lluvia del Espíritu.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "ruined stone temple ancient"
+   },
+   "referencia": "Hageo 1:4",
+   "texto_pantalla": "Casas bonitas, templo en ruinas"
+  }
+ ]
+}

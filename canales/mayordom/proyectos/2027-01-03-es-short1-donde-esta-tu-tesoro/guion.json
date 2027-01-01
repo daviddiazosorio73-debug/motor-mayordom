@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-03",
+ "tema": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+ "miniatura": {
+  "linea1": "Tu corazón sigue",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳 #shorts",
+  "resumen": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21).",
+  "preguntas": [
+   "¿Qué significa donde esté tu tesoro estará tu corazón?",
+   "¿Qué dice Mateo 6:21?"
+  ],
+  "descripcion": "Jesús enseñó que el corazón sigue al tesoro: «donde esté vuestro tesoro, allí estará también vuestro corazón» (Mateo 6:21). (Mateo 6:21, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Mateo 6:21",
+   "tesoro en el cielo",
+   "dinero y fe",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-03T12:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "¿Quieres saber qué ama tu corazón? No mires tus oraciones. Mira tus gastos del último mes.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "bank statement phone close up"
+   },
+   "texto_pantalla": "¿Dónde está tu corazón?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Jesús lo dijo en Mateo seis, veintiuno: donde esté tu tesoro, allí estará también tu corazón. Fíjate en el orden. No dice que tu dinero va adonde está tu corazón. Dice lo contrario: tu corazón sigue a tu dinero. Lo que haces con lo que ganas termina formando lo que amas. Si todo se va en ti, tu corazón se queda pegado a esta tierra. Si empiezas a invertir en la obra de Dios y en los que sufren, tu corazón empieza a mirar hacia arriba. Por eso el dinero nunca es solo dinero. Es un termómetro del alma. ¿Quieres un corazón para Dios? Empieza por donde pones tu tesoro. El lunes, a las seis de la tarde, hora de Lima, te hablo del banco que nunca quiebra.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "gold coins on bible soft light"
+   },
+   "referencia": "Mateo 6:21",
+   "texto_pantalla": "¿Dónde está tu corazón?"
+  }
+ ]
+}

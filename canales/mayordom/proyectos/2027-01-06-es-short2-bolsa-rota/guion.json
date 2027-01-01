@@ -1,0 +1,69 @@
+{
+ "lang": "es",
+ "tipo": "short",
+ "fecha": "2027-01-06",
+ "tema": "¿Ganas más y te alcanza menos? La Biblia lo describió hace 2500 años 💸",
+ "version_biblica": "RVR1960",
+ "color_marca": [
+  212,
+  168,
+  83
+ ],
+ "contenido_sintetico": true,
+ "largo_relacionado": "2027-01-06-es-sermon-por-que-no-llega-la-lluvia",
+ "miniatura": {
+  "linea1": "Bolsa rota",
+  "linea2": "",
+  "etiqueta": "MAYORDOM",
+  "imagen": "gancho"
+ },
+ "seo": {
+  "titulo": "¿Ganas más y te alcanza menos? La Biblia lo describió hace 2500 años 💸 #shorts",
+  "resumen": "Hageo 1:6 describe a quien recibe su salario «en saco roto» cuando el pueblo descuidaba la casa de Dios (Hageo 1:9).",
+  "preguntas": [
+   "¿Qué significa salario en bolsa rota?",
+   "¿Qué dice Hageo 1:6?"
+  ],
+  "descripcion": "Hageo 1:6 describe a quien recibe su salario «en saco roto» cuando el pueblo descuidaba la casa de Dios (Hageo 1:9). (Hageo 1:6-9, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+  "tags": [
+   "Hageo 1:6",
+   "bolsa rota",
+   "finanzas y fe",
+   "mayordomía bíblica",
+   "shorts",
+   "Biblia"
+  ],
+  "hashtags": [
+   "MayordomíaBíblica",
+   "shorts",
+   "fe"
+  ],
+  "privacidad": "private",
+  "publicar_en": "2027-01-06T18:00:00Z",
+  "lista_id": null,
+  "localizaciones": {}
+ },
+ "escenas": [
+  {
+   "id": "gancho",
+   "capitulo": "Inicio",
+   "texto": "Trabajas más, ganas más, y aun así el dinero no alcanza. Un profeta lo describió hace dos mil quinientos años.",
+   "emocion": "gancho",
+   "visual": {
+    "query": "coins falling through torn bag"
+   },
+   "texto_pantalla": "¿Tu dinero en bolsa rota?"
+  },
+  {
+   "id": "mensaje",
+   "capitulo": "Mensaje",
+   "texto": "Hageo uno, seis, dice en paráfrasis: siembran mucho y recogen poco, comen y no se sacian, beben y no quedan satisfechos, se visten y no se calientan, y el que trabaja recibe su salario en una bolsa rota. ¿Por qué? Dios lo explica en el versículo nueve: porque mi casa está desierta, y cada uno corre a su propia casa. No es una amenaza mágica. Es un principio. Cuando todo gira alrededor de lo mío, nada alcanza, porque el corazón nunca se llena con lo que acumula. Y cuando el pueblo puso a Dios primero, Dios despertó su espíritu y trabajaron juntos en su casa. La solución no fue ganar más. Fue cambiar el orden. Hoy, a las seis de la tarde, hora de Lima, lo vemos completo.",
+   "emocion": "enfasis",
+   "visual": {
+    "query": "empty wallet table evening"
+   },
+   "referencia": "Hageo 1:6",
+   "texto_pantalla": "¿Tu dinero en bolsa rota?"
+  }
+ ]
+}
