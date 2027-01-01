@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "¿El diezmo te salva? Efesios 2:8-9",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/swGwLD0EkNo",
+  "largo_relacionado": "2027-01-01-es-sermon-primicias-del-ano",
+  "miniatura": {
+    "linea1": "¿EL DIEZMO",
+    "linea2": "TE SALVA?",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿El diezmo te salva? Lo que Pablo respondió en Efesios 2 #shorts",
+    "resumen": "En Efesios 2:8-9, Pablo enseña que somos salvos por gracia, por medio de la fe, y que no es por obras, para que nadie se gloríe. El diezmo no compra la salvación: es una respuesta de gratitud de quien ya fue salvado, y 2 Corintios 9:7 recuerda que Dios ama al dador alegre.",
+    "preguntas": [
+      "¿El diezmo da salvación?",
+      "¿Qué dice Efesios 2:8-9?",
+      "¿Por qué diezmar si la salvación es por gracia?",
+      "¿Qué significa que Dios ama al dador alegre?"
+    ],
+    "descripcion": "En resumen: En Efesios 2:8-9, Pablo enseña que somos salvos por gracia, por medio de la fe, y que no es por obras, para que nadie se gloríe. El diezmo no compra la salvación: es una respuesta de gratitud de quien ya fue salvado, y 2 Corintios 9:7 recuerda que Dios ama al dador alegre. (Efesios 2:8-9 y 2 Corintios 9:7, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética.",
+    "tags": [
+      "diezmo",
+      "salvación por gracia",
+      "Efesios 2:8-9",
+      "2 Corintios 9:7",
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "Biblia",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "diezmo"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Si no diezmas, ¿te pierdes? Y si diezmas fielmente, ¿ya estás salvado?",
+      "texto_pantalla": "¿EL DIEZMO TE SALVA?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "offering envelope on open bible warm light"
+      }
+    },
+    {
+      "id": "mensaje",
+      "referencia": "Efesios 2:8-9; 2 Corintios 9:7",
+      "emocion": "agil",
+      "visual": {
+        "query": "open hands receiving light sunrise"
+      },
+      "texto": "Pablo lo responde en Efesios capítulo dos, versículos ocho y nueve: somos salvos por gracia, por medio de la fe, y eso no viene de nosotros; es don de Dios. No es por obras, para que nadie se gloríe. Entonces, ¿el diezmo te salva? No. La salvación no se compra ni con el diez por ciento ni con el cien. El diezmo no es el precio del cielo: es la respuesta de alguien que ya recibió el regalo. Por eso Pablo dice en Segunda de Corintios nueve, siete, que Dios ama al dador alegre. No das para ser salvo; das porque ya lo fuiste. Mira hoy el sermón sobre las primicias del año."
+    }
+  ]
+}
