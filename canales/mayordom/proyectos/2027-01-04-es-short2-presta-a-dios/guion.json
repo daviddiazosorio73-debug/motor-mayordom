@@ -1,69 +1,107 @@
 {
- "lang": "es",
- "tipo": "short",
- "fecha": "2027-01-04",
- "tema": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
- "miniatura": {
-  "linea1": "Prestarle a Dios",
-  "linea2": "",
-  "etiqueta": "MAYORDOM",
-  "imagen": "gancho"
- },
- "seo": {
-  "titulo": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝 #shorts",
-  "resumen": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien.",
-  "preguntas": [
-   "¿Qué significa Proverbios 19:17?",
-   "¿Se le puede prestar a Dios?"
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
   ],
-  "descripcion": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien. (Proverbios 19:17, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
-  "tags": [
-   "Proverbios 19:17",
-   "dar al pobre",
-   "generosidad",
-   "mayordomía bíblica",
-   "shorts",
-   "Biblia"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "shorts",
-   "fe"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-04T18:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Inicio",
-   "texto": "¿Sabías que la Biblia dice que puedes prestarle a Dios? Y él promete devolverlo.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "hands giving bread to person"
-   },
-   "texto_pantalla": "¿Prestarle a Dios?"
+  "contenido_sintetico": true,
+  "largo_relacionado": "2027-01-04-es-sermon-el-banco-que-no-quiebra",
+  "miniatura": {
+    "linea1": "Prestarle a Dios",
+    "linea2": "",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
   },
-  {
-   "id": "mensaje",
-   "capitulo": "Mensaje",
-   "texto": "Proverbios diecinueve, diecisiete, dice en paráfrasis: el que da al pobre le presta a Jehová, y él le devolverá su bien. Piénsalo. El dueño de todo el universo se pone como deudor del que ayuda a un necesitado. Cuando das un plato de comida, pagas una medicina o apoyas a alguien que no puede devolverte nada, Dios toma esa deuda como suya. Y Dios no queda mal con nadie. No promete devolverlo siempre en dinero. Lo devuelve en paz, en provisión, en gozo, y un día en la eternidad. Es la cuenta más segura del banco del cielo: la misericordia. ¿A quién le puedes prestar esta semana a nombre de Dios? Hoy a las seis de la tarde, hora de Lima, hablamos del banco que nunca quiebra.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "warm meal shared table community"
-   },
-   "referencia": "Proverbios 19:17",
-   "texto_pantalla": "¿Prestarle a Dios?"
+  "seo": {
+    "titulo": "¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝 #shorts",
+    "resumen": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien.",
+    "preguntas": [
+      "¿Qué significa Proverbios 19:17?",
+      "¿Se le puede prestar a Dios?"
+    ],
+    "descripcion": "Proverbios 19:17 enseña que el que da al pobre presta a Jehová, y él le devolverá su bien. (Proverbios 19:17, paráfrasis RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética. #shorts",
+    "tags": [
+      "Proverbios 19:17",
+      "dar al pobre",
+      "generosidad",
+      "mayordomía bíblica",
+      "shorts",
+      "Biblia"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "fe"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T18:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Lending to God? There's a loan that he promises to repay 🤝 #shorts",
+        "description": "Proverbs 19:17 teaches that whoever gives to the poor lends to the Lord, and He will repay him for his good deed. (Proverbs 19:17, RVR1960 paraphrase) Subscribe to MayorDom · Biblical Stewardship. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Emprestar a Deus? Existe um empréstimo que Ele promete devolver 🤝 #shorts",
+        "description": "Provérbios 19:17 ensina que quem dá ao pobre empresta ao Senhor, e Ele lhe retribuirá o bem. (Provérbios 19:17, paráfrase RVR1960) Inscreva-se no MayorDom · Mordomia Bíblica. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "هل تقرض الله؟ هناك قرض يعد الله بردّه 🤝 #shorts",
+        "description": "يعلمنا سفر الأمثال 19: 17 أن من يعطي للفقير يقرض الرب، وهو يجازيه على إحسانه. (أمثال 19: 17، تفسير RVR1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "向神借钱？祂承诺会偿还的借款 🤝 #shorts",
+        "description": "箴言 19:17 教导我们，怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。（箴言 19:17，RVR1960 译本意译）订阅 MayorDom · 圣经管家之道。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께 빌려드린다고요? 하나님께서 갚겠다고 약속하신 대출이 있습니다 🤝 #shorts",
+        "description": "잠언 19장 17절은 가난한 자에게 베푸는 자는 여호와께 꾸는 것이며, 그분께서 그에게 선한 것을 갚아 주실 것이라고 가르칩니다. (잠언 19:17, RVR1960 패러프레이즈) MayorDom · 성경적 청지기직에 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿Sabías que la Biblia dice que puedes prestarle a Dios? Y él promete devolverlo.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "hands giving bread to person"
+      },
+      "texto_pantalla": "¿Prestarle a Dios?",
+      "texto_en": "Did you know that the Bible says you can lend to God? And He promises to pay it back.",
+      "texto_pt": "Você sabia que a Bíblia diz que você pode emprestar a Deus? E Ele promete devolvê-lo.",
+      "texto_ar": "هل تعلم أن الكتاب المقدس يقول إنه يمكنك أن تقرض الله؟ وهو يعدّ بردّه.",
+      "texto_zh": "您知道吗？圣经上说您可以借钱给上帝。祂承诺会归还。",
+      "texto_ko": "성경에 따르면 여러분이 하나님께 빌려드릴 수 있다고 합니다. 알고 계셨나요? 그리고 하나님께서는 그것을 돌려주시겠다고 약속하십니다."
+    },
+    {
+      "id": "mensaje",
+      "capitulo": "Mensaje",
+      "texto": "Proverbios diecinueve, diecisiete, dice en paráfrasis: el que da al pobre le presta a Jehová, y él le devolverá su bien. Piénsalo. El dueño de todo el universo se pone como deudor del que ayuda a un necesitado. Cuando das un plato de comida, pagas una medicina o apoyas a alguien que no puede devolverte nada, Dios toma esa deuda como suya. Y Dios no queda mal con nadie. No promete devolverlo siempre en dinero. Lo devuelve en paz, en provisión, en gozo, y un día en la eternidad. Es la cuenta más segura del banco del cielo: la misericordia. ¿A quién le puedes prestar esta semana a nombre de Dios? Hoy a las seis de la tarde, hora de Lima, hablamos del banco que nunca quiebra.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "warm meal shared table community"
+      },
+      "referencia": "Proverbios 19:17",
+      "texto_pantalla": "¿Prestarle a Dios?",
+      "texto_en": "Proverbs 19:17 says, paraphrased: Whoever gives to the poor lends to the Lord, and he will repay him for his kindness. Think about it. The owner of the entire universe becomes indebted to those who help someone in need. When you give a plate of food, pay for medicine, or support someone who can't give you anything in return, God takes that debt upon himself. And God doesn't let anyone down. He doesn't promise to always repay it in money. He returns it in peace, in provision, in joy, and one day in eternity. It is the safest account in the bank of heaven: mercy. Who can you lend to this week in God's name? Today at 6:00 p.m. Lima time, we'll talk about the bank that never goes bankrupt.",
+      "texto_pt": "Provérbios 19:17 diz, em paráfrase: Quem dá ao pobre empresta ao Senhor, e Ele lhe retribuirá o bem. Pense nisso. O Senhor de todo o universo se coloca como devedor daquele que ajuda um necessitado. Quando você dá um prato de comida, paga um remédio ou ajuda alguém que não pode retribuir nada, Deus assume essa dívida como Sua. E Deus não fica mal com ninguém. Ele não promete devolvê-lo sempre em dinheiro. Ele o devolve em paz, em provisão, em alegria e, um dia, na eternidade. É a conta mais segura do banco do céu: a misericórdia. A quem você pode emprestar esta semana em nome de Deus? Hoje, às 18h, horário de Lima, falaremos sobre o banco que nunca vai à falência.",
+      "texto_ar": "يقول سفر الأمثال التاسع عشر، الآية السابعة عشر، بعبارة أخرى: من يعطي للفقير يقرض الرب، وهو يرد له إحسانه. فكر في الأمر. مالك الكون بأسره يصبح مدينًا لمن يساعد المحتاج. عندما تقدم طبقًا من الطعام، أو تدفع ثمن دواء، أو تدعم شخصًا لا يستطيع أن يرد لك أي شيء، فإن الله يعتبر هذا الدين دينًا له. والله لا يسيء إلى أحد. إنه لا يعد دائمًا بردها بالمال. يعيده في سلام، وفي رزق، وفي فرح، وفي يوم من الأيام في الأبدية. إنه الحساب الأكثر أمانًا في بنك السماء: الرحمة. لمن يمكنك أن تُقرض هذه الأسبوع باسم الله؟ اليوم في الساعة السادسة مساءً، بتوقيت ليما، سنتحدث عن البنك الذي لا يفلس أبدًا.",
+      "texto_zh": "箴言第十九章第十七节用通俗的语言说：怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。想想看，整个宇宙的主人成了帮助有需要之人的人的债务人。当你施舍一顿饭、支付医药费或帮助一个无法回报你的人时，上帝会将这笔债务视为自己的债务。上帝不会亏待任何人。祂并不承诺总是以金钱的形式偿还。 祂以平安、供应、喜乐回报，终有一天将以永生回报。这是天堂银行中最安全的账户：怜悯。本周，您可以以神的名义借钱给谁？今天下午6点（利马时间），我们将谈论一家永远不会破产的银行。",
+      "texto_ko": "잠언 19장 17절은 이렇게 요약할 수 있습니다. 가난한 자에게 베푸는 자는 여호와께 꾸는 것이니, 그분께서 그에게 선한 것을 갚아 주실 것입니다. 생각해 보세요. 온 우주의 주인이 궁핍한 사람을 돕는 사람에게 빚을 지는 것입니다. 여러분이 음식을 한 접시 주거나, 약값을 내거나, 아무것도 돌려줄 수 없는 사람을 도와줄 때, 하나님께서는 그 빚을 당신의 빚으로 여기십니다. 그리고 하나님은 누구에게도 빚을 지지 않으십니다. 하나님께서는 항상 돈으로 갚아주시겠다고 약속하지는 않으십니다. 그분은 평안과 풍요, 기쁨으로, 그리고 언젠가는 영원으로 갚아 주십니다. 그것은 하늘의 은행에서 가장 안전한 계좌입니다. 바로 자비입니다. 이번 주에 하나님의 이름으로 누구에게 베풀 수 있습니까? 오늘 오후 6시(리마 시간)에 결코 파산하지 않는 은행에 대해 이야기하겠습니다."
+    }
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
   }
- ]
 }
