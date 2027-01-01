@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-01 17:19 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-01 18:57 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,8 +7,8 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| vie 25 | [Navidad: Cristo amó a la iglesia y se entregó por ella | May](https://youtu.be/H3vOaheYN_c) | [fijar](https://studio.youtube.com/video/H3vOaheYN_c/comments) | [editar](https://studio.youtube.com/video/H3vOaheYN_c/edit) | [revisar](https://studio.youtube.com/video/H3vOaheYN_c/translations) | — |
-| jue 31 | [«Lo que doy es tan poco que no sirve»: ¿qué dice la Biblia?](https://youtu.be/PvXe6-LOTeE) | [fijar](https://studio.youtube.com/video/PvXe6-LOTeE/comments) | [editar](https://studio.youtube.com/video/PvXe6-LOTeE/edit) | — | — |
+| jue 31 | [«Lo que doy es tan poco que no sirve»: ¿qué dice la Biblia?](https://youtu.be/PvXe6-LOTeE) | [fijar](https://studio.youtube.com/video/PvXe6-LOTeE/comments) | [editar](https://studio.youtube.com/video/PvXe6-LOTeE/edit) | [revisar](https://studio.youtube.com/video/PvXe6-LOTeE/translations) | — |
+| vie 01 | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | [fijar](https://studio.youtube.com/video/hEOkyiHTw9o/comments) | [editar](https://studio.youtube.com/video/hEOkyiHTw9o/edit) | — | — |
 
-**Escuchar:** [largo: «Lo que doy es tan poco que no sirve»: ¿qué dice la Biblia?](https://youtu.be/PvXe6-LOTeE) · [Short: 2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑 #shorts](https://youtube.com/shorts/fo1XQHwC9iQ)
+**Escuchar:** [largo: Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) · [Short: 2 hermanos, 2 ofrendas: Dios aceptó solo una 🐑 #shorts](https://youtube.com/shorts/fo1XQHwC9iQ)
 

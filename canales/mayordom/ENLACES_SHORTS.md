@@ -1,4 +1,4 @@
-# Shorts por enlazar a su video largo · 2027-01-01 · 191 pendientes
+# Shorts por enlazar a su video largo · 2027-01-01 · 195 pendientes
 
 Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Guardar. «Sugerido»: revisar que el tema coincida.
 
@@ -195,3 +195,7 @@ Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Gu
 | — | [¿Para qué te da Dios semilla? No es para guardarla 🌱 #shorts](https://studio.youtube.com/video/yLkuxBoXj5k/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
 | — | [Capítulo 9 en 60 segundos: ¿qué le pide Dios al fiel? ⏱️ #shorts](https://studio.youtube.com/video/6AGZCMdKh_0/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
 | — | [¿El diezmo te salva? Lo que Pablo respondió en Efesios 2 #shorts](https://studio.youtube.com/video/0ENfk6ZuNmk/edit) | [Primicias del año: ¿qué le das a Dios primero en 2027?](https://youtu.be/hEOkyiHTw9o) | guion |
+| — | [¿Dónde está tu corazón? Jesús dice: mira tus gastos del mes 💳 #shorts](https://studio.youtube.com/video/jSW3ELltryE/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
+| — | [¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳ #shorts](https://studio.youtube.com/video/apwHsWHr6ak/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
+| — | [Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛 #shorts](https://studio.youtube.com/video/WLURTt60RBc/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
+| — | [¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝 #shorts](https://studio.youtube.com/video/ZSujq6qQ7no/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
