@@ -1,0 +1,73 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "¿Dos monedas pueden ser más que todo? Lucas 21:1-4",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tendencia": true,
+  "tendencia_ref": "https://youtube.com/shorts/mBlRMFPw3Ko",
+  "largo_relacionado": "2026-12-31-es-analisis-lo-que-doy-es-tan-poco",
+  "miniatura": {
+    "linea1": "¿2 MONEDAS",
+    "linea2": "VALEN MÁS?",
+    "etiqueta": "MAYORDOM",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dio dos monedas y Jesús dijo que dio más que todos: ¿cómo es posible? #shorts",
+    "resumen": "Cuando Jesús vio a la viuda echar dos blancas, dijo que ella había echado más que todos, porque los demás dieron de lo que les sobraba y ella dio de su pobreza todo su sustento (Lucas 21:1-4; Marcos 12:41-44). Dios no mide la cantidad, sino lo que cuesta darla y el corazón que la da.",
+    "preguntas": [
+      "¿Qué significa la ofrenda de la viuda pobre?",
+      "¿Por qué Jesús dijo que la viuda dio más que todos?",
+      "¿Dios mide cuánto doy?",
+      "¿Dónde está la historia de las dos blancas en la Biblia?"
+    ],
+    "descripcion": "En resumen: Cuando Jesús vio a la viuda echar dos blancas, dijo que ella había echado más que todos, porque los demás dieron de lo que les sobraba y ella dio de su pobreza todo su sustento (Lucas 21:1-4; Marcos 12:41-44). Dios no mide la cantidad, sino lo que cuesta darla y el corazón que la da. (Lucas 21:3-4, RVR1960)\n\nSuscríbete a MayorDom · Mayordomía Bíblica. Narración con voz sintética.",
+    "tags": [
+      "ofrenda de la viuda",
+      "dos blancas",
+      "Lucas 21",
+      "Marcos 12",
+      "ofrendas",
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "shorts"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "shorts",
+      "ofrendas"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T01:30:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto_pantalla": "¿2 MONEDAS > TODO?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "two small ancient copper coins in open palm"
+      },
+      "texto": "Los ricos echaron mucho dinero. Una viuda echó dos moneditas. Y Jesús dijo que ella dio más que todos. ¿Cómo es posible?"
+    },
+    {
+      "id": "mensaje",
+      "referencia": "Lucas 21:3-4 (RVR1960); Marcos 12:41-44",
+      "emocion": "agil",
+      "visual": {
+        "query": "temple offering box ancient stone warm light"
+      },
+      "texto": "Lucas capítulo veintiuno, versículos tres y cuatro, lo explica con palabras de Jesús: En verdad os digo, que esta viuda pobre echó más que todos. Porque todos aquéllos echaron para las ofrendas de Dios de lo que les sobra; mas ésta, de su pobreza echó todo el sustento que tenía. Ahí está la clave. Los demás dieron lo que no les hacía falta. Ella dio lo que le costaba. Dios no mira primero la cantidad; mira lo que queda en tu mano después de dar y el corazón con que lo das. Entonces, ¿dos monedas pueden ser más que todo? Sí, cuando son todo lo que tienes y las das con fe. Mira el análisis: lo que doy es tan poco."
+    }
+  ]
+}

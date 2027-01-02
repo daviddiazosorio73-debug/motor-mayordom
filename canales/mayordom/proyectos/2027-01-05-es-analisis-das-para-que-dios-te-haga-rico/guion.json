@@ -1,178 +1,179 @@
 {
- "lang": "es",
- "tipo": "analisis",
- "fecha": "2027-01-05",
- "serie": "Análisis MayorDom (martes y jueves) · Insignia de la semana",
- "tema": "¿Das para que Dios te haga rico? La siembra de fe a la luz de la Biblia",
- "version_biblica": "RVR1960",
- "color_marca": [
-  212,
-  168,
-  83
- ],
- "contenido_sintetico": true,
- "miniatura": {
-  "linea1": "¿DAS PARA",
-  "linea2": "SER RICO?",
-  "etiqueta": "ANÁLISIS · MAYORDOM",
-  "imagen": "gancho"
- },
- "voz_fundador": true,
- "res_4k": true,
- "insignia": true,
- "titulos_alternativos": [
-  "¿Das para que Dios te haga rico? Lo que Lucas 6:38 realmente dice",
-  "Siembra tu ofrenda y recibe el ciento por uno: ¿qué dice la Biblia?",
-  "Teología de la prosperidad: lo que tiene razón y lo que hay que corregir"
- ],
- "seo": {
-  "titulo": "¿Das para que Dios te haga rico? Lo que Lucas 6:38 realmente dice",
+  "lang": "es",
+  "tipo": "analisis",
+  "fecha": "2027-01-05",
+  "serie": "Análisis MayorDom (martes y jueves) · Insignia de la semana",
+  "tema": "¿Das para que Dios te haga rico? La siembra de fe a la luz de la Biblia",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "¿Y EL CIENTO",
+    "linea2": "POR UNO?",
+    "etiqueta": "ANÁLISIS · MAYORDOM",
+    "imagen": "gancho"
+  },
+  "voz_fundador": true,
+  "res_4k": true,
+  "insignia": true,
   "titulos_alternativos": [
-   "Siembra tu ofrenda y recibe el ciento por uno: ¿qué dice la Biblia?",
-   "Teología de la prosperidad: lo que tiene razón y lo que hay que corregir"
+    "¿Das para que Dios te haga rico? Lo que Lucas 6:38 realmente dice",
+    "Siembra tu ofrenda y recibe el ciento por uno: ¿qué dice la Biblia?",
+    "Teología de la prosperidad: lo que tiene razón y lo que hay que corregir"
   ],
-  "listas_tema": [
-   "Ofrendas y generosidad según la Biblia",
-   "Dinero, iglesia y pastores"
+  "seo": {
+    "titulo": "Años dando y el «ciento por uno» no llega: ¿qué dice Lucas 6:38?",
+    "titulos_alternativos": [
+      "Siembra tu ofrenda y recibe el ciento por uno: ¿qué dice la Biblia?",
+      "Teología de la prosperidad: lo que tiene razón y lo que hay que corregir"
+    ],
+    "listas_tema": [
+      "Ofrendas y generosidad según la Biblia",
+      "Dinero, iglesia y pastores"
+    ],
+    "resumen": "La Biblia promete bendición al generoso (Proverbios 11:25), pero no enseña la ofrenda como inversión con ganancia garantizada: Lucas 6:38 está en un pasaje sobre dar sin esperar nada (Lucas 6:35), 2 Corintios 9 enseña recibir para seguir dando, Pedro condenó a Simón por querer comprar el don de Dios (Hechos 8:20) y Pablo advirtió contra tener la piedad como fuente de ganancia (1 Timoteo 6:5-10).",
+    "preguntas": [
+      "¿Qué significa Lucas 6:38?",
+      "¿Es bíblica la teología de la prosperidad?",
+      "¿Dios me hará rico si doy ofrendas?",
+      "¿Qué dice 2 Corintios 9 sobre sembrar y cosechar?",
+      "¿Por qué debemos dar ofrendas según la Biblia?"
+    ],
+    "descripcion": "¿Das para que Dios te haga rico? Analizamos con respeto la «siembra de fe»: lo que tiene de verdad (Dios bendice al generoso), lo que olvida (Lucas 6:38 y 2 Corintios 9 leídos completos), Simón el mago, la piedad que no es ganancia, la culpa injusta al pobre, el motivo verdadero para dar y una prueba de tres preguntas.\n\n📖 Lucas 6:35-38 · 2 Corintios 9:6-11 · Malaquías 3:10 · Proverbios 11:25 · Filipenses 4:19 · Hechos 8:18-21 · 1 Timoteo 6:5-10 · 2 Corintios 11:27 · Marcos 12:41-44 · Santiago 2:5 · 2 Corintios 8:9 (citas parafraseadas; Reina-Valera 1960)\n📚 Elena G. de White, «Consejos sobre mayordomía cristiana», cap. 10: «Llamamiento a una mayor diligencia» (pág. 54), resumido.\n\n💬 ¿Alguna vez te prometieron un milagro a cambio de una ofrenda?\n🔔 Miércoles 6 de enero, 18:00 (Lima): ¿por qué Dios no derrama su Espíritu?\n\nNarración con voz sintética.",
+    "tags": [
+      "teología de la prosperidad",
+      "Lucas 6:38",
+      "siembra de fe",
+      "ciento por uno",
+      "ofrendas",
+      "2 Corintios 9",
+      "Simón el mago",
+      "mayordomía bíblica",
+      "mayordomía cristiana",
+      "análisis bíblico",
+      "diezmo y ofrendas"
+    ],
+    "hashtags": [
+      "MayordomíaBíblica",
+      "MayordomíaCristiana",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T23:00:00Z",
+    "lista_id": null,
+    "localizaciones": {}
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Introducción",
+      "texto": "Llevas años dando tu diezmo y tu ofrenda, y el milagro prometido no llega. ¿Dios te falló? Seguramente lo has escuchado en televisión o en redes sociales. Siembra una ofrenda hoy, y Dios te devolverá el ciento por uno. Si das mil, recibirás cien mil. Si no ves el milagro, es porque sembraste poco o porque te faltó fe. Es un mensaje que mueve millones de personas y también millones de dólares. Y tiene versículos. Por eso muchos sinceros lo creen. Hoy vamos a analizarlo con respeto y con la Biblia abierta. No vamos a atacar a personas. Vamos a examinar una idea. Veremos qué tiene de verdad, porque algo tiene, y qué hay que corregir, porque también lo necesita. Esto se conecta con el capítulo diez de Consejos sobre mayordomía cristiana, que estamos estudiando esta semana, y que habla del espíritu de sacrificio. Al final te voy a dar una prueba sencilla para saber si tu forma de dar es bíblica o si, sin darte cuenta, estás negociando con Dios.",
+      "emocion": "gancho",
+      "visual": {
+        "query": "stack of money and bible on table"
+      }
+    },
+    {
+      "id": "lo-que-se-dice",
+      "capitulo": "Qué dice este mensaje",
+      "texto": "Resumamos la enseñanza, sin exagerarla. Dice más o menos así. Dios quiere que todos sus hijos sean ricos y sanos. La ofrenda es una semilla, y toda semilla produce una cosecha multiplicada. Por eso, cuanto más das, más recibes en dinero. Si estás en crisis, lo que tienes que hacer es dar todavía más, como prueba de fe. Y si la cosecha no llega, el problema está en ti: dudaste, diste poco o tienes pecado oculto. Los textos que más se usan son Lucas seis, treinta y ocho: den, y se les dará, una medida buena, apretada y rebosante. También segunda de Corintios nueve, seis: el que siembra escasamente, también segará escasamente. Y Malaquías tres, diez: prueben a Dios y vean si no abre las ventanas de los cielos. Son textos reales y son promesas reales. La pregunta es si los estamos leyendo como Dios los escribió.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "television preacher stage lights audience"
+      }
+    },
+    {
+      "id": "lo-correcto",
+      "capitulo": "Lo que es correcto",
+      "texto": "Empecemos por lo que sí es verdad. Primero: Dios promete bendecir al que da. Eso no es un invento. Proverbios once, versículo veinticinco, dice en paráfrasis que el alma generosa será prosperada, y el que sacia a otros también será saciado. Segundo: la generosidad y la fe van juntas. Dar cuando no sobra es un acto de confianza, como la viuda que dio sus dos blancas. Tercero: Malaquías tres realmente invita a probar a Dios en la fidelidad, y muchos pueden testificar que Dios ha cuidado de ellos de manera asombrosa. Cuarto: Dios no es tacaño. Filipenses cuatro, diecinueve, dice que él suplirá todo lo que nos falta conforme a sus riquezas en gloria. Así que el problema no es decir que Dios bendice. El problema aparece cuando cambiamos el motivo de dar, y cuando convertimos la bendición en un contrato con cifras garantizadas.",
+      "emocion": "calido",
+      "visual": {
+        "query": "widow coins offering box temple light"
+      },
+      "referencia": "Proverbios 11:25 · Malaquías 3:10 · Filipenses 4:19"
+    },
+    {
+      "id": "contexto-lucas",
+      "capitulo": "Lucas 6:38 en su contexto",
+      "texto": "Veamos Lucas seis, treinta y ocho, en su contexto. Jesús está hablando de amar a los enemigos, de prestar sin esperar nada a cambio, de no juzgar y de perdonar. En el versículo treinta y cinco dice, en paráfrasis: amen a sus enemigos, hagan bien y presten sin esperar nada a cambio. Y justo después viene: den, y se les dará. Fíjate que la medida buena y rebosante aparece en un pasaje que enseña a dar sin esperar retorno. Es casi lo contrario de lo que se predica cuando se usa para pedir ofrendas con promesa de dinero. Además, el versículo habla de una medida: con la medida con que midan, serán medidos. Eso incluye el perdón, la misericordia y el juicio. Jesús no estaba dando una fórmula de inversión. Estaba describiendo el carácter de un corazón generoso y cómo Dios responde a ese carácter.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "ancient grain measure overflowing wheat"
+      },
+      "referencia": "Lucas 6:35-38"
+    },
+    {
+      "id": "contexto-corintios",
+      "capitulo": "2 Corintios 9 en su contexto",
+      "texto": "Ahora segunda de Corintios nueve. Pablo está recogiendo una ofrenda para los cristianos pobres de Jerusalén. No es para él. Es para hermanos que pasan hambre. Y sí, dice que el que siembra generosamente cosechará generosamente. Pero sigue leyendo. En el versículo siete dice que cada uno dé como propuso en su corazón, no con tristeza ni por necesidad, porque Dios ama al dador alegre. Y en los versículos ocho al once explica para qué es la cosecha: para que tengan lo suficiente y abunden en toda buena obra, y para que sean enriquecidos en todo para toda generosidad. La cosecha no es para acumular. Es para poder seguir dando. Dios da semilla al que siembra. El propósito de la bendición es convertirte en un canal, no en un depósito. Si lees el capítulo completo, la teología de la prosperidad se cae sola.",
+      "emocion": "ensenanza",
+      "visual": {
+        "query": "farmer sowing seeds field sunrise"
+      },
+      "referencia": "2 Corintios 9:6-11"
+    },
+    {
+      "id": "simon",
+      "capitulo": "Lo que hay que corregir: no se compra a Dios",
+      "texto": "El primer problema es el motivo. En Hechos ocho, un hombre llamado Simón vio que por la imposición de manos de los apóstoles se daba el Espíritu Santo. Y les ofreció dinero para tener ese poder. La respuesta de Pedro fue durísima. En paráfrasis: tu dinero perezca contigo, porque has pensado que el don de Dios se obtiene con dinero. Tu corazón no es recto delante de Dios. Cuando alguien dice: da esta cantidad y Dios hará tal milagro, está poniendo precio a la gracia. Está diciendo que la bendición se compra. Y eso es lo que Pedro condenó. Dios no es una máquina donde metes una moneda y sale un producto. Es un Padre. Y un padre no bendice a su hijo porque le pagó, sino porque lo ama. Dar para obtener convierte la adoración en negocio.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "coins falling on dark table dramatic"
+      },
+      "referencia": "Hechos 8:18-21"
+    },
+    {
+      "id": "pablo",
+      "capitulo": "Lo que hay que corregir: la piedad no es ganancia",
+      "texto": "El segundo problema es la promesa. Pablo advirtió a Timoteo sobre maestros que piensan que la piedad es una fuente de ganancia. Primera de Timoteo seis, del cinco al diez. En paráfrasis, Pablo responde: la gran ganancia es la piedad acompañada de contentamiento. Si tenemos sustento y abrigo, estemos contentos. Los que quieren enriquecerse caen en tentación y en muchas codicias que hunden a los hombres en destrucción. Porque el amor al dinero es raíz de todos los males. Fíjate: la Biblia no enseña que todo creyente fiel será rico. Pablo mismo pasó hambre, frío y necesidad, y lo cuenta en segunda de Corintios once. ¿Le faltó fe a Pablo? ¿Sembró poco? Claro que no. La fidelidad no garantiza riqueza. Garantiza la presencia de Dios, su cuidado y una herencia eterna. Prometer riqueza segura es prometer algo que Dios no prometió.",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "empty wallet and bread simple table"
+      },
+      "referencia": "1 Timoteo 6:5-10 · 2 Corintios 11:27"
+    },
+    {
+      "id": "culpa",
+      "capitulo": "Lo que hay que corregir: la culpa al pobre",
+      "texto": "El tercer problema es el más doloroso. Cuando el milagro no llega, se culpa al que dio. No tuviste suficiente fe. Diste poco. Tienes pecado. Así, la persona pobre termina más pobre y, además, culpable. Jesús nunca trató así a los pobres. Al contrario, dijo bienaventurados los pobres en espíritu. Alabó a la viuda que dio dos blancas, aunque siguió siendo pobre. Y Santiago dos, versículo cinco, dice que Dios eligió a los pobres de este mundo para que sean ricos en fe y herederos del reino. En Consejos sobre mayordomía cristiana, Elena G. de White recuerda en el capítulo nueve que Dios acepta la ofrenda según lo que uno tiene, y en el capítulo diez llama a la abnegación para la misión, no a dar para enriquecerse. La pobreza no es prueba de falta de fe, y la riqueza no es prueba de aprobación divina. Esa es una idea que hay que desmentir con claridad.",
+      "emocion": "calido",
+      "visual": {
+        "query": "poor family sharing meal warm light"
+      },
+      "referencia": "Marcos 12:41-44 · Santiago 2:5"
+    },
+    {
+      "id": "motivo",
+      "capitulo": "El motivo verdadero",
+      "texto": "Entonces, ¿por qué damos? La Biblia da motivos mucho más altos que la ganancia. Damos porque Dios dio primero. Segunda de Corintios ocho, nueve: Cristo, siendo rico, se hizo pobre por amor a nosotros, para que con su pobreza fuésemos enriquecidos. Damos por gratitud, no por negocio. Damos porque el dinero tiene un propósito: la misión y la misericordia. Y damos porque dar nos libera del egoísmo, que es lo que más nos empobrece por dentro. El capítulo diez de Consejos sobre mayordomía cristiana llama a esto espíritu de sacrificio, y lo conecta con la cruz: ser cristiano es ser como Cristo. Cristo no dio para recibir. Dio para salvar. ¿Nos bendice Dios cuando damos? Sí, de muchas maneras: paz, provisión, gozo, carácter, y a veces también en lo material. Pero la bendición es la consecuencia, no el motivo. Cuando la bendición se vuelve el motivo, perdemos la bendición mayor.",
+      "emocion": "calido",
+      "visual": {
+        "query": "cross on hill sunrise golden"
+      },
+      "referencia": "2 Corintios 8:9"
+    },
+    {
+      "id": "prueba",
+      "capitulo": "Una prueba sencilla",
+      "texto": "Aquí va la prueba que te prometí. Son tres preguntas. Primera: si supieras que tu ofrenda no te traerá ningún beneficio material, ¿la darías igual? Si la respuesta es no, tu motivo necesita revisión. Segunda: ¿a quién beneficia tu ofrenda? Si solo enriquece a un predicador que vive en lujo, mientras la misión y los pobres no reciben nada, algo está mal. La Biblia pide transparencia y que las ofrendas se usen para la obra. Tercera: ¿das con alegría o con miedo? Si das porque te dijeron que si no das te irá mal, eso es temor, no generosidad. Dios ama al dador alegre. Y una advertencia práctica: cuando alguien te ponga una cifra exacta y te prometa un milagro a cambio, detente. Lee el pasaje completo. Ora. Y recuerda a Simón el mago. La gracia de Dios no tiene precio, porque ya fue pagada.",
+      "emocion": "enfasis",
+      "visual": {
+        "query": "checklist paper pen close up"
+      }
+    },
+    {
+      "id": "conclusion",
+      "capitulo": "Conclusión",
+      "texto": "Hagamos un resumen. Es verdad que Dios bendice al generoso. Es verdad que dar requiere fe. Pero es falso que la ofrenda sea una inversión con ganancia garantizada, es falso que todo creyente fiel será rico, y es falso que la pobreza sea falta de fe. Lucas seis y segunda de Corintios nueve, leídos completos, enseñan a dar sin esperar retorno y a recibir para seguir dando. Da porque Dios dio primero. Da para la misión y para los que sufren. Y deja los resultados en sus manos. Oremos. Señor, límpiame de todo interés en mi manera de dar. Que mi ofrenda sea gratitud y no negocio. Amén. El miércoles seguimos con el capítulo diez: por qué Dios no derrama su Espíritu. Y el jueves analizamos otra frase muy común: primero mi familia, después Dios. Cuéntame en los comentarios: ¿alguna vez te prometieron un milagro a cambio de una ofrenda?",
+      "emocion": "reflexivo",
+      "visual": {
+        "query": "open bible on table soft light"
+      }
+    }
   ],
-  "resumen": "La Biblia promete bendición al generoso (Proverbios 11:25), pero no enseña la ofrenda como inversión con ganancia garantizada: Lucas 6:38 está en un pasaje sobre dar sin esperar nada (Lucas 6:35), 2 Corintios 9 enseña recibir para seguir dando, Pedro condenó a Simón por querer comprar el don de Dios (Hechos 8:20) y Pablo advirtió contra tener la piedad como fuente de ganancia (1 Timoteo 6:5-10).",
-  "preguntas": [
-   "¿Qué significa Lucas 6:38?",
-   "¿Es bíblica la teología de la prosperidad?",
-   "¿Dios me hará rico si doy ofrendas?",
-   "¿Qué dice 2 Corintios 9 sobre sembrar y cosechar?",
-   "¿Por qué debemos dar ofrendas según la Biblia?"
-  ],
-  "descripcion": "¿Das para que Dios te haga rico? Analizamos con respeto la «siembra de fe»: lo que tiene de verdad (Dios bendice al generoso), lo que olvida (Lucas 6:38 y 2 Corintios 9 leídos completos), Simón el mago, la piedad que no es ganancia, la culpa injusta al pobre, el motivo verdadero para dar y una prueba de tres preguntas.\n\n📖 Lucas 6:35-38 · 2 Corintios 9:6-11 · Malaquías 3:10 · Proverbios 11:25 · Filipenses 4:19 · Hechos 8:18-21 · 1 Timoteo 6:5-10 · 2 Corintios 11:27 · Marcos 12:41-44 · Santiago 2:5 · 2 Corintios 8:9 (citas parafraseadas; Reina-Valera 1960)\n📚 Elena G. de White, «Consejos sobre mayordomía cristiana», cap. 10: «Llamamiento a una mayor diligencia» (pág. 54), resumido.\n\n💬 ¿Alguna vez te prometieron un milagro a cambio de una ofrenda?\n🔔 Miércoles 6 de enero, 18:00 (Lima): ¿por qué Dios no derrama su Espíritu?\n\nNarración con voz sintética.",
-  "tags": [
-   "teología de la prosperidad",
-   "Lucas 6:38",
-   "siembra de fe",
-   "ciento por uno",
-   "ofrendas",
-   "2 Corintios 9",
-   "Simón el mago",
-   "mayordomía bíblica",
-   "mayordomía cristiana",
-   "análisis bíblico",
-   "diezmo y ofrendas"
-  ],
-  "hashtags": [
-   "MayordomíaBíblica",
-   "MayordomíaCristiana",
-   "Biblia"
-  ],
-  "privacidad": "private",
-  "publicar_en": "2027-01-05T23:00:00Z",
-  "lista_id": null,
-  "localizaciones": {}
- },
- "escenas": [
-  {
-   "id": "gancho",
-   "capitulo": "Introducción",
-   "texto": "Seguramente lo has escuchado en televisión o en redes sociales. Siembra una ofrenda hoy, y Dios te devolverá el ciento por uno. Si das mil, recibirás cien mil. Si no ves el milagro, es porque sembraste poco o porque te faltó fe. Es un mensaje que mueve millones de personas y también millones de dólares. Y tiene versículos. Por eso muchos sinceros lo creen. Hoy vamos a analizarlo con respeto y con la Biblia abierta. No vamos a atacar a personas. Vamos a examinar una idea. Veremos qué tiene de verdad, porque algo tiene, y qué hay que corregir, porque también lo necesita. Esto se conecta con el capítulo diez de Consejos sobre mayordomía cristiana, que estamos estudiando esta semana, y que habla del espíritu de sacrificio. Al final te voy a dar una prueba sencilla para saber si tu forma de dar es bíblica o si, sin darte cuenta, estás negociando con Dios.",
-   "emocion": "gancho",
-   "visual": {
-    "query": "stack of money and bible on table"
-   }
-  },
-  {
-   "id": "lo-que-se-dice",
-   "capitulo": "Qué dice este mensaje",
-   "texto": "Resumamos la enseñanza, sin exagerarla. Dice más o menos así. Dios quiere que todos sus hijos sean ricos y sanos. La ofrenda es una semilla, y toda semilla produce una cosecha multiplicada. Por eso, cuanto más das, más recibes en dinero. Si estás en crisis, lo que tienes que hacer es dar todavía más, como prueba de fe. Y si la cosecha no llega, el problema está en ti: dudaste, diste poco o tienes pecado oculto. Los textos que más se usan son Lucas seis, treinta y ocho: den, y se les dará, una medida buena, apretada y rebosante. También segunda de Corintios nueve, seis: el que siembra escasamente, también segará escasamente. Y Malaquías tres, diez: prueben a Dios y vean si no abre las ventanas de los cielos. Son textos reales y son promesas reales. La pregunta es si los estamos leyendo como Dios los escribió.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "television preacher stage lights audience"
-   }
-  },
-  {
-   "id": "lo-correcto",
-   "capitulo": "Lo que es correcto",
-   "texto": "Empecemos por lo que sí es verdad. Primero: Dios promete bendecir al que da. Eso no es un invento. Proverbios once, versículo veinticinco, dice en paráfrasis que el alma generosa será prosperada, y el que sacia a otros también será saciado. Segundo: la generosidad y la fe van juntas. Dar cuando no sobra es un acto de confianza, como la viuda que dio sus dos blancas. Tercero: Malaquías tres realmente invita a probar a Dios en la fidelidad, y muchos pueden testificar que Dios ha cuidado de ellos de manera asombrosa. Cuarto: Dios no es tacaño. Filipenses cuatro, diecinueve, dice que él suplirá todo lo que nos falta conforme a sus riquezas en gloria. Así que el problema no es decir que Dios bendice. El problema aparece cuando cambiamos el motivo de dar, y cuando convertimos la bendición en un contrato con cifras garantizadas.",
-   "emocion": "calido",
-   "visual": {
-    "query": "widow coins offering box temple light"
-   },
-   "referencia": "Proverbios 11:25 · Malaquías 3:10 · Filipenses 4:19"
-  },
-  {
-   "id": "contexto-lucas",
-   "capitulo": "Lucas 6:38 en su contexto",
-   "texto": "Veamos Lucas seis, treinta y ocho, en su contexto. Jesús está hablando de amar a los enemigos, de prestar sin esperar nada a cambio, de no juzgar y de perdonar. En el versículo treinta y cinco dice, en paráfrasis: amen a sus enemigos, hagan bien y presten sin esperar nada a cambio. Y justo después viene: den, y se les dará. Fíjate que la medida buena y rebosante aparece en un pasaje que enseña a dar sin esperar retorno. Es casi lo contrario de lo que se predica cuando se usa para pedir ofrendas con promesa de dinero. Además, el versículo habla de una medida: con la medida con que midan, serán medidos. Eso incluye el perdón, la misericordia y el juicio. Jesús no estaba dando una fórmula de inversión. Estaba describiendo el carácter de un corazón generoso y cómo Dios responde a ese carácter.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "ancient grain measure overflowing wheat"
-   },
-   "referencia": "Lucas 6:35-38"
-  },
-  {
-   "id": "contexto-corintios",
-   "capitulo": "2 Corintios 9 en su contexto",
-   "texto": "Ahora segunda de Corintios nueve. Pablo está recogiendo una ofrenda para los cristianos pobres de Jerusalén. No es para él. Es para hermanos que pasan hambre. Y sí, dice que el que siembra generosamente cosechará generosamente. Pero sigue leyendo. En el versículo siete dice que cada uno dé como propuso en su corazón, no con tristeza ni por necesidad, porque Dios ama al dador alegre. Y en los versículos ocho al once explica para qué es la cosecha: para que tengan lo suficiente y abunden en toda buena obra, y para que sean enriquecidos en todo para toda generosidad. La cosecha no es para acumular. Es para poder seguir dando. Dios da semilla al que siembra. El propósito de la bendición es convertirte en un canal, no en un depósito. Si lees el capítulo completo, la teología de la prosperidad se cae sola.",
-   "emocion": "ensenanza",
-   "visual": {
-    "query": "farmer sowing seeds field sunrise"
-   },
-   "referencia": "2 Corintios 9:6-11"
-  },
-  {
-   "id": "simon",
-   "capitulo": "Lo que hay que corregir: no se compra a Dios",
-   "texto": "El primer problema es el motivo. En Hechos ocho, un hombre llamado Simón vio que por la imposición de manos de los apóstoles se daba el Espíritu Santo. Y les ofreció dinero para tener ese poder. La respuesta de Pedro fue durísima. En paráfrasis: tu dinero perezca contigo, porque has pensado que el don de Dios se obtiene con dinero. Tu corazón no es recto delante de Dios. Cuando alguien dice: da esta cantidad y Dios hará tal milagro, está poniendo precio a la gracia. Está diciendo que la bendición se compra. Y eso es lo que Pedro condenó. Dios no es una máquina donde metes una moneda y sale un producto. Es un Padre. Y un padre no bendice a su hijo porque le pagó, sino porque lo ama. Dar para obtener convierte la adoración en negocio.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "coins falling on dark table dramatic"
-   },
-   "referencia": "Hechos 8:18-21"
-  },
-  {
-   "id": "pablo",
-   "capitulo": "Lo que hay que corregir: la piedad no es ganancia",
-   "texto": "El segundo problema es la promesa. Pablo advirtió a Timoteo sobre maestros que piensan que la piedad es una fuente de ganancia. Primera de Timoteo seis, del cinco al diez. En paráfrasis, Pablo responde: la gran ganancia es la piedad acompañada de contentamiento. Si tenemos sustento y abrigo, estemos contentos. Los que quieren enriquecerse caen en tentación y en muchas codicias que hunden a los hombres en destrucción. Porque el amor al dinero es raíz de todos los males. Fíjate: la Biblia no enseña que todo creyente fiel será rico. Pablo mismo pasó hambre, frío y necesidad, y lo cuenta en segunda de Corintios once. ¿Le faltó fe a Pablo? ¿Sembró poco? Claro que no. La fidelidad no garantiza riqueza. Garantiza la presencia de Dios, su cuidado y una herencia eterna. Prometer riqueza segura es prometer algo que Dios no prometió.",
-   "emocion": "reflexivo",
-   "visual": {
-    "query": "empty wallet and bread simple table"
-   },
-   "referencia": "1 Timoteo 6:5-10 · 2 Corintios 11:27"
-  },
-  {
-   "id": "culpa",
-   "capitulo": "Lo que hay que corregir: la culpa al pobre",
-   "texto": "El tercer problema es el más doloroso. Cuando el milagro no llega, se culpa al que dio. No tuviste suficiente fe. Diste poco. Tienes pecado. Así, la persona pobre termina más pobre y, además, culpable. Jesús nunca trató así a los pobres. Al contrario, dijo bienaventurados los pobres en espíritu. Alabó a la viuda que dio dos blancas, aunque siguió siendo pobre. Y Santiago dos, versículo cinco, dice que Dios eligió a los pobres de este mundo para que sean ricos en fe y herederos del reino. En Consejos sobre mayordomía cristiana, Elena G. de White recuerda en el capítulo nueve que Dios acepta la ofrenda según lo que uno tiene, y en el capítulo diez llama a la abnegación para la misión, no a dar para enriquecerse. La pobreza no es prueba de falta de fe, y la riqueza no es prueba de aprobación divina. Esa es una idea que hay que desmentir con claridad.",
-   "emocion": "calido",
-   "visual": {
-    "query": "poor family sharing meal warm light"
-   },
-   "referencia": "Marcos 12:41-44 · Santiago 2:5"
-  },
-  {
-   "id": "motivo",
-   "capitulo": "El motivo verdadero",
-   "texto": "Entonces, ¿por qué damos? La Biblia da motivos mucho más altos que la ganancia. Damos porque Dios dio primero. Segunda de Corintios ocho, nueve: Cristo, siendo rico, se hizo pobre por amor a nosotros, para que con su pobreza fuésemos enriquecidos. Damos por gratitud, no por negocio. Damos porque el dinero tiene un propósito: la misión y la misericordia. Y damos porque dar nos libera del egoísmo, que es lo que más nos empobrece por dentro. El capítulo diez de Consejos sobre mayordomía cristiana llama a esto espíritu de sacrificio, y lo conecta con la cruz: ser cristiano es ser como Cristo. Cristo no dio para recibir. Dio para salvar. ¿Nos bendice Dios cuando damos? Sí, de muchas maneras: paz, provisión, gozo, carácter, y a veces también en lo material. Pero la bendición es la consecuencia, no el motivo. Cuando la bendición se vuelve el motivo, perdemos la bendición mayor.",
-   "emocion": "calido",
-   "visual": {
-    "query": "cross on hill sunrise golden"
-   },
-   "referencia": "2 Corintios 8:9"
-  },
-  {
-   "id": "prueba",
-   "capitulo": "Una prueba sencilla",
-   "texto": "Aquí va la prueba que te prometí. Son tres preguntas. Primera: si supieras que tu ofrenda no te traerá ningún beneficio material, ¿la darías igual? Si la respuesta es no, tu motivo necesita revisión. Segunda: ¿a quién beneficia tu ofrenda? Si solo enriquece a un predicador que vive en lujo, mientras la misión y los pobres no reciben nada, algo está mal. La Biblia pide transparencia y que las ofrendas se usen para la obra. Tercera: ¿das con alegría o con miedo? Si das porque te dijeron que si no das te irá mal, eso es temor, no generosidad. Dios ama al dador alegre. Y una advertencia práctica: cuando alguien te ponga una cifra exacta y te prometa un milagro a cambio, detente. Lee el pasaje completo. Ora. Y recuerda a Simón el mago. La gracia de Dios no tiene precio, porque ya fue pagada.",
-   "emocion": "enfasis",
-   "visual": {
-    "query": "checklist paper pen close up"
-   }
-  },
-  {
-   "id": "conclusion",
-   "capitulo": "Conclusión",
-   "texto": "Hagamos un resumen. Es verdad que Dios bendice al generoso. Es verdad que dar requiere fe. Pero es falso que la ofrenda sea una inversión con ganancia garantizada, es falso que todo creyente fiel será rico, y es falso que la pobreza sea falta de fe. Lucas seis y segunda de Corintios nueve, leídos completos, enseñan a dar sin esperar retorno y a recibir para seguir dando. Da porque Dios dio primero. Da para la misión y para los que sufren. Y deja los resultados en sus manos. Oremos. Señor, límpiame de todo interés en mi manera de dar. Que mi ofrenda sea gratitud y no negocio. Amén. El miércoles seguimos con el capítulo diez: por qué Dios no derrama su Espíritu. Y el jueves analizamos otra frase muy común: primero mi familia, después Dios. Cuéntame en los comentarios: ¿alguna vez te prometieron un milagro a cambio de una ofrenda?",
-   "emocion": "reflexivo",
-   "visual": {
-    "query": "open bible on table soft light"
-   }
-  }
- ]
+  "ajuste_tendencia": "2027-01-01: ángulo/gancho según https://youtube.com/shorts/qxtG09FDwE8"
 }
