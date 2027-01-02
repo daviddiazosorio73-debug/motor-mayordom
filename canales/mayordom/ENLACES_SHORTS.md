@@ -1,4 +1,4 @@
-# Shorts por enlazar a su video largo · 2027-01-01 · 195 pendientes
+# Shorts por enlazar a su video largo · 2027-01-01 · 196 pendientes
 
 Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Guardar. «Sugerido»: revisar que el tema coincida.
 
@@ -199,3 +199,4 @@ Studio → columna derecha → «Vídeo relacionado» → elegir el largo → Gu
 | — | [¿Por qué hay cristianos tan tranquilos? El capítulo que incomoda ⏳ #shorts](https://studio.youtube.com/video/apwHsWHr6ak/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
 | — | [Jesús nombró 3 ladrones de tu dinero. Hoy tienen otro nombre 🐛 #shorts](https://studio.youtube.com/video/WLURTt60RBc/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
 | — | [¿Prestarle a Dios? Hay un préstamo que él promete devolver 🤝 #shorts](https://studio.youtube.com/video/ZSujq6qQ7no/edit) | [¿Dónde guardas tu dinero? El banco que nunca quiebra según Jesús](https://youtu.be/-afb46WZ0LI) | guion |
+| — | [Dio dos monedas y Jesús dijo que dio más que todos: ¿cómo es posible? #shorts](https://studio.youtube.com/video/uo5nN0tEcLs/edit) | [«Lo que doy es tan poco que no sirve»: ¿qué dice la Biblia?](https://youtu.be/PvXe6-LOTeE) | guion |
