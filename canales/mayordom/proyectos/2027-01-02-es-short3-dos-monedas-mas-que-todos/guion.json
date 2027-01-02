@@ -47,7 +47,28 @@
     "privacidad": "private",
     "publicar_en": "2027-01-03T01:30:00Z",
     "lista_id": null,
-    "localizaciones": {}
+    "localizaciones": {
+      "en": {
+        "title": "She gave two coins, and Jesus said she gave more than everyone else. How is that possible? #shorts",
+        "description": "In summary: When Jesus saw the widow put in two small copper coins, he said that she had given more than all the others, because the others had given what they could spare from their wealth, while she, out of her poverty, put in everything she had to live on (Luke 21:1–4; Mark 12:41–44). God does not measure the amount, but rather the cost of giving it and the heart that gives it. (Luke 21:3–4, RVR1960) Subscribe to MayorDom · Biblical Stewardship. Narration with synthesized voice."
+      },
+      "pt": {
+        "title": "Ela deu duas moedas e Jesus disse que ela deu mais do que todos: como isso é possível? #shorts",
+        "description": "Resumindo: Quando Jesus viu a viúva colocar duas moedinhas, disse que ela havia colocado mais do que todos, porque os outros deram do que lhes sobrava, e ela, na sua pobreza, deu tudo o que tinha para viver (Lucas 21:1-4; Marcos 12:41-44). Deus não mede a quantidade, mas o quanto custa dá-la e o coração que a dá. (Lucas 21:3-4, ACF) Assine o MayorDom · Mordomia Bíblica. Narração com voz sintética."
+      },
+      "ar": {
+        "title": "أعطت عملتين وقال يسوع إنها أعطت أكثر من الجميع: كيف يكون ذلك ممكنًا؟ #shorts",
+        "description": "باختصار: عندما رأى يسوع الأرملة وهي تضع فَلْسَيْن، قال إنها قد وضعت أكثر من الجميع، لأن الآخرين أعطوا مما يفضل عنهم، أما هي فقد أعطت من فقرها كل معيشتها (لوقا 21: 1-4؛ مرقس 12: 41-44). لا يقيس الله الكمية، بل ما يكلف تقديمه والقلب الذي يقدمه. (لوقا 21: 3-4، النسخة المنقحة لعام 1960) اشترك في مايوردوم · الإشراف الكتابي. سرد بصوت اصطناعي."
+      },
+      "zh-Hans": {
+        "title": "她给了两枚铜钱，但耶稣说她比所有人都给了更多：这怎么可能？ #shorts",
+        "description": "简而言之：当耶稣看到寡妇投进两文钱时，他说她投的比所有人都多，因为其他人是把多余的钱投进去，而她却把所有的生活费都投进去了（路加福音 21:1-4；马可福音 12:41-44）。神不看数量，而是看奉献的代价和奉献的心。（路加福音 21:3-4，RVR1960）订阅 MayorDom · 圣经管家之道。合成语音旁白。"
+      },
+      "ko": {
+        "title": "그 여인은 두 닢의 동전을 드렸는데 예수님께서는 모든 사람보다 더 많이 드렸다고 말씀하셨습니다. 어떻게 그럴 수 있을까요? #shorts",
+        "description": "요약: 예수님께서 과부가 두 렙돈을 넣는 것을 보시고, 다른 사람들은 남은 것으로 드렸지만 과부는 가난한 가운데서도 가진 것 전부를 드렸기 때문에 그녀가 모든 사람보다 더 많이 드렸다고 말씀하셨습니다(누가복음 21:1-4, 마가복음 12:41-44). 하나님께서는 액수를 보시는 것이 아니라, 그 액수를 바치는 데 드는 대가와 그것을 바치는 마음을 보십니다. (누가복음 21:3-4, RVR1960) MayorDom · 성경적 청지기직에 가입하세요. 인공 음성 내레이션."
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +79,12 @@
       "visual": {
         "query": "two small ancient copper coins in open palm"
       },
-      "texto": "Los ricos echaron mucho dinero. Una viuda echó dos moneditas. Y Jesús dijo que ella dio más que todos. ¿Cómo es posible?"
+      "texto": "Los ricos echaron mucho dinero. Una viuda echó dos moneditas. Y Jesús dijo que ella dio más que todos. ¿Cómo es posible?",
+      "texto_en": "The rich people put in a lot of money. A widow put in two small coins. And Jesus said that she gave more than all of them. How is that possible?",
+      "texto_pt": "Os ricos doaram muito dinheiro. Uma viúva colocou duas moedinhas. E Jesus disse que ela deu mais do que todos. Como isso é possível?",
+      "texto_ar": "وضع الأغنياء الكثير من المال. أعطت أرملة عملتين معدنيتين. وقال يسوع إنها أعطت أكثر من الجميع. كيف يكون ذلك ممكنًا؟",
+      "texto_zh": "富人们投了很多钱。一位寡妇投了两枚小钱。耶稣说，她比所有人都奉献得更多。这怎么可能呢？",
+      "texto_ko": "부자들은 많은 돈을 넣었습니다. 어떤 과부가 동전 두 개를 넣었습니다. 그리고 예수님께서는 그 여인이 모든 사람보다 더 많이 드렸다고 말씀하셨습니다. 어떻게 그럴 수 있을까요?"
     },
     {
       "id": "mensaje",
@@ -67,7 +93,19 @@
       "visual": {
         "query": "temple offering box ancient stone warm light"
       },
-      "texto": "Lucas capítulo veintiuno, versículos tres y cuatro, lo explica con palabras de Jesús: En verdad os digo, que esta viuda pobre echó más que todos. Porque todos aquéllos echaron para las ofrendas de Dios de lo que les sobra; mas ésta, de su pobreza echó todo el sustento que tenía. Ahí está la clave. Los demás dieron lo que no les hacía falta. Ella dio lo que le costaba. Dios no mira primero la cantidad; mira lo que queda en tu mano después de dar y el corazón con que lo das. Entonces, ¿dos monedas pueden ser más que todo? Sí, cuando son todo lo que tienes y las das con fe. Mira el análisis: lo que doy es tan poco."
+      "texto": "Lucas capítulo veintiuno, versículos tres y cuatro, lo explica con palabras de Jesús: En verdad os digo, que esta viuda pobre echó más que todos. Porque todos aquéllos echaron para las ofrendas de Dios de lo que les sobra; mas ésta, de su pobreza echó todo el sustento que tenía. Ahí está la clave. Los demás dieron lo que no les hacía falta. Ella dio lo que le costaba. Dios no mira primero la cantidad; mira lo que queda en tu mano después de dar y el corazón con que lo das. Entonces, ¿dos monedas pueden ser más que todo? Sí, cuando son todo lo que tienes y las das con fe. Mira el análisis: lo que doy es tan poco.",
+      "texto_en": "Luke chapter twenty-one, verses three and four, explains it in Jesus' words: “Truly I tell you, this poor widow has put in more than all of them. For all of them have contributed out of their abundance; but she out of her poverty has put in everything she had to live on. That's the key. The others gave what they didn't need. She gave what was hard for her to give. God does not look at the amount first; He looks at what is left in your hand after giving and the heart with which you give it. So, can two coins be more than everything? Yes, when they are all you have and you give them with faith. Look at the analysis: What I give is so little.",
+      "texto_pt": "Lucas, capítulo vinte e um, versículos três e quatro, explica isso com as palavras de Jesus: Em verdade vos digo que esta pobre viúva deu mais do que todos. Pois todos aqueles deram das suas sobras para as ofertas a Deus; mas esta, da sua pobreza, deu todo o sustento que tinha. Aí está a chave. Os outros deram o que não precisavam. Ela deu o que lhe custava. Deus não olha primeiro para a quantidade; Ele olha para o que resta em suas mãos depois de dar e para o coração com que você dá. Então, duas moedas podem ser mais do que tudo? Sim, quando são tudo o que você tem e você as dá com fé. Veja a análise: o que dou é tão pouco.",
+      "texto_ar": "يشرح إنجيل لوقا، الإصحاح الحادي والعشرون، الآيتان الثالثة والرابعة، ذلك بكلمات يسوع: \"الحق أقول لكم: إن هذه الأرملة الفقيرة قد ألقت أكثر من الجميع. لأن هؤلاء جميعًا قد ألقوا من فضولهم في قرابين الله، وأما هذه فمن عوزها أَلْقَتْ جميعَ ما كان لها من معيشة. هذا هو المفتاح. أعطى الآخرون ما لم يكونوا بحاجة إليه. أما هي فقد أعطت ما كان يكلفها. لا ينظر الله أولًا إلى الكمية؛ بل ينظر إلى ما تبقى في يدك بعد العطاء وإلى القلب الذي تعطي به. إذن، هل يمكن أن تكون عملتان أكثر من كل شيء؟ نعم، عندما يكونان كل ما تملك وتعطيهما بإيمان. انظر إلى التحليل: ما أعطيه قليل جدًا.",
+      "texto_zh": "路加福音第二十一章第三节和第四节用耶稣的话解释了这一点：我实在告诉你们，这穷寡妇所投的比众人都多。因为，这些人都是把自己富余的拿来投在捐盒里；但这寡妇是把自己所乏的，就是她一切的生计都投了进去。” 这就是关键所在。其他人捐出了他们不需要的东西。她奉献了自己所拥有的全部。 上帝不会先看数量；祂会看你在奉献后手中还剩下什么，以及你奉献时的心意。那么，两枚硬币的价值能超过一切吗？是的，当它们是你所拥有的一切，并且你怀着信心奉献它们时。看看这个分析：我所给予的实在太少了。",
+      "texto_ko": "누가복음 21장 3절과 4절은 예수님의 말씀으로 이렇게 설명합니다. 내가 진실로 너희에게 이르노니 이 가난한 과부가 다른 모든 사람보다 더 많이 넣었느니라. 저들은 다 자기에게 남은 것으로 헌금하였거니와 이 과부는 자기의 생활비 전부를 넣었느니라 하시니라. 그것이 핵심입니다. 다른 사람들은 필요하지 않은 것을 드렸습니다. 그 여인은 자신에게 부담이 되는 것을 드렸습니다. 하나님께서는 먼저 그 양을 보지 않으시고, 주신 후 여러분의 손에 남은 것과 여러분이 그것을 드리는 마음을 보십니다. 그렇다면 동전 두 개가 모든 것보다 더 가치 있을 수 있을까요? 네, 그것이 당신이 가진 전부이고 그것을 믿음으로 드릴 때 그렇습니다. 분석을 보세요. 제가 드리는 것은 너무나 적습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
